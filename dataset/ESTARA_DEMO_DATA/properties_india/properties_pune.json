@@ -1,0 +1,6051 @@
+{
+ "schema_version": "1.0",
+ "market": "pune",
+ "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING",
+ "count": 60,
+ "properties": [
+  {
+   "property_id": "EST-IN-PUN-0001",
+   "property_name": "Nimbus Terraces B-0202, 2 BHK apartment",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "292 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 7400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 88095,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 830,
+   "area_unit": "sqft",
+   "carpet_area": 608,
+   "built_up_area": 726,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "24x7 security",
+    "children's play area",
+    "spa",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 3.3 km",
+    "International airport: 12 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 0.5 km",
+    "Business district: 4.8 km",
+    "Sports complex: 2.1 km",
+    "Multi-speciality hospital: 0.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 19000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A apartment in Hinjewadi, part of Whitecap Developments's Nimbus Terraces. Residents get landscaped garden, 24x7 security, children's play area and more. Connectivity: metro station: 3.3 km, international airport: 12 km. On floor 2 of 11. It measures about 830 sq ft across 2 bedrooms. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "830 sq ft (608 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 2 of 11",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Hinjewadi"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful",
+    "Possession planned for June 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0002",
+   "property_name": "Nimbus Gardens E-0806, 2 BHK luxury apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "337 Nimbus Road, Wakad, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 13000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 154762,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 945,
+   "area_unit": "sqft",
+   "carpet_area": 689,
+   "built_up_area": 830,
+   "furnishing": "unfurnished",
+   "floor": 8,
+   "total_floors": 33,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "co-working lounge",
+    "landscaped garden",
+    "gym",
+    "senior citizens' corner",
+    "spa",
+    "cinema room",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 0.6 km",
+    "International airport: 33 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 14.6 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.2 km",
+    "City park: 0.9 km",
+    "Heritage quarter: 4.5 km",
+    "Supermarket: 3.4 km",
+    "Business district: 0.4 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 34500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This luxury apartment sits in Nimbus Gardens, Wakad, developed by Monsoon Properties. Residents get co-working lounge, landscaped garden, gym and more. It measures about 945 sq ft across 2 bedrooms. A fit for high-net-worth buyers.",
+   "main_features": [
+    "945 sq ft (689 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 8 of 33",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.6 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Priced about 12% above the locality's typical range",
+    "Possession planned for March 2028: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.6 km away.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "near-transit",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0003",
+   "property_name": "Nimbus Terraces A-0801, studio apartment",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "108 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 63095,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 529,
+   "area_unit": "sqft",
+   "carpet_area": 377,
+   "built_up_area": 448,
+   "furnishing": "semi_furnished",
+   "floor": 8,
+   "total_floors": 11,
+   "parking": 0,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "power backup",
+    "concierge",
+    "rooftop terrace",
+    "multi-sport court",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 35 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 9.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.6 km",
+    "Multi-speciality hospital: 5.0 km",
+    "Sports complex: 1.0 km",
+    "Lakefront promenade: 3.9 km",
+    "University campus: 1.0 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 17000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Nimbus Terraces by Whitecap Developments offers this studio apartment in Hinjewadi, Pune. Residents get EV charging, power backup, concierge and more. It measures about 529 sq ft. On floor 8 of 11. Connectivity: metro station: 3.2 km, international airport: 35 km. Best suited to young professionals.",
+   "main_features": [
+    "529 sq ft (377 carpet)",
+    "Floor 8 of 11",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Possession planned for December 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0004",
+   "property_name": "Opal Grove A-0402, 2 BHK luxury apartment",
+   "project_name": "Opal Grove",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "253 Opal Road, Hinjewadi, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9450000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 112500,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 971,
+   "area_unit": "sqft",
+   "carpet_area": 693,
+   "built_up_area": 816,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 24,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "rooftop terrace",
+    "swimming pool",
+    "barbecue area",
+    "community hall",
+    "yoga deck",
+    "cinema room",
+    "24x7 security",
+    "co-working lounge",
+    "indoor games room",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 0.9 km",
+    "International airport: 27 km",
+    "Main arterial road: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.1 km",
+    "Lakefront promenade: 2.7 km",
+    "Shopping mall: 2.4 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 21500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "Opal Grove by Monsoon Properties offers this luxury apartment in Hinjewadi, Pune. Connectivity: metro station: 0.9 km, international airport: 27 km. It measures about 971 sq ft across 2 bedrooms. On floor 4 of 24. Residents get EV charging, rooftop terrace, swimming pool and more. A fit for high-net-worth buyers.",
+   "main_features": [
+    "971 sq ft (693 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 4 of 24",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.9 km away",
+    "Priced below the locality's typical range per area",
+    "11 amenities including EV charging and rooftop terrace"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 12% below the typical price per area in Hinjewadi"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.9 km away.",
+    "Per square foot, it is priced below similar homes in Hinjewadi.",
+    "The project has 11 amenities, including EV charging and rooftop terrace.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "near-transit",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0005",
+   "property_name": "Coral Gardens B-1607, 3 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "167 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 19500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 232143,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1906,
+   "area_unit": "sqft",
+   "carpet_area": 1447,
+   "built_up_area": 1707,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 27,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "spa",
+    "solar panels",
+    "yoga deck",
+    "community hall",
+    "children's play area",
+    "senior citizens' corner",
+    "landscaped garden",
+    "pet park",
+    "barbecue area",
+    "swimming pool",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Metro station: 2.4 km",
+    "International airport: 8 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 14.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.7 km",
+    "International school: 1.0 km",
+    "City park: 1.2 km",
+    "Business district: 4.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 58500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. Residents get spa, solar panels, yoga deck and more. It measures about 1,906 sq ft across 3 bedrooms. Connectivity: metro station: 2.4 km, international airport: 8 km. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,906 sq ft (1,447 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 16 of 27",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "11 amenities including spa and solar panels"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including spa and solar panels.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0006",
+   "property_name": "Nimbus Gardens C-2705, studio apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "253 Nimbus Road, Wakad, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 78571,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 497,
+   "area_unit": "sqft",
+   "carpet_area": 371,
+   "built_up_area": 434,
+   "furnishing": "furnished",
+   "floor": 27,
+   "total_floors": 33,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2029-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "landscaped garden",
+    "EV charging",
+    "rainwater harvesting",
+    "indoor games room",
+    "concierge",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.1 km",
+    "Shopping mall: 3.4 km",
+    "Supermarket: 0.3 km",
+    "Sports complex: 0.9 km",
+    "Multi-speciality hospital: 2.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "low-density design",
+    "nightlife close by",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 16000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Nimbus Gardens by Monsoon Properties offers this studio apartment in Wakad, Pune. Residents get landscaped garden, EV charging, rainwater harvesting and more. Connectivity: metro station: 3.2 km, international airport: 27 km. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "497 sq ft (371 carpet)",
+    "Floor 27 of 33",
+    "Furnished"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Priced about 14% above the locality's typical range",
+    "Possession planned for September 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "studio",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0007",
+   "property_name": "Nimbus Gardens C-1103, 2 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "266 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 14200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 169048,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1296,
+   "area_unit": "sqft",
+   "carpet_area": 972,
+   "built_up_area": 1126,
+   "furnishing": "unfurnished",
+   "floor": 11,
+   "total_floors": 33,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "rooftop terrace",
+    "gym",
+    "EV charging",
+    "solar panels",
+    "pet park",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 3.0 km",
+    "International airport: 10 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 14.7 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.8 km",
+    "Multi-speciality hospital: 1.1 km",
+    "University campus: 2.2 km",
+    "Business district: 1.4 km",
+    "Shopping mall: 0.4 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 41500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Wakad, part of Monsoon Properties's Nimbus Gardens. Residents get spa, rooftop terrace, gym and more. It measures about 1,296 sq ft across 2 bedrooms. On floor 11 of 33. Expect concierge-style living and skyline or water views.",
+   "main_features": [
+    "1,296 sq ft (972 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 11 of 33",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Wakad"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Possession planned for December 2027: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0008",
+   "property_name": "Quartz Heights A-3104, 3 BHK apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "251 Quartz Road, Kharadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 17100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 203571,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1460,
+   "area_unit": "sqft",
+   "carpet_area": 1136,
+   "built_up_area": 1237,
+   "furnishing": "furnished",
+   "floor": 31,
+   "total_floors": 35,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "children's play area",
+    "jogging track",
+    "gym",
+    "clubhouse",
+    "concierge",
+    "solar panels",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 2.2 km",
+    "International airport: 18 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 6.8 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.4 km",
+    "Lakefront promenade: 4.1 km",
+    "Heritage quarter: 0.4 km",
+    "Sports complex: 3.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "good value per square foot",
+    "growing neighbourhood",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 50000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a apartment. It measures about 1,460 sq ft across 3 bedrooms. Residents get covered parking, children's play area, jogging track and more. On floor 31 of 35. A fit for families.",
+   "main_features": [
+    "1,460 sq ft (1,136 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 31 of 35",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0009",
+   "property_name": "Nimbus Terraces C-1004, 3 BHK flat",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "150 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 13900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 165476,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1566,
+   "area_unit": "sqft",
+   "carpet_area": 1213,
+   "built_up_area": 1382,
+   "furnishing": "furnished",
+   "floor": 10,
+   "total_floors": 11,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-03-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "rainwater harvesting",
+    "barbecue area",
+    "co-working lounge",
+    "community hall",
+    "24x7 security",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 14 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 3.1 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.6 km",
+    "International school: 3.9 km",
+    "Shopping mall: 3.6 km",
+    "Multi-speciality hospital: 2.4 km",
+    "University campus: 2.8 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 34500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This flat sits in Nimbus Terraces, Hinjewadi, developed by Whitecap Developments. Connectivity: metro station: 3.4 km, international airport: 14 km. On floor 10 of 11. A fit for families.",
+   "main_features": [
+    "1,566 sq ft (1,213 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 10 of 11",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for March 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "flat",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0010",
+   "property_name": "Quartz Heights B-0401, 2 BHK luxury apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "169 Quartz Road, Kharadi, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 12000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 142857,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 838,
+   "area_unit": "sqft",
+   "carpet_area": 627,
+   "built_up_area": 706,
+   "furnishing": "furnished",
+   "floor": 4,
+   "total_floors": 35,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "landscaped garden",
+    "solar panels",
+    "spa",
+    "co-working lounge",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 2.7 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.0 km",
+    "Business district: 7.7 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.3 km",
+    "Sports complex: 2.5 km",
+    "Lakefront promenade: 3.2 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "low-density design",
+    "new infrastructure coming",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 32000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This luxury apartment sits in Quartz Heights, Kharadi, developed by Ashgrove Crest Builders. On floor 4 of 35. It measures about 838 sq ft across 2 bedrooms. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "838 sq ft (627 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 4 of 35",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value luxury apartment in Kharadi"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0011",
+   "property_name": "Aurora Acres Unit 32, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "388 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 16800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 200000,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1555,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "internal roads",
+    "clubhouse (planned)",
+    "electricity connection",
+    "gated entry",
+    "street lighting",
+    "water connection",
+    "landscaped park"
+   ],
+   "connectivity": [
+    "Metro station: 3.6 km",
+    "International airport: 31 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.8 km",
+    "Sports complex: 2.4 km",
+    "Business district: 4.2 km",
+    "University campus: 0.4 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.5,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "A plot in Koregaon Park, part of Amberfield Spaces's Aurora Acres. Connectivity: metro station: 3.6 km, international airport: 31 km. A clear, level plot. The building offers internal roads, clubhouse (planned), electricity connection. It measures about 1,555 sq ft. Best suited to buyers who want to build their own home.",
+   "main_features": [
+    "1,555 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Koregaon Park"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0012",
+   "property_name": "Aurora Acres Unit 63, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "102 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 30600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 364286,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 3372,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "street lighting",
+    "landscaped park",
+    "electricity connection",
+    "internal roads",
+    "water connection",
+    "clubhouse (planned)"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 8 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 5.5 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.6 km",
+    "Sports complex: 2.6 km",
+    "Heritage quarter: 5.0 km",
+    "University campus: 2.7 km",
+    "Supermarket: 2.3 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "In Koregaon Park, Pune, Aurora Acres is a ready project by Amberfield Spaces; this listing is a plot. Connectivity: metro station: 4.3 km, international airport: 8 km. It measures about 3,372 sq ft. The building offers street lighting, landscaped park, electricity connection. A clear, level plot. Expect nightlife close by and walkable streets.",
+   "main_features": [
+    "3,372 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Koregaon Park",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Koregaon Park.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0013",
+   "property_name": "Nimbus Gardens C-1706, studio apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "200 Nimbus Road, Wakad, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 4500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 53571,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 364,
+   "area_unit": "sqft",
+   "carpet_area": 283,
+   "built_up_area": 323,
+   "furnishing": "semi_furnished",
+   "floor": 17,
+   "total_floors": 33,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "yoga deck",
+    "covered parking",
+    "rainwater harvesting",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.4 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 1.4 km",
+    "Sports complex: 4.7 km",
+    "Business district: 4.3 km",
+    "Multi-speciality hospital: 4.0 km",
+    "Heritage quarter: 4.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "private amenities",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 11000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Nimbus Gardens by Monsoon Properties offers this studio apartment in Wakad, Pune. Residents get spa, yoga deck, covered parking and more. It measures about 364 sq ft. On floor 17 of 33. Connectivity: metro station: 0.4 km, international airport: 9 km. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "364 sq ft (283 carpet)",
+    "Floor 17 of 33",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Possession planned for June 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "near-transit",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "studio",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0014",
+   "property_name": "Nimbus Terraces A-1007, 2 BHK flat",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "267 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 8150000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 97024,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 912,
+   "area_unit": "sqft",
+   "carpet_area": 687,
+   "built_up_area": 802,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse",
+    "spa",
+    "rooftop terrace",
+    "EV charging",
+    "rainwater harvesting",
+    "landscaped garden",
+    "multi-sport court",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 11 km",
+    "Main arterial road: 0.6 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.0 km",
+    "Sports complex: 0.6 km",
+    "International school: 0.5 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 22500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "This flat sits in Nimbus Terraces, Hinjewadi, developed by Whitecap Developments. It measures about 912 sq ft across 2 bedrooms. Residents get clubhouse, spa, rooftop terrace and more. Expect short commute to offices and walkable streets.",
+   "main_features": [
+    "912 sq ft (687 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 10 of 11",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2029: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "flat",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0015",
+   "property_name": "Quartz Heights A-2404, 2 BHK luxury apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "91 Quartz Road, Kharadi, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 17400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 207143,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1259,
+   "area_unit": "sqft",
+   "carpet_area": 934,
+   "built_up_area": 1108,
+   "furnishing": "semi_furnished",
+   "floor": 24,
+   "total_floors": 35,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "yoga deck",
+    "rooftop terrace",
+    "indoor games room",
+    "children's play area",
+    "concierge",
+    "covered parking",
+    "24x7 security",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 8 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 7.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.3 km",
+    "Heritage quarter: 3.7 km",
+    "Lakefront promenade: 4.6 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 49500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "Quartz Heights by Ashgrove Crest Builders offers this luxury apartment in Kharadi, Pune. Residents get multi-sport court, yoga deck, rooftop terrace and more. Connectivity: metro station: 1.5 km, international airport: 8 km. It measures about 1,259 sq ft across 2 bedrooms. On floor 24 of 35. Expect growing neighbourhood and skyline or water views.",
+   "main_features": [
+    "1,259 sq ft (934 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 24 of 35",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "9 amenities including multi-sport court and yoga deck"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including multi-sport court and yoga deck.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0016",
+   "property_name": "Quartz Heights Unit 19, 5 BHK villa",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "366 Quartz Road, Kharadi, Pune",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 59500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 708333,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 4951,
+   "area_unit": "sqft",
+   "carpet_area": 3824,
+   "built_up_area": 4164,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "barbecue area",
+    "yoga deck",
+    "power backup",
+    "24x7 security",
+    "community hall",
+    "covered parking",
+    "swimming pool",
+    "spa",
+    "rooftop terrace",
+    "solar panels",
+    "rainwater harvesting",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.7 km",
+    "Business district: 5.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 1.2 km",
+    "Lakefront promenade: 4.7 km",
+    "Heritage quarter: 1.5 km",
+    "Multi-speciality hospital: 1.8 km",
+    "Business district: 2.8 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 173500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a villa. It measures about 4,951 sq ft across 5 bedrooms. A 3-storey home. Residents get barbecue area, yoga deck, power backup and more. Connectivity: metro station: 1.3 km, international airport: 36 km. Expect concierge-style living and short commute to offices.",
+   "main_features": [
+    "4,951 sq ft (3,824 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including barbecue area and yoga deck",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including barbecue area and yoga deck.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-PUN-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0017",
+   "property_name": "Quartz Heights A-2303, 3 BHK flat",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "92 Quartz Road, Kharadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 21300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 253571,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1871,
+   "area_unit": "sqft",
+   "carpet_area": 1410,
+   "built_up_area": 1642,
+   "furnishing": "semi_furnished",
+   "floor": 23,
+   "total_floors": 35,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "yoga deck",
+    "senior citizens' corner",
+    "community hall",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 3.8 km",
+    "International airport: 19 km",
+    "Main arterial road: 2.5 km",
+    "Business district: 5.8 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 0.4 km",
+    "International school: 5.0 km",
+    "Supermarket: 4.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 60500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a flat. It measures about 1,871 sq ft across 3 bedrooms. Connectivity: metro station: 3.8 km, international airport: 19 km. A fit for families.",
+   "main_features": [
+    "1,871 sq ft (1,410 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 23 of 35",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value flat in Kharadi"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.8 km away; a car is useful",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "flat",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0018",
+   "property_name": "Nimbus Gardens A-2104, 3 BHK luxury apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "5 Nimbus Road, Wakad, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 19900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 236905,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1366,
+   "area_unit": "sqft",
+   "carpet_area": 1038,
+   "built_up_area": 1152,
+   "furnishing": "unfurnished",
+   "floor": 21,
+   "total_floors": 33,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "rooftop terrace",
+    "pet park",
+    "solar panels",
+    "clubhouse",
+    "EV charging",
+    "spa",
+    "cinema room",
+    "covered parking",
+    "rainwater harvesting",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 1.7 km",
+    "International airport: 26 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.8 km",
+    "Sports complex: 3.4 km",
+    "Lakefront promenade: 2.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 63000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A luxury apartment in Wakad, part of Monsoon Properties's Nimbus Gardens. On floor 21 of 33. It measures about 1,366 sq ft across 3 bedrooms. Connectivity: metro station: 1.7 km, international airport: 26 km. Residents get rooftop terrace, pet park, solar panels and more. Best suited to families.",
+   "main_features": [
+    "1,366 sq ft (1,038 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 21 of 33",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including rooftop terrace and pet park"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Possession planned for December 2027: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including rooftop terrace and pet park.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0019",
+   "property_name": "Coral Gardens B-1201, studio apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "150 Coral Road, Wakad, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 12500,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 149,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 407,
+   "area_unit": "sqft",
+   "carpet_area": 303,
+   "built_up_area": 360,
+   "furnishing": "unfurnished",
+   "floor": 12,
+   "total_floors": 27,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "covered parking",
+    "clubhouse",
+    "power backup",
+    "landscaped garden",
+    "spa",
+    "EV charging",
+    "multi-sport court",
+    "barbecue area",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 2.4 km",
+    "International airport: 12 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.4 km",
+    "Heritage quarter: 4.2 km",
+    "University campus: 4.4 km",
+    "City park: 2.2 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "private amenities",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This studio apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. On floor 12 of 27. It measures about 407 sq ft. Connectivity: metro station: 2.4 km, international airport: 12 km. Residents get indoor games room, covered parking, clubhouse and more. Expect low-density design and walkable streets.",
+   "main_features": [
+    "407 sq ft (303 carpet)",
+    "Floor 12 of 27",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including indoor games room and covered parking"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including indoor games room and covered parking.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "pune",
+    "ready",
+    "rent",
+    "residential",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0020",
+   "property_name": "Nimbus Terraces C-0504, 4 BHK apartment",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "11 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 22800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 271429,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2792,
+   "area_unit": "sqft",
+   "carpet_area": 2024,
+   "built_up_area": 2452,
+   "furnishing": "semi_furnished",
+   "floor": 5,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "cinema room",
+    "solar panels",
+    "jogging track",
+    "pet park",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 3.6 km",
+    "International airport: 35 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 1.1 km",
+    "Lakefront promenade: 2.6 km",
+    "Multi-speciality hospital: 4.7 km",
+    "Shopping mall: 2.5 km",
+    "Heritage quarter: 3.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 53000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Nimbus Terraces by Whitecap Developments offers this apartment in Hinjewadi, Pune. Residents get landscaped garden, cinema room, solar panels and more. Connectivity: metro station: 3.6 km, international airport: 35 km. Best suited to families.",
+   "main_features": [
+    "2,792 sq ft (2,024 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 5 of 11",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Hinjewadi"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0021",
+   "property_name": "Nimbus Terraces A-1005, 2 BHK flat",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "79 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 109524,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 994,
+   "area_unit": "sqft",
+   "carpet_area": 726,
+   "built_up_area": 871,
+   "furnishing": "semi_furnished",
+   "floor": 10,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "rooftop terrace",
+    "24x7 security",
+    "barbecue area",
+    "children's play area",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 0.3 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 5.0 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.9 km",
+    "University campus: 3.5 km",
+    "Lakefront promenade: 2.1 km",
+    "Shopping mall: 2.8 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 27500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "This flat sits in Nimbus Terraces, Hinjewadi, developed by Whitecap Developments. Residents get rooftop terrace, 24x7 security, barbecue area and more. It measures about 994 sq ft across 2 bedrooms. A fit for first-time buyers, couples.",
+   "main_features": [
+    "994 sq ft (726 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 10 of 11",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.3 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.3 km away.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "flat",
+    "near-transit",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0022",
+   "property_name": "Aurora Acres Unit 136, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "85 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 36900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 439286,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 4057,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped park",
+    "clubhouse (planned)",
+    "water connection",
+    "electricity connection",
+    "gated entry"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 33 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 2.4 km",
+    "Business district: 4.5 km",
+    "Heritage quarter: 2.5 km",
+    "Multi-speciality hospital: 2.5 km",
+    "Shopping mall: 4.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "A plot in Koregaon Park, part of Amberfield Spaces's Aurora Acres. A clear, level plot. It measures about 4,057 sq ft. The building offers landscaped park, clubhouse (planned), water connection. Connectivity: metro station: 1.5 km, international airport: 33 km. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "4,057 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Koregaon Park",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Koregaon Park.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0023",
+   "property_name": "Nimbus Terraces A-0206, 2 BHK flat",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "281 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9950000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 118452,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1198,
+   "area_unit": "sqft",
+   "carpet_area": 887,
+   "built_up_area": 1014,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 11,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "yoga deck",
+    "barbecue area",
+    "indoor games room",
+    "landscaped garden",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 12.6 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.5 km",
+    "University campus: 1.5 km",
+    "Heritage quarter: 4.3 km",
+    "Lakefront promenade: 2.5 km",
+    "International school: 2.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 31500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "In Hinjewadi, Pune, Nimbus Terraces is a developing project by Whitecap Developments; this listing is a flat. Residents get yoga deck, barbecue area, indoor games room and more. On floor 2 of 11. It measures about 1,198 sq ft across 2 bedrooms. Connectivity: metro station: 3.7 km, international airport: 20 km. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "1,198 sq ft (887 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 2 of 11",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value flat in Hinjewadi"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "flat",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0024",
+   "property_name": "Coral Gardens A-1108, 3 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "101 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 43000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 512,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1519,
+   "area_unit": "sqft",
+   "carpet_area": 1132,
+   "built_up_area": 1332,
+   "furnishing": "furnished",
+   "floor": 11,
+   "total_floors": 27,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "jogging track",
+    "indoor games room",
+    "children's play area",
+    "barbecue area",
+    "power backup",
+    "swimming pool",
+    "community hall",
+    "yoga deck",
+    "pet park",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 32 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 10.1 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.3 km",
+    "Multi-speciality hospital: 3.2 km",
+    "Supermarket: 0.4 km",
+    "International school: 1.8 km",
+    "Lakefront promenade: 2.2 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "low-density design",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Wakad, part of Ashgrove Urban's Coral Gardens. Residents get senior citizens' corner, jogging track, indoor games room and more. On floor 11 of 27. Connectivity: metro station: 3.5 km, international airport: 32 km. It measures about 1,519 sq ft across 3 bedrooms. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,519 sq ft (1,132 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 11 of 27",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including senior citizens' corner and jogging track"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including senior citizens' corner and jogging track.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0025",
+   "property_name": "Nimbus Gardens Unit 69, 6 BHK villa",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "39 Nimbus Road, Wakad, Pune",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 54000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 642857,
+   "bedrooms": 6,
+   "bathrooms": 6,
+   "area": 4449,
+   "area_unit": "sqft",
+   "carpet_area": 3157,
+   "built_up_area": 3904,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "swimming pool",
+    "jogging track",
+    "senior citizens' corner",
+    "concierge",
+    "rooftop terrace",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 4.0 km",
+    "International airport: 18 km",
+    "Main arterial road: 2.3 km",
+    "Business district: 13.5 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.4 km",
+    "Business district: 1.7 km",
+    "Lakefront promenade: 2.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design",
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.5,
+    "estimated_monthly_rent": 112500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A villa in Wakad, part of Monsoon Properties's Nimbus Gardens. A 2-storey home. Residents get cinema room, swimming pool, jogging track and more. Connectivity: metro station: 4.0 km, international airport: 18 km. It measures about 4,449 sq ft across 6 bedrooms. Expect concierge-style living and schools within a short drive.",
+   "main_features": [
+    "4,449 sq ft (3,157 carpet)",
+    "6 bedrooms, 6 bathrooms",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Possession planned for March 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-PUN-0025"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0026",
+   "property_name": "Coral Gardens B-1402, 4 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "52 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 27800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 330952,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2479,
+   "area_unit": "sqft",
+   "carpet_area": 1791,
+   "built_up_area": 2086,
+   "furnishing": "semi_furnished",
+   "floor": 14,
+   "total_floors": 27,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "gym",
+    "yoga deck",
+    "spa",
+    "rainwater harvesting",
+    "concierge"
+   ],
+   "connectivity": [
+    "Metro station: 3.9 km",
+    "International airport: 31 km",
+    "Main arterial road: 1.0 km",
+    "Business district: 10.9 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.5 km",
+    "Business district: 1.2 km",
+    "Supermarket: 2.9 km",
+    "City park: 3.2 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "private amenities",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 83500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Coral Gardens by Ashgrove Urban offers this apartment in Wakad, Pune. Connectivity: metro station: 3.9 km, international airport: 31 km. It measures about 2,479 sq ft across 4 bedrooms. Expect parks for children and skyline or water views.",
+   "main_features": [
+    "2,479 sq ft (1,791 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 14 of 27",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Wakad"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.9 km away; a car is useful",
+    "Priced about 12% above the locality's typical range",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0026"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0027",
+   "property_name": "Opal Grove A-0606, 4 BHK apartment",
+   "project_name": "Opal Grove",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "450 Opal Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 17000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 202381,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 2034,
+   "area_unit": "sqft",
+   "carpet_area": 1428,
+   "built_up_area": 1757,
+   "furnishing": "furnished",
+   "floor": 6,
+   "total_floors": 24,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "landscaped garden",
+    "barbecue area",
+    "power backup",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.2 km",
+    "City park: 3.6 km",
+    "Multi-speciality hospital: 3.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "parks for children",
+    "quiet residential streets",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 49500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Opal Grove by Monsoon Properties offers this apartment in Hinjewadi, Pune. It measures about 2,034 sq ft across 4 bedrooms. Residents get jogging track, landscaped garden, barbecue area and more. On floor 6 of 24. Connectivity: metro station: 1.3 km, international airport: 39 km. A fit for families.",
+   "main_features": [
+    "2,034 sq ft (1,428 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Floor 6 of 24",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Hinjewadi",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Hinjewadi.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0027"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0028",
+   "property_name": "Opal Grove A-2101, 2 BHK apartment",
+   "project_name": "Opal Grove",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "85 Opal Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 114286,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1053,
+   "area_unit": "sqft",
+   "carpet_area": 781,
+   "built_up_area": 908,
+   "furnishing": "furnished",
+   "floor": 21,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "pet park",
+    "senior citizens' corner",
+    "rainwater harvesting",
+    "rooftop terrace",
+    "yoga deck",
+    "community hall",
+    "swimming pool"
+   ],
+   "connectivity": [
+    "Metro station: 2.2 km",
+    "International airport: 32 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.7 km",
+    "Sports complex: 2.6 km",
+    "Heritage quarter: 1.9 km",
+    "Multi-speciality hospital: 1.4 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 26500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A apartment in Hinjewadi, part of Monsoon Properties's Opal Grove. Residents get power backup, pet park, senior citizens' corner and more. It measures about 1,053 sq ft across 2 bedrooms. Connectivity: metro station: 2.2 km, international airport: 32 km. A fit for first-time buyers, couples.",
+   "main_features": [
+    "1,053 sq ft (781 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 21 of 24",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2027: a wait before moving in",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0028"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0029",
+   "property_name": "Quartz Heights A-0103, studio apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "41 Quartz Road, Kharadi, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 3850000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 45833,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 354,
+   "area_unit": "sqft",
+   "carpet_area": 249,
+   "built_up_area": 303,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 35,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "children's play area",
+    "power backup",
+    "clubhouse",
+    "yoga deck",
+    "spa",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 4.2 km",
+    "International airport: 33 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 0.7 km",
+    "International school: 4.0 km",
+    "Lakefront promenade: 0.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 11000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a studio apartment. Connectivity: metro station: 4.2 km, international airport: 33 km. On floor 1 of 35. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "354 sq ft (249 carpet)",
+    "Floor 1 of 35",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Kharadi"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0029"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0030",
+   "property_name": "Coral Gardens A-2107, 4 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "47 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 31200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 371429,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2600,
+   "area_unit": "sqft",
+   "carpet_area": 1991,
+   "built_up_area": 2197,
+   "furnishing": "furnished",
+   "floor": 21,
+   "total_floors": 27,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "rainwater harvesting",
+    "co-working lounge",
+    "senior citizens' corner",
+    "landscaped garden",
+    "community hall",
+    "yoga deck",
+    "cinema room",
+    "multi-sport court",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.1 km",
+    "International airport: 39 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 11.1 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.1 km",
+    "Business district: 0.7 km",
+    "International school: 0.9 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "nightlife close by",
+    "private amenities",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 78000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. On floor 21 of 27. Residents get EV charging, rainwater harvesting, co-working lounge and more. It measures about 2,600 sq ft across 4 bedrooms. Best suited to families.",
+   "main_features": [
+    "2,600 sq ft (1,991 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 21 of 27",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including EV charging and rainwater harvesting",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 13% above the locality's typical range",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including EV charging and rainwater harvesting.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0030"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0031",
+   "property_name": "Nimbus Gardens F-0307, 3 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "5 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 18600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 221429,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1666,
+   "area_unit": "sqft",
+   "carpet_area": 1255,
+   "built_up_area": 1468,
+   "furnishing": "furnished",
+   "floor": 3,
+   "total_floors": 33,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "senior citizens' corner",
+    "solar panels",
+    "gym",
+    "swimming pool",
+    "EV charging",
+    "landscaped garden",
+    "indoor games room",
+    "jogging track",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 3.0 km",
+    "International airport: 21 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.9 km",
+    "Multi-speciality hospital: 4.7 km",
+    "Heritage quarter: 4.2 km",
+    "International school: 0.6 km",
+    "University campus: 3.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 42000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Wakad, Pune, Nimbus Gardens is a developing project by Monsoon Properties; this listing is a apartment. It measures about 1,666 sq ft across 3 bedrooms. Residents get spa, senior citizens' corner, solar panels and more. Connectivity: metro station: 3.0 km, international airport: 21 km. Best suited to families.",
+   "main_features": [
+    "1,666 sq ft (1,255 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 3 of 33",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including spa and senior citizens' corner"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 13% above the locality's typical range",
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including spa and senior citizens' corner.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0031"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0032",
+   "property_name": "Nimbus Terraces C-0502, 4 BHK apartment",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "316 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 180952,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1821,
+   "area_unit": "sqft",
+   "carpet_area": 1333,
+   "built_up_area": 1633,
+   "furnishing": "unfurnished",
+   "floor": 5,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "power backup",
+    "gym",
+    "covered parking",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 30 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 11.4 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.1 km",
+    "Lakefront promenade: 3.6 km",
+    "Sports complex: 3.1 km",
+    "University campus: 4.4 km",
+    "International school: 2.5 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 44500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Nimbus Terraces, Hinjewadi, developed by Whitecap Developments. Residents get spa, power backup, gym and more. It measures about 1,821 sq ft across 4 bedrooms. On floor 5 of 11. Expect parks for children and quiet residential streets.",
+   "main_features": [
+    "1,821 sq ft (1,333 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 5 of 11",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Hinjewadi"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Possession planned for June 2030: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0032"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0033",
+   "property_name": "Aurora Acres Unit 27, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "205 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 41000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 488095,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 4125,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse (planned)",
+    "internal roads",
+    "electricity connection",
+    "water connection",
+    "landscaped park",
+    "gated entry",
+    "street lighting"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 19 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.0 km",
+    "Business district: 4.2 km",
+    "Multi-speciality hospital: 4.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "Aurora Acres by Amberfield Spaces offers this plot in Koregaon Park, Pune. It measures about 4,125 sq ft. A clear, level plot. The building offers clubhouse (planned), internal roads, electricity connection. Connectivity: metro station: 0.4 km, international airport: 19 km. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "4,125 sq ft"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "near-transit",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0033"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0034",
+   "property_name": "Nimbus Terraces C-1005, 1 BHK apartment",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "324 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 67262,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 614,
+   "area_unit": "sqft",
+   "carpet_area": 446,
+   "built_up_area": 537,
+   "furnishing": "furnished",
+   "floor": 10,
+   "total_floors": 11,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "children's play area",
+    "rooftop terrace",
+    "swimming pool",
+    "power backup",
+    "concierge",
+    "indoor games room",
+    "24x7 security",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 0.7 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 5.5 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.7 km",
+    "Business district: 3.5 km",
+    "Sports complex: 4.2 km",
+    "International school: 4.6 km",
+    "University campus: 2.1 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 17000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Hinjewadi, Pune, Nimbus Terraces is a developing project by Whitecap Developments; this listing is a apartment. It measures about 614 sq ft across 1 bedrooms. On floor 10 of 11. Residents get children's play area, rooftop terrace, swimming pool and more. Expect short commute to offices and walkable streets.",
+   "main_features": [
+    "614 sq ft (446 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 10 of 11",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.7 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2030: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.7 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "near-transit",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0034"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0035",
+   "property_name": "Quartz Heights B-1702, 2 BHK apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "458 Quartz Road, Kharadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 13400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 159524,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1254,
+   "area_unit": "sqft",
+   "carpet_area": 945,
+   "built_up_area": 1119,
+   "furnishing": "semi_furnished",
+   "floor": 17,
+   "total_floors": 35,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "24x7 security",
+    "spa",
+    "multi-sport court",
+    "rainwater harvesting",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.8 km",
+    "Business district: 2.0 km",
+    "University campus: 0.8 km",
+    "Shopping mall: 0.7 km",
+    "International school: 3.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 32500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a apartment. Connectivity: metro station: 1.6 km, international airport: 8 km. It measures about 1,254 sq ft across 2 bedrooms. Expect good value per square foot and growing neighbourhood.",
+   "main_features": [
+    "1,254 sq ft (945 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 17 of 35",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kharadi"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0035"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0036",
+   "property_name": "Quartz Heights B-3108, 4 BHK apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "74 Quartz Road, Kharadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 60000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 714,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2457,
+   "area_unit": "sqft",
+   "carpet_area": 1908,
+   "built_up_area": 2097,
+   "furnishing": "unfurnished",
+   "floor": 31,
+   "total_floors": 35,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "EV charging",
+    "children's play area",
+    "solar panels",
+    "spa",
+    "cinema room",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.5 km",
+    "International school: 5.0 km",
+    "Heritage quarter: 1.4 km",
+    "Lakefront promenade: 2.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "parks for children",
+    "quiet residential streets",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a apartment. Residents get yoga deck, EV charging, children's play area and more. Connectivity: metro station: 1.3 km, international airport: 9 km. On floor 31 of 35. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "2,457 sq ft (1,908 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 31 of 35",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "pune",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0036"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0037",
+   "property_name": "Coral Gardens A-1301, studio apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "168 Coral Road, Wakad, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6050000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 72024,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 534,
+   "area_unit": "sqft",
+   "carpet_area": 392,
+   "built_up_area": 480,
+   "furnishing": "semi_furnished",
+   "floor": 13,
+   "total_floors": 27,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "gym",
+    "rooftop terrace",
+    "swimming pool",
+    "power backup",
+    "senior citizens' corner",
+    "cinema room",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 40 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.6 km",
+    "Shopping mall: 2.9 km",
+    "Sports complex: 3.5 km",
+    "City park: 3.0 km",
+    "University campus: 3.7 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "nightlife close by",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 15500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This studio apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. Connectivity: metro station: 3.7 km, international airport: 40 km. It measures about 534 sq ft. Best suited to young professionals.",
+   "main_features": [
+    "534 sq ft (392 carpet)",
+    "Floor 13 of 27",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Wakad"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Airport is 40 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0037"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0038",
+   "property_name": "Quartz Heights A-1901, 5 BHK luxury apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "77 Quartz Road, Kharadi, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 41400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 492857,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 3193,
+   "area_unit": "sqft",
+   "carpet_area": 2348,
+   "built_up_area": 2723,
+   "furnishing": "unfurnished",
+   "floor": 19,
+   "total_floors": 35,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "spa",
+    "multi-sport court",
+    "senior citizens' corner",
+    "rooftop terrace",
+    "concierge",
+    "EV charging",
+    "pet park",
+    "yoga deck"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 4.9 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.9 km",
+    "Multi-speciality hospital: 4.2 km",
+    "Shopping mall: 2.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "low-density design",
+    "new infrastructure coming",
+    "quiet residential streets",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 127500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kharadi, Pune, Quartz Heights is a ready project by Ashgrove Crest Builders; this listing is a luxury apartment. Residents get indoor games room, spa, multi-sport court and more. Connectivity: metro station: 1.9 km, international airport: 16 km. It measures about 3,193 sq ft across 5 bedrooms. On floor 19 of 35. Best suited to families.",
+   "main_features": [
+    "3,193 sq ft (2,348 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 19 of 35",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "9 amenities including indoor games room and spa"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Kharadi",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Kharadi.",
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including indoor games room and spa.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0038"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0039",
+   "property_name": "Opal Grove B-2007, 1 BHK flat",
+   "project_name": "Opal Grove",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "186 Opal Road, Hinjewadi, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 79167,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 777,
+   "area_unit": "sqft",
+   "carpet_area": 596,
+   "built_up_area": 658,
+   "furnishing": "furnished",
+   "floor": 20,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "yoga deck",
+    "rainwater harvesting",
+    "clubhouse",
+    "rooftop terrace",
+    "landscaped garden",
+    "indoor games room",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 38 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 1.9 km",
+    "University campus: 1.4 km",
+    "Sports complex: 4.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 16500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Opal Grove by Monsoon Properties offers this flat in Hinjewadi, Pune. It measures about 777 sq ft across 1 bedrooms. On floor 20 of 24. Residents get multi-sport court, yoga deck, rainwater harvesting and more. Best suited to young professionals.",
+   "main_features": [
+    "777 sq ft (596 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 20 of 24",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Hinjewadi",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Hinjewadi.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "investment",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0039"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0040",
+   "property_name": "Coral Gardens B-2507, 4 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "332 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 30700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 365476,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2644,
+   "area_unit": "sqft",
+   "carpet_area": 2042,
+   "built_up_area": 2333,
+   "furnishing": "furnished",
+   "floor": 25,
+   "total_floors": 27,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "rooftop terrace",
+    "multi-sport court",
+    "jogging track",
+    "cinema room",
+    "yoga deck",
+    "24x7 security",
+    "senior citizens' corner",
+    "concierge",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 2.2 km",
+    "International airport: 15 km",
+    "Main arterial road: 1.1 km",
+    "Business district: 14.8 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 2.1 km",
+    "Shopping mall: 4.8 km",
+    "Sports complex: 1.3 km",
+    "University campus: 4.3 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 66500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. On floor 25 of 27. It measures about 2,644 sq ft across 4 bedrooms. Connectivity: metro station: 2.2 km, international airport: 15 km. Residents get gym, rooftop terrace, multi-sport court and more. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,644 sq ft (2,042 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 25 of 27",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including gym and rooftop terrace",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including gym and rooftop terrace.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0040"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0041",
+   "property_name": "Coral Gardens B-1401, studio apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "205 Coral Road, Wakad, Pune",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 70238,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 512,
+   "area_unit": "sqft",
+   "carpet_area": 373,
+   "built_up_area": 433,
+   "furnishing": "unfurnished",
+   "floor": 14,
+   "total_floors": 27,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "power backup",
+    "yoga deck",
+    "24x7 security",
+    "concierge",
+    "jogging track",
+    "community hall",
+    "cinema room",
+    "clubhouse",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 3.3 km",
+    "International airport: 42 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 6.7 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 3.5 km",
+    "Sports complex: 4.7 km",
+    "Supermarket: 3.5 km",
+    "Lakefront promenade: 2.2 km",
+    "Multi-speciality hospital: 0.9 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "private amenities",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 15500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "A studio apartment in Wakad, part of Ashgrove Urban's Coral Gardens. It measures about 512 sq ft. Residents get swimming pool, power backup, yoga deck and more. Best suited to young professionals.",
+   "main_features": [
+    "512 sq ft (373 carpet)",
+    "Floor 14 of 27",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including swimming pool and power backup"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful",
+    "Unfurnished: budget for interiors",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including swimming pool and power backup.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-PUN-0041"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0042",
+   "property_name": "Nimbus Gardens Unit 87, 2 BHK independent house",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "453 Nimbus Road, Wakad, Pune",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 33600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 400000,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 3153,
+   "area_unit": "sqft",
+   "carpet_area": 2250,
+   "built_up_area": 2656,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 1,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse",
+    "24x7 security",
+    "gym",
+    "multi-sport court",
+    "spa",
+    "rainwater harvesting",
+    "EV charging",
+    "community hall",
+    "jogging track",
+    "power backup",
+    "swimming pool"
+   ],
+   "connectivity": [
+    "Metro station: 2.0 km",
+    "International airport: 30 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 3.0 km",
+    "Heritage quarter: 2.0 km",
+    "University campus: 2.5 km",
+    "Sports complex: 2.9 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 92500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Nimbus Gardens by Monsoon Properties offers this independent house in Wakad, Pune. A 1-storey home. It measures about 3,153 sq ft across 2 bedrooms. Connectivity: metro station: 2.0 km, international airport: 30 km. Expect a community feel and quiet residential streets.",
+   "main_features": [
+    "3,153 sq ft (2,250 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "11 amenities including clubhouse and 24x7 security",
+    "Private outdoor space"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 11 amenities, including clubhouse and 24x7 security.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "independent_house",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-PUN-0042"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0043",
+   "property_name": "Quartz Heights A-3407, 1 BHK apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "198 Quartz Road, Kharadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6550000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 77976,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 590,
+   "area_unit": "sqft",
+   "carpet_area": 446,
+   "built_up_area": 524,
+   "furnishing": "semi_furnished",
+   "floor": 34,
+   "total_floors": 35,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "power backup",
+    "24x7 security",
+    "swimming pool",
+    "jogging track",
+    "rooftop terrace",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.8 km",
+    "International airport: 31 km",
+    "Main arterial road: 2.2 km",
+    "Business district: 9.4 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.8 km",
+    "Shopping mall: 2.7 km",
+    "Heritage quarter: 0.8 km",
+    "Supermarket: 0.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 19000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Quartz Heights by Ashgrove Crest Builders offers this apartment in Kharadi, Pune. It measures about 590 sq ft across 1 bedrooms. Connectivity: metro station: 1.8 km, international airport: 31 km. Expect good value per square foot and growing neighbourhood.",
+   "main_features": [
+    "590 sq ft (446 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 34 of 35",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 9% below the typical price per area in Kharadi",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Kharadi.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "pune",
+    "ready",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0043"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0044",
+   "property_name": "Aurora Acres Unit 75, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "288 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 17600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 209524,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1793,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "electricity connection",
+    "water connection",
+    "landscaped park",
+    "gated entry",
+    "street lighting"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.8 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.0 km",
+    "Sports complex: 4.5 km",
+    "Heritage quarter: 3.8 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "A plot in Koregaon Park, part of Amberfield Spaces's Aurora Acres. It measures about 1,793 sq ft. Connectivity: metro station: 4.3 km, international airport: 36 km. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "1,793 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Koregaon Park"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0044"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0045",
+   "property_name": "Nimbus Gardens E-2005, 1 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "62 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9150000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 108929,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 767,
+   "area_unit": "sqft",
+   "carpet_area": 574,
+   "built_up_area": 654,
+   "furnishing": "furnished",
+   "floor": 20,
+   "total_floors": 33,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "gym",
+    "solar panels",
+    "pet park",
+    "co-working lounge",
+    "spa",
+    "children's play area",
+    "indoor games room",
+    "rainwater harvesting",
+    "barbecue area",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 4.2 km",
+    "International airport: 12 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 1.1 km",
+    "Shopping mall: 2.5 km",
+    "Heritage quarter: 1.6 km",
+    "Multi-speciality hospital: 2.6 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 25000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Nimbus Gardens by Monsoon Properties offers this apartment in Wakad, Pune. On floor 20 of 33. Residents get gym, solar panels, pet park and more. Best suited to young professionals.",
+   "main_features": [
+    "767 sq ft (574 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 20 of 33",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including gym and solar panels"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Priced about 13% above the locality's typical range",
+    "Possession planned for September 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including gym and solar panels.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0045"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0046",
+   "property_name": "Nimbus Gardens E-2208, 2 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "262 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 13000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 154762,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1199,
+   "area_unit": "sqft",
+   "carpet_area": 910,
+   "built_up_area": 1025,
+   "furnishing": "unfurnished",
+   "floor": 22,
+   "total_floors": 33,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "gym",
+    "power backup",
+    "barbecue area",
+    "24x7 security",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 33 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 3.8 km",
+    "Sports complex: 2.3 km",
+    "Supermarket: 4.9 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 39000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Wakad, part of Monsoon Properties's Nimbus Gardens. Residents get pet park, gym, power backup and more. Connectivity: metro station: 1.9 km, international airport: 33 km. On floor 22 of 33. It measures about 1,199 sq ft across 2 bedrooms. A fit for high-net-worth buyers.",
+   "main_features": [
+    "1,199 sq ft (910 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 22 of 33",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Wakad"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for March 2027: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0046"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0047",
+   "property_name": "Quartz Heights B-2801, 3 BHK luxury apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "233 Quartz Road, Kharadi, Pune",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 18400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 219048,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1322,
+   "area_unit": "sqft",
+   "carpet_area": 1017,
+   "built_up_area": 1121,
+   "furnishing": "unfurnished",
+   "floor": 28,
+   "total_floors": 35,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "landscaped garden",
+    "spa",
+    "yoga deck",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 1.2 km",
+    "International airport: 13 km",
+    "Main arterial road: 2.2 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.1 km",
+    "University campus: 3.2 km",
+    "Business district: 4.1 km",
+    "Shopping mall: 3.5 km",
+    "Supermarket: 2.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "low-density design",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 50500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Quartz Heights by Ashgrove Crest Builders offers this luxury apartment in Kharadi, Pune. Connectivity: metro station: 1.2 km, international airport: 13 km. It measures about 1,322 sq ft across 3 bedrooms. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,322 sq ft (1,017 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 28 of 35",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-PUN-0047"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0048",
+   "property_name": "Opal Grove A-1605, 3 BHK apartment",
+   "project_name": "Opal Grove",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "430 Opal Road, Hinjewadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 182143,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1878,
+   "area_unit": "sqft",
+   "carpet_area": 1387,
+   "built_up_area": 1592,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse",
+    "24x7 security",
+    "community hall",
+    "senior citizens' corner",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 2.8 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 2.2 km",
+    "Supermarket: 2.8 km",
+    "Sports complex: 2.5 km",
+    "City park: 2.7 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 37000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A apartment in Hinjewadi, part of Monsoon Properties's Opal Grove. On floor 16 of 24. Residents get clubhouse, 24x7 security, community hall and more. A fit for families.",
+   "main_features": [
+    "1,878 sq ft (1,387 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 16 of 24",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Hinjewadi"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Hinjewadi.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0048"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0049",
+   "property_name": "Aurora Acres Unit 5, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "170 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 16900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 201190,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1667,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "gated entry",
+    "street lighting",
+    "landscaped park",
+    "water connection",
+    "internal roads",
+    "clubhouse (planned)"
+   ],
+   "connectivity": [
+    "Metro station: 1.2 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.7 km",
+    "Business district: 12.7 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.5 km",
+    "Supermarket: 2.9 km",
+    "City park: 0.3 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "A plot in Koregaon Park, part of Amberfield Spaces's Aurora Acres. Connectivity: metro station: 1.2 km, international airport: 8 km. A clear, level plot. The building offers gated entry, street lighting, landscaped park. It measures about 1,667 sq ft. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "1,667 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Koregaon Park"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0049"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0050",
+   "property_name": "Nimbus Terraces Unit 93, 5 BHK independent house",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "42 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 33500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 398810,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 3681,
+   "area_unit": "sqft",
+   "carpet_area": 2662,
+   "built_up_area": 3156,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 1,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "clubhouse",
+    "spa",
+    "cinema room",
+    "solar panels",
+    "children's play area",
+    "indoor games room",
+    "gym"
+   ],
+   "connectivity": [
+    "Metro station: 1.8 km",
+    "International airport: 8 km",
+    "Main arterial road: 2.0 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.5 km",
+    "Sports complex: 4.2 km",
+    "Multi-speciality hospital: 2.0 km",
+    "Supermarket: 4.3 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 86500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Hinjewadi, Pune, Nimbus Terraces is a developing project by Whitecap Developments; this listing is a independent house. A 1-storey home. Residents get yoga deck, clubhouse, spa and more. Connectivity: metro station: 1.8 km, international airport: 8 km. Expect a community feel and parks for children.",
+   "main_features": [
+    "3,681 sq ft (2,662 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "independent_house",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-PUN-0050"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0051",
+   "property_name": "Nimbus Gardens F-1402, 1 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "99 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 71429,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 533,
+   "area_unit": "sqft",
+   "carpet_area": 393,
+   "built_up_area": 467,
+   "furnishing": "semi_furnished",
+   "floor": 14,
+   "total_floors": 33,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "rainwater harvesting",
+    "spa",
+    "concierge",
+    "landscaped garden",
+    "co-working lounge",
+    "24x7 security",
+    "senior citizens' corner",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 1.0 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.7 km",
+    "Business district: 9.1 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.0 km",
+    "Business district: 1.2 km",
+    "Sports complex: 1.6 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "nightlife close by",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 15500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Nimbus Gardens, Wakad, developed by Monsoon Properties. Connectivity: metro station: 1.0 km, international airport: 28 km. It measures about 533 sq ft across 1 bedrooms. Residents get rainwater harvesting, spa, concierge and more. Best suited to young professionals.",
+   "main_features": [
+    "533 sq ft (393 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 14 of 33",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 1.0 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Priced about 13% above the locality's typical range",
+    "Possession planned for June 2027: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 1.0 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "near-transit",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0051"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0052",
+   "property_name": "Quartz Heights B-1808, 3 BHK apartment",
+   "project_name": "Quartz Heights",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Kharadi",
+   "address": "426 Quartz Road, Kharadi, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 54500,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 649,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1584,
+   "area_unit": "sqft",
+   "carpet_area": 1133,
+   "built_up_area": 1344,
+   "furnishing": "unfurnished",
+   "floor": 18,
+   "total_floors": 35,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "EV charging",
+    "barbecue area",
+    "solar panels",
+    "spa",
+    "indoor games room",
+    "community hall",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 2.3 km",
+    "International airport: 27 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.8 km",
+    "Supermarket: 2.6 km",
+    "Heritage quarter: 2.6 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Quartz Heights by Ashgrove Crest Builders offers this apartment in Kharadi, Pune. Connectivity: metro station: 2.3 km, international airport: 27 km. It measures about 1,584 sq ft across 3 bedrooms. On floor 18 of 35. Residents get jogging track, EV charging, barbecue area and more. A fit for families.",
+   "main_features": [
+    "1,584 sq ft (1,133 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 18 of 35",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kharadi"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "pune",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0052"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0053",
+   "property_name": "Nimbus Gardens E-3206, 3 BHK apartment",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "443 Nimbus Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 19800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 235714,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1725,
+   "area_unit": "sqft",
+   "carpet_area": 1324,
+   "built_up_area": 1472,
+   "furnishing": "unfurnished",
+   "floor": 32,
+   "total_floors": 33,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "EV charging",
+    "24x7 security",
+    "jogging track",
+    "solar panels",
+    "co-working lounge",
+    "children's play area",
+    "community hall",
+    "gym",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 29 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 5.0 km",
+    "Supermarket: 3.8 km",
+    "International school: 2.3 km",
+    "University campus: 4.1 km",
+    "Lakefront promenade: 3.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 52500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Wakad, part of Monsoon Properties's Nimbus Gardens. Connectivity: metro station: 4.3 km, international airport: 29 km. It measures about 1,725 sq ft across 3 bedrooms. On floor 32 of 33. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,725 sq ft (1,324 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 32 of 33",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including rainwater harvesting and EV charging",
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Possession planned for September 2028: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including rainwater harvesting and EV charging.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0053"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0054",
+   "property_name": "Aurora Acres Unit 22, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "161 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 52700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 627381,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 4889,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse (planned)",
+    "street lighting",
+    "electricity connection",
+    "internal roads",
+    "water connection",
+    "landscaped park"
+   ],
+   "connectivity": [
+    "Metro station: 3.9 km",
+    "International airport: 38 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 9.4 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.1 km",
+    "Supermarket: 1.5 km",
+    "Heritage quarter: 2.1 km",
+    "Business district: 3.6 km",
+    "International school: 0.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "In Koregaon Park, Pune, Aurora Acres is a ready project by Amberfield Spaces; this listing is a plot. It measures about 4,889 sq ft. A clear, level plot. Best suited to buyers who want to build their own home.",
+   "main_features": [
+    "4,889 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Koregaon Park"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.9 km away; a car is useful",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0054"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0055",
+   "property_name": "Aurora Acres Unit 51, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "116 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 26700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 317857,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 2919,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "street lighting",
+    "water connection",
+    "clubhouse (planned)",
+    "electricity connection",
+    "internal roads"
+   ],
+   "connectivity": [
+    "Metro station: 2.4 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.6 km",
+    "Shopping mall: 4.7 km",
+    "Lakefront promenade: 2.5 km",
+    "Supermarket: 3.8 km",
+    "University campus: 2.2 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "This plot sits in Aurora Acres, Koregaon Park, developed by Amberfield Spaces. Connectivity: metro station: 2.4 km, international airport: 9 km. The building offers street lighting, water connection, clubhouse (planned). A clear, level plot. Best suited to buyers who want to build their own home.",
+   "main_features": [
+    "2,919 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Koregaon Park",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Koregaon Park.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0055"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0056",
+   "property_name": "Nimbus Terraces Unit 40, 2 BHK independent house",
+   "project_name": "Nimbus Terraces",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Hinjewadi",
+   "address": "329 Nimbus Road, Hinjewadi, Pune",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 23000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 273810,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 2737,
+   "area_unit": "sqft",
+   "carpet_area": 1940,
+   "built_up_area": 2331,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "24x7 security",
+    "EV charging",
+    "rooftop terrace",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 1.8 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 0.6 km",
+    "Lakefront promenade: 2.7 km",
+    "University campus: 0.5 km",
+    "Multi-speciality hospital: 2.4 km",
+    "Supermarket: 3.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 65500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A independent house in Hinjewadi, part of Whitecap Developments's Nimbus Terraces. Connectivity: metro station: 1.8 km, international airport: 27 km. It measures about 2,737 sq ft across 2 bedrooms. Expect a community feel and parks for children.",
+   "main_features": [
+    "2,737 sq ft (1,940 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2030: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "independent_house",
+    "new_launch",
+    "pune",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-PUN-0056"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0057",
+   "property_name": "Nimbus Gardens E-3305, 3 BHK penthouse",
+   "project_name": "Nimbus Gardens",
+   "developer": "Monsoon Properties",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "51 Nimbus Road, Wakad, Pune",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 104000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 1238095,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 6192,
+   "area_unit": "sqft",
+   "carpet_area": 4454,
+   "built_up_area": 5318,
+   "furnishing": "semi_furnished",
+   "floor": 33,
+   "total_floors": 33,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "rooftop terrace",
+    "yoga deck",
+    "24x7 security",
+    "co-working lounge",
+    "clubhouse",
+    "swimming pool",
+    "jogging track",
+    "landscaped garden",
+    "pet park",
+    "community hall",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Metro station: 4.1 km",
+    "International airport: 23 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 3.6 km",
+    "Supermarket: 3.6 km",
+    "Heritage quarter: 3.8 km",
+    "Sports complex: 1.9 km",
+    "Lakefront promenade: 4.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 260000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Wakad, Pune, Nimbus Gardens is a developing project by Monsoon Properties; this listing is a penthouse. It measures about 6,192 sq ft across 3 bedrooms. On floor 33 of 33. Best suited to families.",
+   "main_features": [
+    "6,192 sq ft (4,454 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 33 of 33",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including rooftop terrace and yoga deck",
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Possession planned for December 2029: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The project has 11 amenities, including rooftop terrace and yoga deck.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "pune",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-IN-PUN-0057"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0058",
+   "property_name": "Aurora Acres Unit 110, plot",
+   "project_name": "Aurora Acres",
+   "developer": "Amberfield Spaces",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Koregaon Park",
+   "address": "259 Aurora Road, Koregaon Park, Pune",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 33000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 392857,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 3415,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "water connection",
+    "gated entry",
+    "clubhouse (planned)",
+    "internal roads",
+    "electricity connection",
+    "street lighting",
+    "landscaped park"
+   ],
+   "connectivity": [
+    "Metro station: 3.9 km",
+    "International airport: 30 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.6 km",
+    "Business district: 2.1 km",
+    "Supermarket: 1.9 km",
+    "University campus: 4.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.5,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "This plot sits in Aurora Acres, Koregaon Park, developed by Amberfield Spaces. The building offers water connection, gated entry, clubhouse (planned). A clear, level plot. It measures about 3,415 sq ft. Connectivity: metro station: 3.9 km, international airport: 30 km. Best suited to buyers who want to build their own home.",
+   "main_features": [
+    "3,415 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Koregaon Park"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.9 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "investment",
+    "land",
+    "plot",
+    "pune",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-PUN-0058"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0059",
+   "property_name": "Coral Gardens A-1505, 1 BHK flat",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "234 Coral Road, Wakad, Pune",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 8300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 98810,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 752,
+   "area_unit": "sqft",
+   "carpet_area": 538,
+   "built_up_area": 669,
+   "furnishing": "semi_furnished",
+   "floor": 15,
+   "total_floors": 27,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "clubhouse",
+    "cinema room",
+    "power backup",
+    "indoor games room",
+    "gym",
+    "spa",
+    "jogging track",
+    "concierge",
+    "landscaped garden",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 18 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.3 km",
+    "University campus: 4.1 km",
+    "International school: 3.0 km",
+    "Business district: 4.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "private amenities",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 25500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "In Wakad, Pune, Coral Gardens is a ready project by Ashgrove Urban; this listing is a flat. It measures about 752 sq ft across 1 bedrooms. On floor 15 of 27. Connectivity: metro station: 0.4 km, international airport: 18 km. Residents get rainwater harvesting, clubhouse, cinema room and more. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "752 sq ft (538 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 15 of 27",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away",
+    "11 amenities including rainwater harvesting and clubhouse"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including rainwater harvesting and clubhouse.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "investment",
+    "near-transit",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-PUN-0059"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-PUN-0060",
+   "property_name": "Coral Gardens A-0508, 1 BHK apartment",
+   "project_name": "Coral Gardens",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Pune",
+   "locality": "Wakad",
+   "address": "369 Coral Road, Wakad, Pune",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 79762,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 629,
+   "area_unit": "sqft",
+   "carpet_area": 489,
+   "built_up_area": 538,
+   "furnishing": "furnished",
+   "floor": 5,
+   "total_floors": 27,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "rooftop terrace",
+    "24x7 security",
+    "landscaped garden",
+    "rainwater harvesting",
+    "jogging track",
+    "senior citizens' corner",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 2.7 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.1 km",
+    "University campus: 2.3 km",
+    "Sports complex: 4.9 km",
+    "Supermarket: 0.5 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 15500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Coral Gardens, Wakad, developed by Ashgrove Urban. Residents get barbecue area, rooftop terrace, 24x7 security and more. Connectivity: metro station: 3.4 km, international airport: 16 km. Best suited to young professionals.",
+   "main_features": [
+    "629 sq ft (489 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 5 of 27",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Wakad"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "premium",
+    "pune",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-PUN-0060"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  }
+ ]
+}

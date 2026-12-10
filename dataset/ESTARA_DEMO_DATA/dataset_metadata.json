@@ -1,0 +1,37 @@
+{
+ "schema_version": "1.0",
+ "generated_on": "2026-11-28",
+ "seed": 20261128,
+ "total_records": 1182,
+ "demo_status": "FICTIONAL DEMO PROPERTY \u2014 NOT A REAL LISTING",
+ "files": [
+  "properties_india/properties_bengaluru.json",
+  "properties_india/properties_chennai.json",
+  "properties_india/properties_delhi_ncr.json",
+  "properties_india/properties_hyderabad.json",
+  "properties_india/properties_kolkata.json",
+  "properties_india/properties_mumbai.json",
+  "properties_india/properties_other_india.json",
+  "properties_india/properties_pune.json",
+  "properties_international/properties_canada.json",
+  "properties_international/properties_dubai.json",
+  "properties_international/properties_other_international.json",
+  "properties_international/properties_uk.json",
+  "properties_international/properties_usa.json"
+ ],
+ "usd_rates": {
+  "as_of": "2026-11-01",
+  "units_per_usd": {
+   "USD": 1,
+   "INR": 84.0,
+   "AED": 3.6725,
+   "GBP": 0.79,
+   "EUR": 0.93,
+   "CAD": 1.38,
+   "SGD": 1.34,
+   "AUD": 1.52
+  },
+  "note": "Approximate; the original price and currency are authoritative."
+ },
+ "csv_list_separator": " | "
+}

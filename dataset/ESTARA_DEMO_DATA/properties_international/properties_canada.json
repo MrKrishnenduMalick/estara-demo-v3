@@ -1,0 +1,5986 @@
+{
+ "schema_version": "1.0",
+ "market": "canada",
+ "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING",
+ "count": 60,
+ "properties": [
+  {
+   "property_id": "EST-CA-TOR-0001",
+   "property_name": "Lumen Business Park B-0708, 1-bedroom mixed-use unit",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "352 Lumen Road, North York, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 595000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 431159,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 562,
+   "area_unit": "sqft",
+   "carpet_area": 527,
+   "built_up_area": 562,
+   "furnishing": "semi_furnished",
+   "floor": 7,
+   "total_floors": 16,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "community hall",
+    "clubhouse",
+    "senior citizens' corner",
+    "yoga deck",
+    "multi-sport court",
+    "spa"
+   ],
+   "connectivity": [
+    "Transit station: 4.4 km",
+    "International airport: 22 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 11.4 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 1.7 km",
+    "International school: 3.0 km",
+    "University campus: 3.5 km",
+    "Sports complex: 2.1 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 2150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Lumen Business Park by Tidewell Realty Works offers this mixed-use unit in North York, Toronto. It measures about 562 sq ft across 1 bedrooms. On floor 7 of 16. Connectivity: transit station: 4.4 km, international airport: 22 km. The building offers community hall, clubhouse, senior citizens' corner. Expect short commute to offices and walkable streets.",
+   "main_features": [
+    "562 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 7 of 16",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value mixed-use unit in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.4 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "mixed_use",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0002",
+   "property_name": "Umber Square F-2003, 3-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "194 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1730000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1253623,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1484,
+   "area_unit": "sqft",
+   "carpet_area": 1398,
+   "built_up_area": 1484,
+   "furnishing": "furnished",
+   "floor": 20,
+   "total_floors": 21,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "community hall",
+    "solar panels",
+    "EV charging",
+    "multi-sport court",
+    "yoga deck",
+    "concierge",
+    "rainwater harvesting",
+    "indoor games room",
+    "barbecue area",
+    "rooftop terrace",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Transit station: 1.3 km",
+    "International airport: 42 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.4 km",
+    "Supermarket: 2.1 km",
+    "Heritage quarter: 2.7 km",
+    "Sports complex: 3.2 km",
+    "International school: 1.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "parks for children",
+    "schools within a short drive",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 5500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Etobicoke, Toronto, Umber Square is a developing project by Emberly Living; this listing is a apartment. On floor 20 of 21. Residents get community hall, solar panels, EV charging and more. Connectivity: transit station: 1.3 km, international airport: 42 km. Best suited to families.",
+   "main_features": [
+    "1,484 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 20 of 21",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including community hall and solar panels",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "The project has 11 amenities, including community hall and solar panels.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0003",
+   "property_name": "Lumen Business Park C-0303, office space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "410 Lumen Road, North York, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1985000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1438406,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2051,
+   "area_unit": "sqft",
+   "carpet_area": 1859,
+   "built_up_area": 2051,
+   "furnishing": "semi_furnished",
+   "floor": 3,
+   "total_floors": 16,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "CCTV surveillance",
+    "power backup",
+    "conference rooms",
+    "loading bay",
+    "visitor parking",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 1.9 km",
+    "International airport: 20 km",
+    "Main arterial road: 1.0 km",
+    "Business district: 9.1 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 4.8 km",
+    "Heritage quarter: 2.0 km",
+    "City park: 3.5 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": 6450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in North York, part of Tidewell Realty Works's Lumen Business Park. It measures about 2,051 sq ft. The building offers CCTV surveillance, power backup, conference rooms. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,051 sq ft",
+    "Floor 3 of 16",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0004",
+   "property_name": "Cascade Workspaces B-0003, retail space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "429 Cascade Road, Etobicoke, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1165000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 844203,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 877,
+   "area_unit": "sqft",
+   "carpet_area": 796,
+   "built_up_area": 877,
+   "furnishing": "furnished",
+   "floor": 0,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "limited",
+   "amenities": [
+    "high-speed lifts",
+    "24x7 security",
+    "EV charging",
+    "conference rooms",
+    "food court",
+    "loading bay",
+    "CCTV surveillance",
+    "power backup"
+   ],
+   "connectivity": [
+    "Transit station: 4.0 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.8 km",
+    "Business district: 2.7 km",
+    "Supermarket: 0.8 km",
+    "Multi-speciality hospital: 1.5 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 3600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Etobicoke, Toronto, Cascade Workspaces is a developing project by Driftwood Crest Builders; this listing is a retail space. It measures about 877 sq ft. The building offers high-speed lifts, 24x7 security, EV charging. On the ground floor of a 12-storey building. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "877 sq ft",
+    "Floor 0 of 12",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in Etobicoke"
+   ],
+   "advantages": [
+    "Fully furnished",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "retail",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0005",
+   "property_name": "Cascade Workspaces A-0006, retail space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "90 Cascade Road, Etobicoke, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 363000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 263043,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 292,
+   "area_unit": "sqft",
+   "carpet_area": 270,
+   "built_up_area": 292,
+   "furnishing": "furnished",
+   "floor": 0,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "conference rooms",
+    "loading bay",
+    "food court",
+    "power backup",
+    "CCTV surveillance",
+    "central air-conditioning"
+   ],
+   "connectivity": [
+    "Transit station: 3.3 km",
+    "International airport: 26 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.8 km",
+    "Sports complex: 0.8 km",
+    "Supermarket: 1.8 km",
+    "International school: 3.2 km",
+    "Heritage quarter: 2.5 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 1150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Cascade Workspaces by Driftwood Crest Builders offers this retail space in Etobicoke, Toronto. The building offers conference rooms, loading bay, food court. On the ground floor of a 12-storey building. It measures about 292 sq ft. Connectivity: transit station: 3.3 km, international airport: 26 km. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "292 sq ft",
+    "Floor 0 of 12",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 8% below the typical price per area in Etobicoke",
+    "Fully furnished",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful",
+    "Possession planned for March 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Etobicoke.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "retail",
+    "sale",
+    "toronto",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0006",
+   "property_name": "Lumen Business Park A-0907, office space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "358 Lumen Road, North York, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2065000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1496377,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2134,
+   "area_unit": "sqft",
+   "carpet_area": 2018,
+   "built_up_area": 2134,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 16,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "24x7 security",
+    "conference rooms",
+    "high-speed lifts",
+    "central air-conditioning",
+    "reception lobby"
+   ],
+   "connectivity": [
+    "Transit station: 3.5 km",
+    "International airport: 18 km",
+    "Main arterial road: 1.0 km",
+    "Business district: 11.7 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.4 km",
+    "University campus: 2.4 km",
+    "Sports complex: 4.1 km",
+    "Business district: 0.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.6,
+    "estimated_monthly_rent": 7900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Lumen Business Park, North York, developed by Tidewell Realty Works. It measures about 2,134 sq ft. The building offers power backup, 24x7 security, conference rooms. Expect cafés and restaurants nearby and nightlife close by.",
+   "main_features": [
+    "2,134 sq ft",
+    "Floor 9 of 16",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0007",
+   "property_name": "Cascade Workspaces A-0406, 1-bedroom mixed-use unit",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "102 Cascade Road, Etobicoke, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 620000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 449275,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 660,
+   "area_unit": "sqft",
+   "carpet_area": 607,
+   "built_up_area": 660,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 12,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "jogging track",
+    "community hall",
+    "cinema room",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Transit station: 3.4 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 4.1 km",
+    "Shopping mall: 0.7 km",
+    "Lakefront promenade: 1.7 km",
+    "Sports complex: 0.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 2100,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Etobicoke, Toronto, Cascade Workspaces is a developing project by Driftwood Crest Builders; this listing is a mixed-use unit. It measures about 660 sq ft across 1 bedrooms. The building offers indoor games room, jogging track, community hall. On floor 4 of 12. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "660 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 4 of 12",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value mixed-use unit in Etobicoke"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "mixed_use",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0008",
+   "property_name": "Umber Square C-2102, 4-bedroom penthouse",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "348 Umber Road, Etobicoke, Toronto",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 3365000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 2438406,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2203,
+   "area_unit": "sqft",
+   "carpet_area": 2032,
+   "built_up_area": 2203,
+   "furnishing": "semi_furnished",
+   "floor": 21,
+   "total_floors": 21,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "EV charging",
+    "rainwater harvesting",
+    "power backup",
+    "rooftop terrace",
+    "multi-sport court",
+    "barbecue area",
+    "swimming pool",
+    "community hall",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Transit station: 3.4 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 3.4 km",
+    "International school: 1.3 km",
+    "Heritage quarter: 1.2 km",
+    "Lakefront promenade: 4.0 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 9800,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Umber Square by Emberly Living offers this penthouse in Etobicoke, Toronto. Connectivity: transit station: 3.4 km, international airport: 28 km. Residents get concierge, EV charging, rainwater harvesting and more. Expect a community feel and quiet residential streets.",
+   "main_features": [
+    "2,203 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 21 of 21",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including concierge and EV charging",
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including concierge and EV charging.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-CA-TOR-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0009",
+   "property_name": "Cascade Workspaces B-1102, 2-bedroom mixed-use unit",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "196 Cascade Road, Etobicoke, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 1105000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 800725,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1151,
+   "area_unit": "sqft",
+   "carpet_area": 1093,
+   "built_up_area": 1151,
+   "furnishing": "semi_furnished",
+   "floor": 11,
+   "total_floors": 12,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "rooftop terrace",
+    "indoor games room",
+    "children's play area",
+    "power backup",
+    "swimming pool",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Transit station: 0.4 km",
+    "International airport: 17 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 3.2 km",
+    "Sports complex: 0.6 km",
+    "Business district: 4.9 km",
+    "Shopping mall: 0.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 3950,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "This mixed-use unit sits in Cascade Workspaces, Etobicoke, developed by Driftwood Crest Builders. Connectivity: transit station: 0.4 km, international airport: 17 km. It measures about 1,151 sq ft across 2 bedrooms. The building offers rooftop terrace, indoor games room, children's play area. Expect good value per square foot and short commute to offices.",
+   "main_features": [
+    "1,151 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 11 of 12",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.4 km away",
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 10% below the typical price per area in Etobicoke"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.4 km away.",
+    "Per square foot, it is priced below similar homes in Etobicoke.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "mixed_use",
+    "near-transit",
+    "sale",
+    "toronto",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0010",
+   "property_name": "Cascade Workspaces B-1004, 1-bedroom mixed-use unit",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "278 Cascade Road, Etobicoke, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 600000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 434783,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 610,
+   "area_unit": "sqft",
+   "carpet_area": 572,
+   "built_up_area": 610,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 12,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "co-working lounge",
+    "solar panels",
+    "24x7 security",
+    "indoor games room",
+    "power backup"
+   ],
+   "connectivity": [
+    "Transit station: 0.7 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.8 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.9 km",
+    "Multi-speciality hospital: 2.7 km",
+    "Supermarket: 3.5 km",
+    "Business district: 1.0 km",
+    "International school: 4.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 2150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This mixed-use unit sits in Cascade Workspaces, Etobicoke, developed by Driftwood Crest Builders. It measures about 610 sq ft across 1 bedrooms. On floor 10 of 12. Best suited to young professionals.",
+   "main_features": [
+    "610 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 10 of 12",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.7 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2028: a wait before moving in",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.7 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "mixed_use",
+    "near-transit",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0011",
+   "property_name": "Umber Square Unit 97, 3-bedroom townhouse",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "179 Umber Road, Etobicoke, Toronto",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1505000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1090580,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1561,
+   "area_unit": "sqft",
+   "carpet_area": 1421,
+   "built_up_area": 1561,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "cinema room",
+    "community hall",
+    "solar panels",
+    "rainwater harvesting",
+    "children's play area",
+    "swimming pool",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Transit station: 2.8 km",
+    "International airport: 27 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 8.0 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.8 km",
+    "City park: 3.8 km",
+    "Heritage quarter: 1.4 km",
+    "Shopping mall: 2.2 km",
+    "Multi-speciality hospital: 4.2 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "parks for children",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 5150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This townhouse sits in Umber Square, Etobicoke, developed by Emberly Living. Connectivity: transit station: 2.8 km, international airport: 27 km. It measures about 1,561 sq ft across 3 bedrooms. Expect concierge-style living and schools within a short drive.",
+   "main_features": [
+    "1,561 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value townhouse in Etobicoke"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "townhouse",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-CA-TOR-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0012",
+   "property_name": "Cascade Workspaces A-0805, office space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "216 Cascade Road, Etobicoke, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 3110000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 2253623,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 3394,
+   "area_unit": "sqft",
+   "carpet_area": 3219,
+   "built_up_area": 3394,
+   "furnishing": "furnished",
+   "floor": 8,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "loading bay",
+    "visitor parking",
+    "EV charging",
+    "central air-conditioning",
+    "CCTV surveillance",
+    "reception lobby",
+    "24x7 security",
+    "conference rooms"
+   ],
+   "connectivity": [
+    "Transit station: 2.9 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.4 km",
+    "International school: 0.3 km",
+    "Business district: 2.9 km",
+    "Heritage quarter: 4.9 km",
+    "Supermarket: 1.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 11650,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Etobicoke, part of Driftwood Crest Builders's Cascade Workspaces. It measures about 3,394 sq ft. The building offers loading bay, visitor parking, EV charging. Expect growing neighbourhood and short commute to offices.",
+   "main_features": [
+    "3,394 sq ft",
+    "Floor 8 of 12",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in Etobicoke"
+   ],
+   "advantages": [
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0013",
+   "property_name": "Lumen Business Park A-0007, retail space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "210 Lumen Road, North York, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2295000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1663043,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1606,
+   "area_unit": "sqft",
+   "carpet_area": 1456,
+   "built_up_area": 1606,
+   "furnishing": "semi_furnished",
+   "floor": 0,
+   "total_floors": 16,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "loading bay",
+    "reception lobby",
+    "CCTV surveillance",
+    "visitor parking",
+    "food court"
+   ],
+   "connectivity": [
+    "Transit station: 3.4 km",
+    "International airport: 24 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.4 km",
+    "Business district: 1.9 km",
+    "Lakefront promenade: 0.8 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 7650,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Lumen Business Park, North York, developed by Tidewell Realty Works. It measures about 1,606 sq ft. The building offers loading bay, reception lobby, CCTV surveillance. Expect nightlife close by and walkable streets.",
+   "main_features": [
+    "1,606 sq ft",
+    "Floor 0 of 16",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0014",
+   "property_name": "Cascade Workspaces B-1106, 2-bedroom mixed-use unit",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "175 Cascade Road, Etobicoke, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 1000000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 724638,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1045,
+   "area_unit": "sqft",
+   "carpet_area": 976,
+   "built_up_area": 1045,
+   "furnishing": "unfurnished",
+   "floor": 11,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "limited",
+   "amenities": [
+    "senior citizens' corner",
+    "covered parking",
+    "cinema room",
+    "landscaped garden",
+    "spa",
+    "power backup"
+   ],
+   "connectivity": [
+    "Transit station: 1.5 km",
+    "International airport: 11 km",
+    "Main arterial road: 0.2 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 3.5 km",
+    "Business district: 4.3 km",
+    "Supermarket: 2.3 km",
+    "International school: 2.4 km",
+    "City park: 0.4 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 3000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "Cascade Workspaces by Driftwood Crest Builders offers this mixed-use unit in Etobicoke, Toronto. It measures about 1,045 sq ft across 2 bedrooms. The building offers senior citizens' corner, covered parking, cinema room. On floor 11 of 12. Best suited to first-time buyers.",
+   "main_features": [
+    "1,045 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 11 of 12",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 8% below the typical price per area in Etobicoke"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Etobicoke.",
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "mixed_use",
+    "sale",
+    "toronto",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0015",
+   "property_name": "Lumen Business Park A-0003, retail space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "250 Lumen Road, North York, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1605000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1163043,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1066,
+   "area_unit": "sqft",
+   "carpet_area": 982,
+   "built_up_area": 1066,
+   "furnishing": "furnished",
+   "floor": 0,
+   "total_floors": 16,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "visitor parking",
+    "high-speed lifts",
+    "food court",
+    "power backup",
+    "fibre connectivity",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Transit station: 3.2 km",
+    "International airport: 32 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.5 km",
+    "Shopping mall: 4.8 km",
+    "Supermarket: 1.1 km",
+    "International school: 4.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 5750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In North York, Toronto, Lumen Business Park is a ready project by Tidewell Realty Works; this listing is a retail space. It measures about 1,066 sq ft. On the ground floor of a 16-storey building. The building offers 24x7 security, visitor parking, high-speed lifts. Expect cafés and restaurants nearby and walkable streets.",
+   "main_features": [
+    "1,066 sq ft",
+    "Floor 0 of 16",
+    "Furnished"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0016",
+   "property_name": "Lumen Business Park B-0901, office space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "141 Lumen Road, North York, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1965000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1423913,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1941,
+   "area_unit": "sqft",
+   "carpet_area": 1841,
+   "built_up_area": 1941,
+   "furnishing": "furnished",
+   "floor": 9,
+   "total_floors": 16,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "central air-conditioning",
+    "high-speed lifts",
+    "loading bay",
+    "power backup",
+    "conference rooms",
+    "visitor parking",
+    "reception lobby",
+    "food court"
+   ],
+   "connectivity": [
+    "Transit station: 0.5 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 14.5 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.8 km",
+    "University campus: 3.8 km",
+    "Sports complex: 4.9 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 5900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in North York, part of Tidewell Realty Works's Lumen Business Park. Connectivity: transit station: 0.5 km, international airport: 32 km. On floor 9 of 16. It measures about 1,941 sq ft. The building offers central air-conditioning, high-speed lifts, loading bay. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "1,941 sq ft",
+    "Floor 9 of 16",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.5 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.5 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0017",
+   "property_name": "Umber Square D-1502, 2-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "131 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 890000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 644928,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 828,
+   "area_unit": "sqft",
+   "carpet_area": 751,
+   "built_up_area": 828,
+   "furnishing": "semi_furnished",
+   "floor": 15,
+   "total_floors": 21,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "indoor games room",
+    "power backup",
+    "community hall",
+    "children's play area",
+    "solar panels",
+    "gym",
+    "landscaped garden",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Transit station: 0.5 km",
+    "International airport: 22 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 12.8 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 3.9 km",
+    "Heritage quarter: 3.5 km",
+    "Business district: 1.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "low-density design",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 2850,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "In Etobicoke, Toronto, Umber Square is a developing project by Emberly Living; this listing is a apartment. Connectivity: transit station: 0.5 km, international airport: 22 km. Residents get indoor games room, power backup, community hall and more. It measures about 828 sq ft across 2 bedrooms. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "828 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 15 of 21",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.5 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.5 km away.",
+    "Only a few units of this type are listed as available.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "near-transit",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0018",
+   "property_name": "Lumen Business Park C-1002, office space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "463 Lumen Road, North York, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 3355000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 2431159,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 3428,
+   "area_unit": "sqft",
+   "carpet_area": 3263,
+   "built_up_area": 3428,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 16,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "fibre connectivity",
+    "loading bay",
+    "CCTV surveillance",
+    "EV charging",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "Transit station: 0.5 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 9.2 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.2 km",
+    "Sports complex: 1.4 km",
+    "Business district: 0.7 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 12600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Lumen Business Park by Tidewell Realty Works offers this office space in North York, Toronto. On floor 10 of 16. The building offers power backup, fibre connectivity, loading bay. Connectivity: transit station: 0.5 km, international airport: 39 km. It measures about 3,428 sq ft. Expect nightlife close by and short commute to offices.",
+   "main_features": [
+    "3,428 sq ft",
+    "Floor 10 of 16",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.5 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.5 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0019",
+   "property_name": "Umber Square E-0903, 1-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "450 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 640000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 463768,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 598,
+   "area_unit": "sqft",
+   "carpet_area": 539,
+   "built_up_area": 598,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 21,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "limited",
+   "amenities": [
+    "landscaped garden",
+    "co-working lounge",
+    "pet park",
+    "rooftop terrace",
+    "spa"
+   ],
+   "connectivity": [
+    "Transit station: 3.8 km",
+    "International airport: 38 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 3.4 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.2 km",
+    "Supermarket: 1.9 km",
+    "Multi-speciality hospital: 3.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 2200,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Umber Square, Etobicoke, developed by Emberly Living. Connectivity: transit station: 3.8 km, international airport: 38 km. Residents get landscaped garden, co-working lounge, pet park and more. On floor 9 of 21. It measures about 598 sq ft across 1 bedrooms. Expect low-density design and skyline or water views.",
+   "main_features": [
+    "598 sq ft",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 9 of 21",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Etobicoke"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.8 km away; a car is useful",
+    "Possession planned for December 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0020",
+   "property_name": "Cascade Workspaces A-0502, office space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "205 Cascade Road, Etobicoke, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 483000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 350000,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 554,
+   "area_unit": "sqft",
+   "carpet_area": 511,
+   "built_up_area": 554,
+   "furnishing": "unfurnished",
+   "floor": 5,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "conference rooms",
+    "loading bay",
+    "fibre connectivity",
+    "central air-conditioning",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 3.6 km",
+    "International airport: 24 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 1.0 km",
+    "City park: 4.3 km",
+    "Heritage quarter: 3.9 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.7,
+    "estimated_monthly_rent": 1900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Cascade Workspaces, Etobicoke, developed by Driftwood Crest Builders. It measures about 554 sq ft. The building offers EV charging, conference rooms, loading bay. Connectivity: transit station: 3.6 km, international airport: 24 km. Expect growing neighbourhood and short commute to offices.",
+   "main_features": [
+    "554 sq ft",
+    "Floor 5 of 12",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in Etobicoke"
+   ],
+   "advantages": [
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful",
+    "Possession planned for March 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0021",
+   "property_name": "Umber Square C-1806, 4-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "187 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2175000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1576087,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2136,
+   "area_unit": "sqft",
+   "carpet_area": 1948,
+   "built_up_area": 2136,
+   "furnishing": "unfurnished",
+   "floor": 18,
+   "total_floors": 21,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "yoga deck",
+    "EV charging",
+    "barbecue area",
+    "rooftop terrace",
+    "community hall",
+    "swimming pool",
+    "pet park"
+   ],
+   "connectivity": [
+    "Transit station: 3.1 km",
+    "International airport: 21 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 11.0 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 3.3 km",
+    "International school: 1.6 km",
+    "City park: 2.1 km",
+    "Supermarket: 4.9 km",
+    "University campus: 0.6 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "private amenities",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 7250,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Umber Square by Emberly Living offers this apartment in Etobicoke, Toronto. Connectivity: transit station: 3.1 km, international airport: 21 km. It measures about 2,136 sq ft across 4 bedrooms. On floor 18 of 21. Residents get concierge, yoga deck, EV charging and more. Best suited to families.",
+   "main_features": [
+    "2,136 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 18 of 21",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Possession planned for December 2027: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0022",
+   "property_name": "Lumen Business Park B-1004, 1-bedroom mixed-use unit",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "122 Lumen Road, North York, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 675000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 489130,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 607,
+   "area_unit": "sqft",
+   "carpet_area": 561,
+   "built_up_area": 607,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 16,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "community hall",
+    "concierge",
+    "pet park",
+    "EV charging",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Transit station: 2.4 km",
+    "International airport: 22 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 4.1 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.2 km",
+    "Business district: 3.4 km",
+    "Heritage quarter: 1.3 km",
+    "Multi-speciality hospital: 4.3 km",
+    "International school: 2.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 2050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This mixed-use unit sits in Lumen Business Park, North York, developed by Tidewell Realty Works. The building offers community hall, concierge, pet park. Connectivity: transit station: 2.4 km, international airport: 22 km. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "607 sq ft",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 10 of 16",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value mixed-use unit in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "mixed_use",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0023",
+   "property_name": "Lumen Business Park B-1302, 2-bedroom mixed-use unit",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "80 Lumen Road, North York, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 1335000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 967391,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1167,
+   "area_unit": "sqft",
+   "carpet_area": 1056,
+   "built_up_area": 1167,
+   "furnishing": "furnished",
+   "floor": 13,
+   "total_floors": 16,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "jogging track",
+    "children's play area",
+    "co-working lounge",
+    "cinema room",
+    "swimming pool",
+    "clubhouse",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Transit station: 4.4 km",
+    "International airport: 8 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 4.6 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.7 km",
+    "Multi-speciality hospital: 3.5 km",
+    "Lakefront promenade: 2.7 km",
+    "Shopping mall: 4.2 km",
+    "Sports complex: 2.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 5000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A mixed-use unit in North York, part of Tidewell Realty Works's Lumen Business Park. Connectivity: transit station: 4.4 km, international airport: 8 km. The building offers 24x7 security, jogging track, children's play area. It measures about 1,167 sq ft across 2 bedrooms. On floor 13 of 16. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "1,167 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 13 of 16",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.4 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "mixed_use",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0024",
+   "property_name": "Lumen Business Park C-0507, 1-bedroom mixed-use unit",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "62 Lumen Road, North York, Toronto",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 645000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 467391,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 583,
+   "area_unit": "sqft",
+   "carpet_area": 535,
+   "built_up_area": 583,
+   "furnishing": "furnished",
+   "floor": 5,
+   "total_floors": 16,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "cinema room",
+    "covered parking",
+    "power backup",
+    "rooftop terrace",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 0.4 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 1.5 km",
+    "Supermarket: 0.4 km",
+    "Sports complex: 3.7 km",
+    "University campus: 2.3 km",
+    "Multi-speciality hospital: 0.8 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 2150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This mixed-use unit sits in Lumen Business Park, North York, developed by Tidewell Realty Works. It measures about 583 sq ft across 1 bedrooms. On floor 5 of 16. Connectivity: transit station: 0.4 km, international airport: 36 km. Expect short commute to offices and walkable streets.",
+   "main_features": [
+    "583 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 5 of 16",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.4 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.4 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "mixed_use",
+    "near-transit",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-CA-TOR-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0025",
+   "property_name": "Lumen Business Park A-0006, retail space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "349 Lumen Road, North York, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2660000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1927536,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1911,
+   "area_unit": "sqft",
+   "carpet_area": 1777,
+   "built_up_area": 1911,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 16,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "reception lobby",
+    "EV charging",
+    "loading bay",
+    "power backup",
+    "food court",
+    "high-speed lifts",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 0.6 km",
+    "International airport: 18 km",
+    "Main arterial road: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.9 km",
+    "Lakefront promenade: 0.8 km",
+    "Business district: 0.6 km",
+    "International school: 4.1 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.2,
+    "estimated_monthly_rent": 9300,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Lumen Business Park by Tidewell Realty Works offers this retail space in North York, Toronto. It measures about 1,911 sq ft. On the ground floor of a 16-storey building. Connectivity: transit station: 0.6 km, international airport: 18 km. The building offers visitor parking, reception lobby, EV charging. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "1,911 sq ft",
+    "Floor 0 of 16",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.6 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.6 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "ready",
+    "retail",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0025"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0026",
+   "property_name": "Umber Square F-2002, 2-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "390 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 850000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 615942,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 778,
+   "area_unit": "sqft",
+   "carpet_area": 712,
+   "built_up_area": 778,
+   "furnishing": "semi_furnished",
+   "floor": 20,
+   "total_floors": 21,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "community hall",
+    "clubhouse",
+    "indoor games room",
+    "co-working lounge",
+    "swimming pool",
+    "solar panels",
+    "EV charging",
+    "rainwater harvesting",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 3.4 km",
+    "International airport: 17 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 9.8 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.5 km",
+    "Sports complex: 3.1 km",
+    "International school: 0.7 km",
+    "Multi-speciality hospital: 1.3 km",
+    "University campus: 1.9 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 2850,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Etobicoke, part of Emberly Living's Umber Square. Residents get senior citizens' corner, community hall, clubhouse and more. Connectivity: transit station: 3.4 km, international airport: 17 km. Expect concierge-style living and low-density design.",
+   "main_features": [
+    "778 sq ft",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 20 of 21",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including senior citizens' corner and community hall",
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including senior citizens' corner and community hall.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0026"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0027",
+   "property_name": "Cascade Workspaces A-1103, office space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "159 Cascade Road, Etobicoke, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2585000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1873188,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 3064,
+   "area_unit": "sqft",
+   "carpet_area": 2761,
+   "built_up_area": 3064,
+   "furnishing": "unfurnished",
+   "floor": 11,
+   "total_floors": 12,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "CCTV surveillance",
+    "conference rooms",
+    "reception lobby",
+    "central air-conditioning"
+   ],
+   "connectivity": [
+    "Transit station: 0.4 km",
+    "International airport: 36 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 9.1 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.7 km",
+    "Heritage quarter: 3.8 km",
+    "Sports complex: 1.7 km",
+    "University campus: 4.3 km",
+    "City park: 4.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 8600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Etobicoke, Toronto, Cascade Workspaces is a developing project by Driftwood Crest Builders; this listing is a office space. The building offers 24x7 security, CCTV surveillance, conference rooms. Connectivity: transit station: 0.4 km, international airport: 36 km. It measures about 3,064 sq ft. On floor 11 of 12. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "3,064 sq ft",
+    "Floor 11 of 12",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.4 km away",
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Etobicoke",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.4 km away.",
+    "Per square foot, it is priced below similar homes in Etobicoke.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "sale",
+    "toronto",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0027"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0028",
+   "property_name": "Umber Square F-1306, 4-bedroom apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "362 Umber Road, Etobicoke, Toronto",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2040000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1478261,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2056,
+   "area_unit": "sqft",
+   "carpet_area": 1941,
+   "built_up_area": 2056,
+   "furnishing": "unfurnished",
+   "floor": 13,
+   "total_floors": 21,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "24x7 security",
+    "swimming pool",
+    "indoor games room",
+    "landscaped garden",
+    "concierge",
+    "covered parking",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Transit station: 1.5 km",
+    "International airport: 42 km",
+    "Main arterial road: 0.2 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.1 km",
+    "Lakefront promenade: 4.8 km",
+    "Supermarket: 0.6 km",
+    "Sports complex: 2.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "parks for children",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 6800,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Etobicoke, Toronto, Umber Square is a developing project by Emberly Living; this listing is a apartment. Residents get 24x7 security, swimming pool, indoor games room and more. Connectivity: transit station: 1.5 km, international airport: 42 km. Expect a community feel and skyline or water views.",
+   "main_features": [
+    "2,056 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 13 of 21",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Etobicoke"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Not currently available: ask the team about similar units",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-TOR-0028"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0029",
+   "property_name": "Umber Square F-2104, 3-bedroom penthouse",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "11 Umber Road, Etobicoke, Toronto",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 3745000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 2713768,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 2375,
+   "area_unit": "sqft",
+   "carpet_area": 2238,
+   "built_up_area": 2375,
+   "furnishing": "unfurnished",
+   "floor": 21,
+   "total_floors": 21,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "rainwater harvesting",
+    "spa",
+    "pet park",
+    "children's play area",
+    "covered parking",
+    "landscaped garden",
+    "indoor games room",
+    "senior citizens' corner",
+    "power backup",
+    "cinema room",
+    "concierge",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 2.4 km",
+    "International airport: 11 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 1.7 km",
+    "Lakefront promenade: 1.0 km",
+    "Business district: 3.2 km",
+    "Multi-speciality hospital: 3.5 km",
+    "University campus: 4.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.4,
+    "estimated_monthly_rent": 13750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Etobicoke, Toronto, Umber Square is a developing project by Emberly Living; this listing is a penthouse. Connectivity: transit station: 2.4 km, international airport: 11 km. On floor 21 of 21. Residents get rainwater harvesting, spa, pet park and more. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,375 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 21 of 21",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including rainwater harvesting and spa",
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The project has 12 amenities, including rainwater harvesting and spa.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "residential",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-CA-TOR-0029"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0030",
+   "property_name": "Lumen Business Park A-0905, office space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "179 Lumen Road, North York, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2510000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1818841,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2697,
+   "area_unit": "sqft",
+   "carpet_area": 2584,
+   "built_up_area": 2697,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 16,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "loading bay",
+    "power backup",
+    "food court",
+    "CCTV surveillance",
+    "fibre connectivity",
+    "conference rooms"
+   ],
+   "connectivity": [
+    "Transit station: 1.1 km",
+    "International airport: 8 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.1 km",
+    "Lakefront promenade: 1.8 km",
+    "International school: 1.3 km",
+    "Multi-speciality hospital: 0.6 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 8600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In North York, Toronto, Lumen Business Park is a ready project by Tidewell Realty Works; this listing is a office space. On floor 9 of 16. It measures about 2,697 sq ft. The building offers loading bay, power backup, food court. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "2,697 sq ft",
+    "Floor 9 of 16",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0030"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0031",
+   "property_name": "Cascade Workspaces B-0002, retail space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "453 Cascade Road, Etobicoke, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1615000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1170290,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 1359,
+   "area_unit": "sqft",
+   "carpet_area": 1279,
+   "built_up_area": 1359,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 12,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "reception lobby",
+    "power backup",
+    "fibre connectivity",
+    "CCTV surveillance",
+    "central air-conditioning"
+   ],
+   "connectivity": [
+    "Transit station: 0.3 km",
+    "International airport: 36 km",
+    "Main arterial road: 2.5 km",
+    "Business district: 2.5 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 0.3 km",
+    "Sports complex: 0.6 km",
+    "Multi-speciality hospital: 4.2 km",
+    "Shopping mall: 1.3 km",
+    "Supermarket: 3.3 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.2,
+    "estimated_monthly_rent": 5650,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Etobicoke, Toronto, Cascade Workspaces is a developing project by Driftwood Crest Builders; this listing is a retail space. It measures about 1,359 sq ft. On the ground floor of a 12-storey building. Connectivity: transit station: 0.3 km, international airport: 36 km. Expect growing neighbourhood and walkable streets.",
+   "main_features": [
+    "1,359 sq ft",
+    "Floor 0 of 12",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.3 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2027: a wait before moving in",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.3 km away.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "retail",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0031"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0032",
+   "property_name": "Lumen Business Park B-0008, retail space",
+   "project_name": "Lumen Business Park",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "North York",
+   "address": "31 Lumen Road, North York, Toronto",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2205000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1597826,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1586,
+   "area_unit": "sqft",
+   "carpet_area": 1458,
+   "built_up_area": 1586,
+   "furnishing": "furnished",
+   "floor": 0,
+   "total_floors": 16,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "fibre connectivity",
+    "food court",
+    "central air-conditioning",
+    "power backup",
+    "visitor parking"
+   ],
+   "connectivity": [
+    "Transit station: 4.0 km",
+    "International airport: 21 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.3 km",
+    "International school: 4.8 km",
+    "Multi-speciality hospital: 1.7 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 7900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A retail space in North York, part of Tidewell Realty Works's Lumen Business Park. Connectivity: transit station: 4.0 km, international airport: 21 km. The building offers EV charging, fibre connectivity, food court. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,586 sq ft",
+    "Floor 0 of 16",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in North York"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "toronto"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-CA-TOR-0032"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0033",
+   "property_name": "Cascade Workspaces B-0104, office space",
+   "project_name": "Cascade Workspaces",
+   "developer": "Driftwood Crest Builders",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "458 Cascade Road, Etobicoke, Toronto",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 499000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 361594,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 581,
+   "area_unit": "sqft",
+   "carpet_area": 537,
+   "built_up_area": 581,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 12,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "EV charging",
+    "visitor parking",
+    "central air-conditioning",
+    "CCTV surveillance",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 0.9 km",
+    "International airport: 14 km",
+    "Main arterial road: 2.2 km",
+    "Business district: 7.8 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.2 km",
+    "Supermarket: 1.9 km",
+    "Heritage quarter: 2.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": 1600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Etobicoke, part of Driftwood Crest Builders's Cascade Workspaces. On floor 1 of 12. It measures about 581 sq ft. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "581 sq ft",
+    "Floor 1 of 12",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.9 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.9 km away.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "sale",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-CA-TOR-0033"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-TOR-0034",
+   "property_name": "Umber Square A-0204, studio apartment",
+   "project_name": "Umber Square",
+   "developer": "Emberly Living",
+   "country": "Canada",
+   "city": "Toronto",
+   "locality": "Etobicoke",
+   "address": "471 Umber Road, Etobicoke, Toronto",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 315000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 228261,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 274,
+   "area_unit": "sqft",
+   "carpet_area": 250,
+   "built_up_area": 274,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 21,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "rainwater harvesting",
+    "landscaped garden",
+    "covered parking",
+    "children's play area",
+    "senior citizens' corner",
+    "indoor games room",
+    "multi-sport court",
+    "power backup",
+    "gym"
+   ],
+   "connectivity": [
+    "Transit station: 2.6 km",
+    "International airport: 15 km",
+    "Main arterial road: 1.4 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.9 km",
+    "Supermarket: 1.1 km",
+    "Heritage quarter: 2.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "private amenities",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.7,
+    "estimated_monthly_rent": 1250,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Umber Square by Emberly Living offers this studio apartment in Etobicoke, Toronto. Residents get rainwater harvesting, landscaped garden, covered parking and more. On floor 2 of 21. Connectivity: transit station: 2.6 km, international airport: 15 km. Best suited to young professionals.",
+   "main_features": [
+    "274 sq ft",
+    "Floor 2 of 21",
+    "Furnished"
+   ],
+   "unique_selling_points": [
+    "9 amenities including rainwater harvesting and landscaped garden"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 9 amenities, including rainwater harvesting and landscaped garden.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "residential",
+    "sale",
+    "studio",
+    "toronto",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-TOR-0034"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0001",
+   "property_name": "Greystone Towers B-0708, studio apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "446 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 620000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 449275,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 414,
+   "area_unit": "sqft",
+   "carpet_area": 377,
+   "built_up_area": 414,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "multi-sport court",
+    "24x7 security",
+    "power backup",
+    "covered parking",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Transit station: 3.7 km",
+    "International airport: 19 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.7 km",
+    "Multi-speciality hospital: 1.2 km",
+    "International school: 2.9 km",
+    "Shopping mall: 1.0 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.2,
+    "estimated_monthly_rent": 2150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This studio apartment sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. It measures about 414 sq ft. On floor 7 of 20. Residents get swimming pool, multi-sport court, 24x7 security and more. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "414 sq ft",
+    "Floor 7 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Possession planned for December 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0002",
+   "property_name": "Greystone Towers B-1102, 3-bedroom luxury apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "257 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2570000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1862319,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1295,
+   "area_unit": "sqft",
+   "carpet_area": 1181,
+   "built_up_area": 1295,
+   "furnishing": "unfurnished",
+   "floor": 11,
+   "total_floors": 20,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "rooftop terrace",
+    "children's play area",
+    "pet park",
+    "EV charging",
+    "24x7 security",
+    "multi-sport court",
+    "power backup",
+    "gym",
+    "spa"
+   ],
+   "connectivity": [
+    "Transit station: 3.0 km",
+    "International airport: 31 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 5.6 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.6 km",
+    "Sports complex: 3.9 km",
+    "Heritage quarter: 3.4 km",
+    "Lakefront promenade: 1.2 km",
+    "Business district: 1.3 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "parks for children",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 7700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A luxury apartment in Kitsilano, part of Northlight Habitat's Greystone Towers. Residents get rooftop terrace, children's play area, pet park and more. It measures about 1,295 sq ft across 3 bedrooms. On floor 11 of 20. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,295 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 11 of 20",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "9 amenities including rooftop terrace and children's play area"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2030: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "The project has 9 amenities, including rooftop terrace and children's play area.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "new_launch",
+    "premium",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-CA-VAN-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0003",
+   "property_name": "Zephyr Point Unit 90, 2-bedroom townhouse",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "442 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2290000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1659420,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1648,
+   "area_unit": "sqft",
+   "carpet_area": 1576,
+   "built_up_area": 1648,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "cinema room",
+    "children's play area",
+    "senior citizens' corner",
+    "rooftop terrace",
+    "concierge",
+    "landscaped garden",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Transit station: 1.1 km",
+    "International airport: 39 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 6.9 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.0 km",
+    "University campus: 1.4 km",
+    "Shopping mall: 1.0 km",
+    "Business district: 4.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 7050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Zephyr Point by Tidewell Realty Works offers this townhouse in Yaletown, Vancouver. A 2-storey home. Residents get cinema room, children's play area, senior citizens' corner and more. A fit for families.",
+   "main_features": [
+    "1,648 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 9% below the typical price per area in Yaletown",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Yaletown.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "ready",
+    "residential",
+    "sale",
+    "townhouse",
+    "value",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-CA-VAN-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0004",
+   "property_name": "Greystone Towers A-0701, 4-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "35 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2630000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1905797,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1626,
+   "area_unit": "sqft",
+   "carpet_area": 1559,
+   "built_up_area": 1626,
+   "furnishing": "furnished",
+   "floor": 7,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "power backup",
+    "cinema room",
+    "community hall",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Transit station: 3.5 km",
+    "International airport: 23 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 2.7 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 0.9 km",
+    "Heritage quarter: 3.6 km",
+    "Lakefront promenade: 3.7 km",
+    "University campus: 4.2 km",
+    "Sports complex: 2.3 km"
+   ],
+   "lifestyle": [
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 8750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Greystone Towers by Northlight Habitat offers this apartment in Kitsilano, Vancouver. Residents get spa, power backup, cinema room and more. Connectivity: transit station: 3.5 km, international airport: 23 km. On floor 7 of 20. It measures about 1,626 sq ft across 4 bedrooms. A fit for families.",
+   "main_features": [
+    "1,626 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 7 of 20",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Possession planned for September 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0005",
+   "property_name": "Greystone Towers B-0701, 3-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "271 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1485000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1076087,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1028,
+   "area_unit": "sqft",
+   "carpet_area": 972,
+   "built_up_area": 1028,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 20,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "jogging track",
+    "EV charging",
+    "landscaped garden",
+    "co-working lounge",
+    "yoga deck",
+    "clubhouse",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Transit station: 0.5 km",
+    "International airport: 21 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 13.4 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.8 km",
+    "Shopping mall: 3.0 km",
+    "Sports complex: 4.6 km",
+    "University campus: 4.8 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "nightlife close by",
+    "schools within a short drive",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 4450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Kitsilano, Vancouver, Greystone Towers is a developing project by Northlight Habitat; this listing is a apartment. Connectivity: transit station: 0.5 km, international airport: 21 km. Residents get gym, jogging track, EV charging and more. A fit for families.",
+   "main_features": [
+    "1,028 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 7 of 20",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.5 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.5 km away.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "near-transit",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0006",
+   "property_name": "Greystone Towers A-0301, 3-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "367 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1795000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1300725,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1150,
+   "area_unit": "sqft",
+   "carpet_area": 1045,
+   "built_up_area": 1150,
+   "furnishing": "furnished",
+   "floor": 3,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "cinema room",
+    "yoga deck",
+    "pet park",
+    "swimming pool",
+    "senior citizens' corner",
+    "rainwater harvesting",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Transit station: 2.8 km",
+    "International airport: 38 km",
+    "Main arterial road: 2.5 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 4.7 km",
+    "City park: 2.5 km",
+    "Supermarket: 4.2 km",
+    "University campus: 0.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.7,
+    "estimated_monthly_rent": 7000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. On floor 3 of 20. Connectivity: transit station: 2.8 km, international airport: 38 km. It measures about 1,150 sq ft across 3 bedrooms. Expect a community feel and parks for children.",
+   "main_features": [
+    "1,150 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 3 of 20",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0007",
+   "property_name": "Zephyr Point A-0302, 2-bedroom luxury apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "363 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1820000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1318841,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 987,
+   "area_unit": "sqft",
+   "carpet_area": 924,
+   "built_up_area": 987,
+   "furnishing": "semi_furnished",
+   "floor": 3,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "rooftop terrace",
+    "solar panels",
+    "rainwater harvesting",
+    "clubhouse",
+    "spa",
+    "indoor games room",
+    "gym",
+    "community hall",
+    "senior citizens' corner",
+    "landscaped garden",
+    "yoga deck"
+   ],
+   "connectivity": [
+    "Transit station: 4.1 km",
+    "International airport: 38 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 4.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.3 km",
+    "University campus: 1.8 km",
+    "Lakefront promenade: 0.7 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": 5900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "In Yaletown, Vancouver, Zephyr Point is a ready project by Tidewell Realty Works; this listing is a luxury apartment. Residents get concierge, rooftop terrace, solar panels and more. Connectivity: transit station: 4.1 km, international airport: 38 km. Expect concierge-style living and private amenities.",
+   "main_features": [
+    "987 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 3 of 5",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including concierge and rooftop terrace"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including concierge and rooftop terrace.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-CA-VAN-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0008",
+   "property_name": "Zephyr Point B-0407, studio apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "199 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 2100,
+   "currency": "CAD",
+   "price_period": "month",
+   "price_usd_approx": 1522,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 402,
+   "area_unit": "sqft",
+   "carpet_area": 378,
+   "built_up_area": 402,
+   "furnishing": "furnished",
+   "floor": 4,
+   "total_floors": 5,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "swimming pool",
+    "rainwater harvesting",
+    "clubhouse",
+    "power backup",
+    "landscaped garden",
+    "multi-sport court",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Transit station: 2.4 km",
+    "International airport: 37 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 0.5 km",
+    "Supermarket: 2.4 km",
+    "Sports complex: 1.9 km",
+    "Business district: 4.7 km",
+    "Lakefront promenade: 4.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Yaletown, Vancouver, Zephyr Point is a ready project by Tidewell Realty Works; this listing is a studio apartment. Connectivity: transit station: 2.4 km, international airport: 37 km. Residents get swimming pool, rainwater harvesting, clubhouse and more. Best suited to young professionals.",
+   "main_features": [
+    "402 sq ft",
+    "Floor 4 of 5",
+    "Furnished"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 8% below the typical price per area in Yaletown",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Airport is 37 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Yaletown.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "ready",
+    "rent",
+    "residential",
+    "studio",
+    "value",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0009",
+   "property_name": "Zephyr Point A-0504, 4-bedroom penthouse",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "389 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5395000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 3909420,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2231,
+   "area_unit": "sqft",
+   "carpet_area": 2036,
+   "built_up_area": 2231,
+   "furnishing": "furnished",
+   "floor": 5,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "jogging track",
+    "children's play area",
+    "rooftop terrace",
+    "co-working lounge",
+    "solar panels",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Transit station: 3.8 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.7 km",
+    "Business district: 14.7 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.0 km",
+    "Sports complex: 3.2 km",
+    "Supermarket: 4.9 km",
+    "Heritage quarter: 2.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 19350,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Zephyr Point by Tidewell Realty Works offers this penthouse in Yaletown, Vancouver. It measures about 2,231 sq ft across 4 bedrooms. Connectivity: transit station: 3.8 km, international airport: 20 km. On floor 5 of 5. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,231 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 5 of 5",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.8 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-CA-VAN-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0010",
+   "property_name": "Greystone Towers B-0105, 3-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "348 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2050000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1485507,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1341,
+   "area_unit": "sqft",
+   "carpet_area": 1248,
+   "built_up_area": 1341,
+   "furnishing": "semi_furnished",
+   "floor": 1,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "community hall",
+    "24x7 security",
+    "barbecue area",
+    "yoga deck",
+    "landscaped garden",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Transit station: 3.2 km",
+    "International airport: 29 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.4 km",
+    "University campus: 0.7 km",
+    "Sports complex: 4.7 km",
+    "International school: 4.9 km",
+    "Lakefront promenade: 1.9 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 6850,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. Residents get community hall, 24x7 security, barbecue area and more. It measures about 1,341 sq ft across 3 bedrooms. Connectivity: transit station: 3.2 km, international airport: 29 km. On floor 1 of 20. Expect a community feel and quiet residential streets.",
+   "main_features": [
+    "1,341 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 1 of 20",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Possession planned for December 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0011",
+   "property_name": "Greystone Towers A-0603, studio apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "195 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 476000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 344928,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 310,
+   "area_unit": "sqft",
+   "carpet_area": 294,
+   "built_up_area": 310,
+   "furnishing": "unfurnished",
+   "floor": 6,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "indoor games room",
+    "covered parking",
+    "co-working lounge",
+    "cinema room",
+    "power backup",
+    "clubhouse",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Transit station: 4.0 km",
+    "International airport: 13 km",
+    "Main arterial road: 1.7 km",
+    "Business district: 12.9 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.8 km",
+    "Multi-speciality hospital: 4.3 km",
+    "Shopping mall: 1.6 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 1800,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Kitsilano, Vancouver, Greystone Towers is a developing project by Northlight Habitat; this listing is a studio apartment. On floor 6 of 20. Connectivity: transit station: 4.0 km, international airport: 13 km. Expect nightlife close by and walkable streets.",
+   "main_features": [
+    "310 sq ft",
+    "Floor 6 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Possession planned for December 2030: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0012",
+   "property_name": "Greystone Towers A-1504, studio apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "478 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 490000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 355072,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 294,
+   "area_unit": "sqft",
+   "carpet_area": 265,
+   "built_up_area": 294,
+   "furnishing": "unfurnished",
+   "floor": 15,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "pet park",
+    "rainwater harvesting",
+    "landscaped garden",
+    "solar panels",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Transit station: 0.6 km",
+    "International airport: 10 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 4.1 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.8 km",
+    "Multi-speciality hospital: 4.2 km",
+    "Heritage quarter: 2.5 km",
+    "Shopping mall: 3.8 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 1550,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Greystone Towers by Northlight Habitat offers this studio apartment in Kitsilano, Vancouver. On floor 15 of 20. Connectivity: transit station: 0.6 km, international airport: 10 km. Residents get gym, pet park, rainwater harvesting and more. It measures about 294 sq ft. Best suited to young professionals.",
+   "main_features": [
+    "294 sq ft",
+    "Floor 15 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.6 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.6 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "near-transit",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0013",
+   "property_name": "Zephyr Point A-0403, 2-bedroom luxury apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "374 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1465000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1061594,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 729,
+   "area_unit": "sqft",
+   "carpet_area": 678,
+   "built_up_area": 729,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rooftop terrace",
+    "yoga deck",
+    "gym",
+    "swimming pool",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Transit station: 1.5 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 10.9 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 2.9 km",
+    "University campus: 2.2 km",
+    "International school: 3.5 km",
+    "Heritage quarter: 3.1 km",
+    "Supermarket: 2.6 km"
+   ],
+   "lifestyle": [
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": 4750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "A luxury apartment in Yaletown, part of Tidewell Realty Works's Zephyr Point. It measures about 729 sq ft across 2 bedrooms. Residents get rooftop terrace, yoga deck, gym and more. On floor 4 of 5. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "729 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 4 of 5",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-CA-VAN-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0014",
+   "property_name": "Zephyr Point A-0201, 2-bedroom apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "123 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 5850,
+   "currency": "CAD",
+   "price_period": "month",
+   "price_usd_approx": 4239,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 908,
+   "area_unit": "sqft",
+   "carpet_area": 827,
+   "built_up_area": 908,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "cinema room",
+    "EV charging",
+    "children's play area",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Transit station: 2.0 km",
+    "International airport: 42 km",
+    "Main arterial road: 1.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.3 km",
+    "Multi-speciality hospital: 2.5 km",
+    "Lakefront promenade: 4.0 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.8,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "Zephyr Point by Tidewell Realty Works offers this apartment in Yaletown, Vancouver. Connectivity: transit station: 2.0 km, international airport: 42 km. On floor 2 of 5. Residents get 24x7 security, cinema room, EV charging and more. Expect cafés and restaurants nearby and walkable streets.",
+   "main_features": [
+    "908 sq ft",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 2 of 5",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Yaletown"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "ready",
+    "rent",
+    "residential",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0015",
+   "property_name": "Greystone Towers A-0201, 5-bedroom luxury apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "104 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 4695000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 3402174,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 2631,
+   "area_unit": "sqft",
+   "carpet_area": 2370,
+   "built_up_area": 2631,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "landscaped garden",
+    "indoor games room",
+    "gym",
+    "cinema room",
+    "power backup",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Transit station: 3.3 km",
+    "International airport: 13 km",
+    "Main arterial road: 2.5 km",
+    "Business district: 3.3 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.2 km",
+    "Business district: 3.4 km",
+    "Lakefront promenade: 2.8 km",
+    "International school: 2.0 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "private amenities",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 14500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This luxury apartment sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. On floor 2 of 20. Connectivity: transit station: 3.3 km, international airport: 13 km. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,631 sq ft",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 2 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value luxury apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "new_launch",
+    "premium",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-CA-VAN-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0016",
+   "property_name": "Greystone Towers B-1308, 4-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "344 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2820000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 2043478,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1891,
+   "area_unit": "sqft",
+   "carpet_area": 1722,
+   "built_up_area": 1891,
+   "furnishing": "semi_furnished",
+   "floor": 13,
+   "total_floors": 20,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "barbecue area",
+    "solar panels",
+    "swimming pool",
+    "clubhouse",
+    "gym",
+    "jogging track",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Transit station: 3.4 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.2 km",
+    "Supermarket: 4.2 km",
+    "Shopping mall: 1.0 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 9650,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A apartment in Kitsilano, part of Northlight Habitat's Greystone Towers. Connectivity: transit station: 3.4 km, international airport: 32 km. Residents get landscaped garden, barbecue area, solar panels and more. On floor 13 of 20. Expect parks for children and quiet residential streets.",
+   "main_features": [
+    "1,891 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 13 of 20",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for March 2029: a wait before moving in",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0017",
+   "property_name": "Zephyr Point A-0204, studio apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "392 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 550000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 398551,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 365,
+   "area_unit": "sqft",
+   "carpet_area": 340,
+   "built_up_area": 365,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "landscaped garden",
+    "24x7 security",
+    "jogging track",
+    "senior citizens' corner",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Transit station: 1.2 km",
+    "International airport: 10 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.6 km",
+    "Multi-speciality hospital: 1.0 km",
+    "University campus: 1.7 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 2050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Zephyr Point by Tidewell Realty Works offers this studio apartment in Yaletown, Vancouver. Connectivity: transit station: 1.2 km, international airport: 10 km. On floor 2 of 5. It measures about 365 sq ft. Best suited to young professionals.",
+   "main_features": [
+    "365 sq ft",
+    "Floor 2 of 5",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Yaletown"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "ready",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0018",
+   "property_name": "Greystone Towers B-0603, 2-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "428 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1285000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 931159,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 841,
+   "area_unit": "sqft",
+   "carpet_area": 765,
+   "built_up_area": 841,
+   "furnishing": "furnished",
+   "floor": 6,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "pet park",
+    "solar panels",
+    "children's play area",
+    "yoga deck",
+    "community hall",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Transit station: 2.0 km",
+    "International airport: 18 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 14.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.7 km",
+    "Business district: 1.5 km",
+    "City park: 1.0 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 4600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "Greystone Towers by Northlight Habitat offers this apartment in Kitsilano, Vancouver. Residents get pet park, solar panels, children's play area and more. It measures about 841 sq ft across 2 bedrooms. A fit for first-time buyers, couples.",
+   "main_features": [
+    "841 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 6 of 20",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0019",
+   "property_name": "Greystone Towers B-0901, 4-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "259 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2260000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1637681,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1612,
+   "area_unit": "sqft",
+   "carpet_area": 1520,
+   "built_up_area": 1612,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 20,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "cinema room",
+    "gym",
+    "rainwater harvesting",
+    "senior citizens' corner",
+    "landscaped garden",
+    "pet park",
+    "power backup"
+   ],
+   "connectivity": [
+    "Transit station: 3.6 km",
+    "International airport: 16 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 9.1 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.8 km",
+    "Multi-speciality hospital: 2.1 km",
+    "Heritage quarter: 2.5 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 6600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Greystone Towers by Northlight Habitat offers this apartment in Kitsilano, Vancouver. On floor 9 of 20. Connectivity: transit station: 3.6 km, international airport: 16 km. It measures about 1,612 sq ft across 4 bedrooms. Residents get 24x7 security, cinema room, gym and more. A fit for families.",
+   "main_features": [
+    "1,612 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 9 of 20",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful",
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0020",
+   "property_name": "Greystone Towers B-0806, studio apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "334 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 530000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 384058,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 327,
+   "area_unit": "sqft",
+   "carpet_area": 296,
+   "built_up_area": 327,
+   "furnishing": "unfurnished",
+   "floor": 8,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "rainwater harvesting",
+    "solar panels",
+    "swimming pool",
+    "landscaped garden",
+    "community hall",
+    "senior citizens' corner",
+    "concierge"
+   ],
+   "connectivity": [
+    "Transit station: 1.5 km",
+    "International airport: 21 km",
+    "Main arterial road: 2.2 km",
+    "Business district: 8.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.3 km",
+    "Shopping mall: 2.1 km",
+    "University campus: 3.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.5,
+    "estimated_monthly_rent": 2000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This studio apartment sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. On floor 8 of 20. It measures about 327 sq ft. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "327 sq ft",
+    "Floor 8 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0021",
+   "property_name": "Greystone Towers B-0303, 1-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "168 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 740000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 536232,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 545,
+   "area_unit": "sqft",
+   "carpet_area": 495,
+   "built_up_area": 545,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "EV charging",
+    "solar panels",
+    "power backup",
+    "jogging track",
+    "senior citizens' corner",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Transit station: 3.2 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 3.2 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.3 km",
+    "City park: 1.1 km",
+    "Multi-speciality hospital: 1.9 km",
+    "Lakefront promenade: 2.9 km",
+    "Heritage quarter: 4.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 2150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Kitsilano, Vancouver, Greystone Towers is a developing project by Northlight Habitat; this listing is a apartment. On floor 3 of 20. It measures about 545 sq ft across 1 bedrooms. Connectivity: transit station: 3.2 km, international airport: 20 km. Residents get yoga deck, EV charging, solar panels and more. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "545 sq ft",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 3 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kitsilano"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Possession planned for December 2030: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0022",
+   "property_name": "Greystone Towers B-2006, 5-bedroom penthouse",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "168 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10635000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 7706522,
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "area": 4713,
+   "area_unit": "sqft",
+   "carpet_area": 4500,
+   "built_up_area": 4713,
+   "furnishing": "unfurnished",
+   "floor": 20,
+   "total_floors": 20,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "barbecue area",
+    "community hall",
+    "jogging track",
+    "EV charging",
+    "cinema room",
+    "rainwater harvesting",
+    "pet park",
+    "gym",
+    "co-working lounge",
+    "swimming pool"
+   ],
+   "connectivity": [
+    "Transit station: 3.1 km",
+    "International airport: 40 km",
+    "Main arterial road: 0.7 km",
+    "Business district: 10.3 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.9 km",
+    "Supermarket: 2.1 km",
+    "Shopping mall: 4.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.8,
+    "estimated_monthly_rent": 42550,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This penthouse sits in Greystone Towers, Kitsilano, developed by Northlight Habitat. Residents get barbecue area, community hall, jogging track and more. It measures about 4,713 sq ft across 5 bedrooms. Connectivity: transit station: 3.1 km, international airport: 40 km. On floor 20 of 20. Best suited to families.",
+   "main_features": [
+    "4,713 sq ft",
+    "5 bedrooms, 6 bathrooms",
+    "Floor 20 of 20",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including barbecue area and community hall",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Not currently available: ask the team about similar units",
+    "Airport is 40 km away"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including barbecue area and community hall.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "new_launch",
+    "penthouse",
+    "premium",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-CA-VAN-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0023",
+   "property_name": "Greystone Towers B-1902, studio apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "432 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 720000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 521739,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 432,
+   "area_unit": "sqft",
+   "carpet_area": 397,
+   "built_up_area": 432,
+   "furnishing": "unfurnished",
+   "floor": 19,
+   "total_floors": 20,
+   "parking": 0,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "solar panels",
+    "power backup",
+    "community hall",
+    "children's play area",
+    "concierge",
+    "co-working lounge",
+    "spa"
+   ],
+   "connectivity": [
+    "Transit station: 0.4 km",
+    "International airport: 19 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.5 km",
+    "City park: 4.6 km",
+    "Business district: 1.1 km",
+    "International school: 0.4 km",
+    "Shopping mall: 3.7 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 2600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Kitsilano, Vancouver, Greystone Towers is a developing project by Northlight Habitat; this listing is a studio apartment. Connectivity: transit station: 0.4 km, international airport: 19 km. It measures about 432 sq ft. On floor 19 of 20. Best suited to young professionals.",
+   "main_features": [
+    "432 sq ft",
+    "Floor 19 of 20",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Transit station 0.4 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2030: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The transit station is only 0.4 km away.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "near-transit",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-CA-VAN-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0024",
+   "property_name": "Zephyr Point B-0406, 2-bedroom apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "174 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1410000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1021739,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 925,
+   "area_unit": "sqft",
+   "carpet_area": 851,
+   "built_up_area": 925,
+   "furnishing": "furnished",
+   "floor": 4,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "solar panels",
+    "senior citizens' corner",
+    "landscaped garden",
+    "power backup"
+   ],
+   "connectivity": [
+    "Transit station: 1.1 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.3 km",
+    "Business district: 7.7 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.7 km",
+    "International school: 1.3 km",
+    "Heritage quarter: 4.8 km",
+    "Multi-speciality hospital: 3.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 4700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "This apartment sits in Zephyr Point, Yaletown, developed by Tidewell Realty Works. On floor 4 of 5. Residents get spa, solar panels, senior citizens' corner and more. It measures about 925 sq ft across 2 bedrooms. Best suited to first-time buyers.",
+   "main_features": [
+    "925 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 4 of 5",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "ready",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0025",
+   "property_name": "Greystone Towers B-1805, 1-bedroom apartment",
+   "project_name": "Greystone Towers",
+   "developer": "Northlight Habitat",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Kitsilano",
+   "address": "64 Greystone Road, Kitsilano, Vancouver",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 760000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 550725,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 481,
+   "area_unit": "sqft",
+   "carpet_area": 446,
+   "built_up_area": 481,
+   "furnishing": "unfurnished",
+   "floor": 18,
+   "total_floors": 20,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "children's play area",
+    "swimming pool",
+    "pet park",
+    "EV charging",
+    "community hall",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Transit station: 2.9 km",
+    "International airport: 34 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 1.2 km",
+    "Business district: 3.5 km",
+    "International school: 2.3 km",
+    "Shopping mall: 2.8 km",
+    "Supermarket: 2.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.6,
+    "estimated_monthly_rent": 2900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Greystone Towers by Northlight Habitat offers this apartment in Kitsilano, Vancouver. It measures about 481 sq ft across 1 bedrooms. Residents get children's play area, swimming pool, pet park and more. Connectivity: transit station: 2.9 km, international airport: 34 km. Best suited to young professionals.",
+   "main_features": [
+    "481 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 18 of 20",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 34 km away"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "new_launch",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-CA-VAN-0025"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-CA-VAN-0026",
+   "property_name": "Zephyr Point B-0208, 3-bedroom luxury apartment",
+   "project_name": "Zephyr Point",
+   "developer": "Tidewell Realty Works",
+   "country": "Canada",
+   "city": "Vancouver",
+   "locality": "Yaletown",
+   "address": "371 Zephyr Road, Yaletown, Vancouver",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2310000,
+   "currency": "CAD",
+   "price_period": "total",
+   "price_usd_approx": 1673913,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1117,
+   "area_unit": "sqft",
+   "carpet_area": 1040,
+   "built_up_area": 1117,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "concierge",
+    "senior citizens' corner",
+    "power backup",
+    "swimming pool",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Transit station: 2.9 km",
+    "International airport: 34 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 3.8 km",
+    "Supermarket: 1.3 km",
+    "Shopping mall: 4.4 km",
+    "Business district: 0.9 km",
+    "Heritage quarter: 0.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "low-density design",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.4,
+    "estimated_monthly_rent": 8450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Zephyr Point by Tidewell Realty Works offers this luxury apartment in Yaletown, Vancouver. Residents get concierge, senior citizens' corner, power backup and more. On floor 2 of 5. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,117 sq ft",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 2 of 5",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value luxury apartment in Yaletown"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Airport is 34 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "vancouver"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-CA-VAN-0026"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  }
+ ]
+}

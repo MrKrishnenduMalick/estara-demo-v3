@@ -1,0 +1,29 @@
+{
+  "name": "estara-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ESTARA website and staff dashboard (Next.js, exported as static files)",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vapi-ai/web": "^2.7.1",
+    "next": "^16.4.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "eslint": "^9.17.0",
+    "eslint-config-next": "^16.4.6",
+    "typescript": "^5.7.2"
+  }
+}

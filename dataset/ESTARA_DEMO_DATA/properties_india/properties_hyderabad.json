@@ -1,0 +1,6118 @@
+{
+ "schema_version": "1.0",
+ "market": "hyderabad",
+ "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING",
+ "count": 60,
+ "properties": [
+  {
+   "property_id": "EST-IN-HYD-0001",
+   "property_name": "Maple Commons A-1204, 5 BHK luxury apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "18 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 56100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 667857,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 3670,
+   "area_unit": "sqft",
+   "carpet_area": 2702,
+   "built_up_area": 3185,
+   "furnishing": "semi_furnished",
+   "floor": 12,
+   "total_floors": 43,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "pet park",
+    "concierge",
+    "barbecue area",
+    "jogging track",
+    "swimming pool",
+    "community hall",
+    "covered parking",
+    "children's play area",
+    "gym"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 22 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 11.8 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.0 km",
+    "Lakefront promenade: 3.1 km",
+    "Shopping mall: 4.1 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "quiet residential streets",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 140000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this luxury apartment in Gachibowli, Hyderabad. Connectivity: metro station: 3.4 km, international airport: 22 km. Residents get cinema room, pet park, concierge and more. It measures about 3,670 sq ft across 5 bedrooms. Expect concierge-style living and skyline or water views.",
+   "main_features": [
+    "3,670 sq ft (2,702 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 12 of 43",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including cinema room and pet park"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including cinema room and pet park.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "luxury_apartment",
+    "premium",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-HYD-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0002",
+   "property_name": "Ember Residences E-0307, 1 BHK flat",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "13 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 8750000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 104167,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 576,
+   "area_unit": "sqft",
+   "carpet_area": 437,
+   "built_up_area": 489,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 4,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "community hall",
+    "24x7 security",
+    "gym",
+    "children's play area",
+    "pet park",
+    "swimming pool",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 6.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.5 km",
+    "International school: 1.7 km",
+    "Lakefront promenade: 0.6 km",
+    "Supermarket: 3.7 km",
+    "Business district: 4.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 23500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This flat sits in Ember Residences, Jubilee Hills, developed by Monsoon Habitat. On floor 3 of 4. Connectivity: metro station: 1.5 km, international airport: 8 km. It measures about 576 sq ft across 1 bedrooms. Residents get cinema room, community hall, 24x7 security and more. Expect growing neighbourhood and new infrastructure coming.",
+   "main_features": [
+    "576 sq ft (437 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 3 of 4",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 19% below the typical price per area in Jubilee Hills"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0003",
+   "property_name": "Rosewood Terraces D-0204, 5 BHK luxury apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "440 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 73100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 870238,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 4162,
+   "area_unit": "sqft",
+   "carpet_area": 2984,
+   "built_up_area": 3736,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "spa",
+    "community hall",
+    "rainwater harvesting",
+    "senior citizens' corner",
+    "cinema room",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 3.1 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 12.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.3 km",
+    "City park: 0.7 km",
+    "Supermarket: 4.3 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 164500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kokapet, Hyderabad, Rosewood Terraces is a ready project by Ashgrove Crest Builders; this listing is a luxury apartment. On floor 2 of 5. Residents get gym, spa, community hall and more. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "4,162 sq ft (2,984 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 2 of 5",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value luxury apartment in Kokapet"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Priced about 14% above the locality's typical range",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-HYD-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0004",
+   "property_name": "Rosewood Terraces F-0103, 4 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "23 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 31700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 377381,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 2290,
+   "area_unit": "sqft",
+   "carpet_area": 1772,
+   "built_up_area": 1945,
+   "furnishing": "semi_furnished",
+   "floor": 1,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "24x7 security",
+    "concierge",
+    "community hall",
+    "EV charging",
+    "clubhouse",
+    "swimming pool",
+    "rooftop terrace",
+    "gym",
+    "co-working lounge",
+    "solar panels",
+    "landscaped garden",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 4.5 km",
+    "International airport: 42 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 1.0 km",
+    "Lakefront promenade: 0.3 km",
+    "Supermarket: 2.6 km",
+    "Heritage quarter: 0.6 km",
+    "University campus: 2.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "parks for children",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.5,
+    "estimated_monthly_rent": 66000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kokapet, Hyderabad, Rosewood Terraces is a ready project by Ashgrove Crest Builders; this listing is a apartment. Residents get 24x7 security, concierge, community hall and more. It measures about 2,290 sq ft across 4 bedrooms. On floor 1 of 5. Best suited to families.",
+   "main_features": [
+    "2,290 sq ft (1,772 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Floor 1 of 5",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including 24x7 security and concierge"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.5 km away; a car is useful",
+    "Priced about 13% above the locality's typical range",
+    "Not currently available: ask the team about similar units",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including 24x7 security and concierge.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0005",
+   "property_name": "Serene Exchange D-3205, 1 BHK mixed-use unit",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "201 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 17200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 204762,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 797,
+   "area_unit": "sqft",
+   "carpet_area": 614,
+   "built_up_area": 712,
+   "furnishing": "furnished",
+   "floor": 32,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "children's play area",
+    "landscaped garden",
+    "community hall",
+    "co-working lounge",
+    "cinema room",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 12 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.4 km",
+    "Shopping mall: 4.9 km",
+    "University campus: 0.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 43000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A mixed-use unit in Jubilee Hills, part of Monsoon Habitat's Serene Exchange. Connectivity: metro station: 4.3 km, international airport: 12 km. The building offers children's play area, landscaped garden, community hall. Best suited to young professionals.",
+   "main_features": [
+    "797 sq ft (614 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 32 of 37",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Possession planned for December 2030: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "hyderabad",
+    "investment",
+    "mixed_use",
+    "new_launch",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-HYD-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0006",
+   "property_name": "Rosewood Terraces B-0106, 4 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "119 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 33200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 395238,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2557,
+   "area_unit": "sqft",
+   "carpet_area": 1791,
+   "built_up_area": 2174,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 5,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "24x7 security",
+    "co-working lounge",
+    "covered parking",
+    "children's play area",
+    "rainwater harvesting",
+    "concierge",
+    "gym",
+    "pet park",
+    "yoga deck",
+    "solar panels",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 2.7 km",
+    "International airport: 22 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.5 km",
+    "Multi-speciality hospital: 2.9 km",
+    "City park: 2.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 74500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kokapet, Hyderabad, Rosewood Terraces is a ready project by Ashgrove Crest Builders; this listing is a apartment. Connectivity: metro station: 2.7 km, international airport: 22 km. Residents get 24x7 security, co-working lounge, covered parking and more. Best suited to families.",
+   "main_features": [
+    "2,557 sq ft (1,791 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 1 of 5",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "11 amenities including 24x7 security and co-working lounge"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including 24x7 security and co-working lounge.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0007",
+   "property_name": "Maple Commons Unit 115, 5 BHK duplex",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "110 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 25100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 298810,
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "area": 2184,
+   "area_unit": "sqft",
+   "carpet_area": 1664,
+   "built_up_area": 1927,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "cinema room",
+    "gym",
+    "community hall",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 4.0 km",
+    "International airport: 31 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 10.9 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.0 km",
+    "Supermarket: 4.5 km",
+    "University campus: 4.1 km",
+    "Sports complex: 0.8 km",
+    "City park: 2.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 56500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A duplex in Gachibowli, part of Ashgrove Urban's Maple Commons. A 2-storey home. Residents get power backup, cinema room, gym and more. Connectivity: metro station: 4.0 km, international airport: 31 km. Best suited to families.",
+   "main_features": [
+    "2,184 sq ft (1,664 carpet)",
+    "5 bedrooms, 6 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Possession planned for December 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0008",
+   "property_name": "Maple Commons C-0504, 3 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "240 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 13800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 164286,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1265,
+   "area_unit": "sqft",
+   "carpet_area": 960,
+   "built_up_area": 1107,
+   "furnishing": "furnished",
+   "floor": 5,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "covered parking",
+    "pet park",
+    "landscaped garden",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 39 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 6.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.1 km",
+    "Business district: 3.8 km",
+    "Sports complex: 3.9 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 38000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this apartment in Gachibowli, Hyderabad. It measures about 1,265 sq ft across 3 bedrooms. On floor 5 of 43. Residents get indoor games room, covered parking, pet park and more. A fit for families.",
+   "main_features": [
+    "1,265 sq ft (960 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 5 of 43",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Gachibowli"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Possession planned for June 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0009",
+   "property_name": "Serene Exchange D-1102, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "256 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 15400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 183333,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 975,
+   "area_unit": "sqft",
+   "carpet_area": 692,
+   "built_up_area": 841,
+   "furnishing": "furnished",
+   "floor": 11,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "reception lobby",
+    "high-speed lifts",
+    "food court",
+    "fibre connectivity",
+    "24x7 security",
+    "conference rooms"
+   ],
+   "connectivity": [
+    "Metro station: 2.7 km",
+    "International airport: 15 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 13.9 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.5 km",
+    "Supermarket: 1.7 km",
+    "Multi-speciality hospital: 4.2 km",
+    "International school: 0.8 km",
+    "City park: 0.3 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 34500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Jubilee Hills, part of Monsoon Habitat's Serene Exchange. On floor 11 of 37. Connectivity: metro station: 2.7 km, international airport: 15 km. It measures about 975 sq ft. The building offers reception lobby, high-speed lifts, food court. Expect good value per square foot and short commute to offices.",
+   "main_features": [
+    "975 sq ft (692 carpet)",
+    "Floor 11 of 37",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 19% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0010",
+   "property_name": "Rosewood Terraces E-0105, 3 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "286 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 24000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 285714,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1641,
+   "area_unit": "sqft",
+   "carpet_area": 1244,
+   "built_up_area": 1381,
+   "furnishing": "furnished",
+   "floor": 1,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "cinema room",
+    "24x7 security",
+    "multi-sport court",
+    "rooftop terrace",
+    "indoor games room",
+    "rainwater harvesting",
+    "EV charging",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 10 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.6 km",
+    "Supermarket: 1.4 km",
+    "Lakefront promenade: 1.0 km",
+    "Shopping mall: 2.1 km",
+    "Business district: 4.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "low-density design",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 62000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Kokapet, part of Ashgrove Crest Builders's Rosewood Terraces. Connectivity: metro station: 3.5 km, international airport: 10 km. It measures about 1,641 sq ft across 3 bedrooms. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,641 sq ft (1,244 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 1 of 5",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kokapet"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Priced about 15% above the locality's typical range",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0011",
+   "property_name": "Terra Corporate Centre F-0705, 1 BHK mixed-use unit",
+   "project_name": "Terra Corporate Centre",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "468 Terra Road, Kokapet, Hyderabad",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 10100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 120238,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 671,
+   "area_unit": "sqft",
+   "carpet_area": 487,
+   "built_up_area": 566,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 27,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "jogging track",
+    "yoga deck",
+    "rainwater harvesting",
+    "children's play area",
+    "rooftop terrace",
+    "pet park",
+    "cinema room",
+    "24x7 security",
+    "covered parking",
+    "senior citizens' corner",
+    "concierge",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 2.9 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 4.8 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.8 km",
+    "Sports complex: 1.2 km",
+    "City park: 3.1 km",
+    "Shopping mall: 3.3 km",
+    "Multi-speciality hospital: 2.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 30500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Terra Corporate Centre by Whitecap Developments offers this mixed-use unit in Kokapet, Hyderabad. Connectivity: metro station: 2.9 km, international airport: 8 km. It measures about 671 sq ft across 1 bedrooms. On floor 7 of 27. Best suited to young professionals.",
+   "main_features": [
+    "671 sq ft (487 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 7 of 27",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including jogging track and yoga deck"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Possession planned for December 2029: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The project has 12 amenities, including jogging track and yoga deck.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "hyderabad",
+    "investment",
+    "mixed_use",
+    "premium",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-HYD-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0012",
+   "property_name": "Maple Commons A-1301, 2 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "377 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 12500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 148810,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1167,
+   "area_unit": "sqft",
+   "carpet_area": 873,
+   "built_up_area": 1003,
+   "furnishing": "semi_furnished",
+   "floor": 13,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "solar panels",
+    "swimming pool",
+    "covered parking",
+    "yoga deck",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 26 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 1.5 km",
+    "Sports complex: 1.6 km",
+    "Lakefront promenade: 2.0 km",
+    "Supermarket: 3.4 km",
+    "University campus: 4.7 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 39500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A apartment in Gachibowli, part of Ashgrove Urban's Maple Commons. On floor 13 of 43. Connectivity: metro station: 2.5 km, international airport: 26 km. It measures about 1,167 sq ft across 2 bedrooms. Expect nightlife close by and short commute to offices.",
+   "main_features": [
+    "1,167 sq ft (873 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 13 of 43",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0013",
+   "property_name": "Maple Commons A-3101, 2 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "174 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 184524,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1151,
+   "area_unit": "sqft",
+   "carpet_area": 808,
+   "built_up_area": 1008,
+   "furnishing": "furnished",
+   "floor": 31,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "EV charging",
+    "senior citizens' corner",
+    "cinema room",
+    "swimming pool",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 1.5 km",
+    "International school: 4.4 km",
+    "Lakefront promenade: 4.0 km",
+    "Shopping mall: 0.3 km",
+    "Multi-speciality hospital: 1.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 40000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A apartment in Gachibowli, part of Ashgrove Urban's Maple Commons. It measures about 1,151 sq ft across 2 bedrooms. Residents get EV charging, senior citizens' corner, cinema room and more. Connectivity: metro station: 2.1 km, international airport: 28 km. A fit for first-time buyers, couples.",
+   "main_features": [
+    "1,151 sq ft (808 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 31 of 43",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0014",
+   "property_name": "Maple Commons Unit 18, 4 BHK villa",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "211 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 85200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 1014286,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 6601,
+   "area_unit": "sqft",
+   "carpet_area": 5139,
+   "built_up_area": 5672,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "pet park",
+    "swimming pool",
+    "power backup",
+    "solar panels",
+    "spa",
+    "children's play area",
+    "gym",
+    "EV charging",
+    "landscaped garden",
+    "multi-sport court",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Metro station: 1.7 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 11.5 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.9 km",
+    "Supermarket: 4.0 km",
+    "City park: 1.3 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "private amenities",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 248500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A villa in Gachibowli, part of Ashgrove Urban's Maple Commons. Connectivity: metro station: 1.7 km, international airport: 20 km. A 2-storey home. Residents get indoor games room, pet park, swimming pool and more. It measures about 6,601 sq ft across 4 bedrooms. Expect parks for children and skyline or water views.",
+   "main_features": [
+    "6,601 sq ft (5,139 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including indoor games room and pet park",
+    "Private outdoor space"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for September 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 12 amenities, including indoor games room and pet park.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "premium",
+    "residential",
+    "sale",
+    "under_construction",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-HYD-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0015",
+   "property_name": "Maple Commons B-1702, 3 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "156 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 20900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 248810,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1910,
+   "area_unit": "sqft",
+   "carpet_area": 1395,
+   "built_up_area": 1662,
+   "furnishing": "semi_furnished",
+   "floor": 17,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "concierge",
+    "children's play area",
+    "jogging track",
+    "cinema room",
+    "community hall",
+    "yoga deck",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 2.3 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.7 km",
+    "Business district: 6.9 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.1 km",
+    "Shopping mall: 4.7 km",
+    "University campus: 0.3 km",
+    "Multi-speciality hospital: 3.4 km"
+   ],
+   "lifestyle": [
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 54000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Residents get concierge, children's play area, jogging track and more. It measures about 1,910 sq ft across 3 bedrooms. On floor 17 of 43. Connectivity: metro station: 2.3 km, international airport: 8 km. Best suited to families.",
+   "main_features": [
+    "1,910 sq ft (1,395 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 17 of 43",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for December 2027: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0016",
+   "property_name": "Maple Commons B-2802, 1 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "277 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 8450000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 100595,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 706,
+   "area_unit": "sqft",
+   "carpet_area": 520,
+   "built_up_area": 610,
+   "furnishing": "unfurnished",
+   "floor": 28,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "concierge",
+    "rooftop terrace",
+    "gym",
+    "jogging track",
+    "senior citizens' corner",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 4.2 km",
+    "International airport: 13 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 14.1 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 1.8 km",
+    "Heritage quarter: 4.2 km",
+    "City park: 1.2 km",
+    "Lakefront promenade: 0.6 km",
+    "International school: 2.9 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 22500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This apartment sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Residents get pet park, concierge, rooftop terrace and more. It measures about 706 sq ft across 1 bedrooms. Connectivity: metro station: 4.2 km, international airport: 13 km. On floor 28 of 43. Best suited to young professionals.",
+   "main_features": [
+    "706 sq ft (520 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 28 of 43",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Possession planned for June 2028: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0017",
+   "property_name": "Maple Commons Unit 61, 2 BHK independent house",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "39 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 43000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 511905,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 3856,
+   "area_unit": "sqft",
+   "carpet_area": 2966,
+   "built_up_area": 3414,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "landscaped garden",
+    "spa",
+    "indoor games room",
+    "clubhouse",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 2.7 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.3 km",
+    "Business district: 8.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.4 km",
+    "Supermarket: 2.5 km",
+    "International school: 1.2 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 111000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this independent house in Gachibowli, Hyderabad. Residents get barbecue area, landscaped garden, spa and more. It measures about 3,856 sq ft across 2 bedrooms. A 3-storey home. Connectivity: metro station: 2.7 km, international airport: 27 km. A fit for families.",
+   "main_features": [
+    "3,856 sq ft (2,966 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "independent_house",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-HYD-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0018",
+   "property_name": "Rosewood Terraces A-0302, 4 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "142 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 36700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 436905,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2589,
+   "area_unit": "sqft",
+   "carpet_area": 1927,
+   "built_up_area": 2323,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "gym",
+    "swimming pool",
+    "clubhouse",
+    "indoor games room",
+    "pet park",
+    "yoga deck",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 33 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.8 km",
+    "Sports complex: 0.5 km",
+    "City park: 0.3 km",
+    "Supermarket: 3.6 km",
+    "International school: 2.8 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 91500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Rosewood Terraces by Ashgrove Crest Builders offers this apartment in Kokapet, Hyderabad. On floor 3 of 5. Residents get jogging track, gym, swimming pool and more. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,589 sq ft (1,927 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 3 of 5",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kokapet"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Unfurnished: budget for interiors",
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0019",
+   "property_name": "Rosewood Terraces E-0305, 2 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "178 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 14300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 170238,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1012,
+   "area_unit": "sqft",
+   "carpet_area": 745,
+   "built_up_area": 852,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "community hall",
+    "EV charging",
+    "senior citizens' corner",
+    "jogging track",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 0.9 km",
+    "International airport: 10 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.5 km",
+    "Business district: 0.4 km",
+    "University campus: 3.3 km",
+    "Heritage quarter: 3.1 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 31000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "In Kokapet, Hyderabad, Rosewood Terraces is a ready project by Ashgrove Crest Builders; this listing is a apartment. Connectivity: metro station: 0.9 km, international airport: 10 km. Residents get community hall, EV charging, senior citizens' corner and more. Expect low-density design and skyline or water views.",
+   "main_features": [
+    "1,012 sq ft (745 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 3 of 5",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.9 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.9 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0020",
+   "property_name": "Serene Exchange A-2103, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "328 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 57400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 683333,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 3474,
+   "area_unit": "sqft",
+   "carpet_area": 2636,
+   "built_up_area": 3105,
+   "furnishing": "furnished",
+   "floor": 21,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-09-01",
+   "availability_status": "limited",
+   "amenities": [
+    "central air-conditioning",
+    "conference rooms",
+    "power backup",
+    "visitor parking",
+    "reception lobby",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Metro station: 2.3 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.4 km",
+    "Lakefront promenade: 1.4 km",
+    "Sports complex: 0.4 km",
+    "International school: 1.2 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 134000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Serene Exchange, Jubilee Hills, developed by Monsoon Habitat. Connectivity: metro station: 2.3 km, international airport: 36 km. The building offers central air-conditioning, conference rooms, power backup. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "3,474 sq ft (2,636 carpet)",
+    "Floor 21 of 37",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 18% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2030: a wait before moving in",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0021",
+   "property_name": "Cascade Point A-1007, 2 BHK flat",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "459 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 11600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 138095,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1143,
+   "area_unit": "sqft",
+   "carpet_area": 804,
+   "built_up_area": 993,
+   "furnishing": "furnished",
+   "floor": 10,
+   "total_floors": 14,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "yoga deck",
+    "co-working lounge",
+    "indoor games room",
+    "covered parking",
+    "multi-sport court",
+    "clubhouse",
+    "cinema room",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 2.7 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 14.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.3 km",
+    "Heritage quarter: 2.6 km",
+    "Shopping mall: 3.9 km",
+    "University campus: 4.4 km",
+    "Multi-speciality hospital: 3.9 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 25000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "In Gachibowli, Hyderabad, Cascade Point is a ready project by Silverline Living; this listing is a flat. Residents get yoga deck, co-working lounge, indoor games room and more. Connectivity: metro station: 2.7 km, international airport: 28 km. It measures about 1,143 sq ft across 2 bedrooms. Best suited to first-time buyers.",
+   "main_features": [
+    "1,143 sq ft (804 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 10 of 14",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "ready",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0022",
+   "property_name": "Rosewood Terraces E-0406, 1 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "475 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 127381,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 711,
+   "area_unit": "sqft",
+   "carpet_area": 514,
+   "built_up_area": 617,
+   "furnishing": "furnished",
+   "floor": 4,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "community hall",
+    "cinema room",
+    "co-working lounge",
+    "swimming pool",
+    "24x7 security",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 0.7 km",
+    "International airport: 41 km",
+    "Main arterial road: 0.7 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.2 km",
+    "Sports complex: 4.0 km",
+    "International school: 2.5 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "nightlife close by",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 27500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Rosewood Terraces by Ashgrove Crest Builders offers this apartment in Kokapet, Hyderabad. Connectivity: metro station: 0.7 km, international airport: 41 km. It measures about 711 sq ft across 1 bedrooms. On floor 4 of 5. Expect cafés and restaurants nearby and skyline or water views.",
+   "main_features": [
+    "711 sq ft (514 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 4 of 5",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.7 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 41 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.7 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0023",
+   "property_name": "Serene Exchange F-3206, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "232 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 26700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 317857,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1628,
+   "area_unit": "sqft",
+   "carpet_area": 1193,
+   "built_up_area": 1395,
+   "furnishing": "semi_furnished",
+   "floor": 32,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "central air-conditioning",
+    "high-speed lifts",
+    "fibre connectivity",
+    "visitor parking",
+    "CCTV surveillance",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Metro station: 0.6 km",
+    "International airport: 34 km",
+    "Main arterial road: 2.1 km",
+    "Business district: 12.9 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.7 km",
+    "University campus: 4.3 km",
+    "Multi-speciality hospital: 4.3 km",
+    "Sports complex: 1.6 km",
+    "Shopping mall: 3.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 71000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Serene Exchange, Jubilee Hills, developed by Monsoon Habitat. The building offers central air-conditioning, high-speed lifts, fibre connectivity. On floor 32 of 37. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,628 sq ft (1,193 carpet)",
+    "Floor 32 of 37",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.6 km away",
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 19% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in",
+    "Airport is 34 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.6 km away.",
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0024",
+   "property_name": "Cascade Point Unit 109, 5 BHK duplex",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "231 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 104500,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 1244,
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "area": 3548,
+   "area_unit": "sqft",
+   "carpet_area": 2719,
+   "built_up_area": 3108,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "spa",
+    "barbecue area",
+    "pet park",
+    "covered parking",
+    "gym",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 10 km",
+    "Main arterial road: 2.5 km",
+    "Business district: 14.1 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.7 km",
+    "Multi-speciality hospital: 4.4 km",
+    "Lakefront promenade: 1.8 km",
+    "Business district: 2.5 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Gachibowli, Hyderabad, Cascade Point is a ready project by Silverline Living; this listing is a duplex. A 2-storey home. It measures about 3,548 sq ft across 5 bedrooms. Residents get power backup, spa, barbecue area and more. Connectivity: metro station: 3.5 km, international airport: 10 km. Expect good value per square foot and schools within a short drive.",
+   "main_features": [
+    "3,548 sq ft (2,719 carpet)",
+    "5 bedrooms, 6 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "ready",
+    "rent",
+    "residential",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0025",
+   "property_name": "Ember Residences Unit 41, 4 BHK villa",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "159 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 80000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 952381,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 4400,
+   "area_unit": "sqft",
+   "carpet_area": 3173,
+   "built_up_area": 3936,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "EV charging",
+    "yoga deck",
+    "covered parking",
+    "clubhouse",
+    "indoor games room",
+    "jogging track",
+    "solar panels",
+    "multi-sport court",
+    "rainwater harvesting",
+    "co-working lounge",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 8.5 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 3.3 km",
+    "International school: 3.3 km",
+    "Sports complex: 2.7 km",
+    "Business district: 2.1 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "parks for children",
+    "private amenities",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 240000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Ember Residences by Monsoon Habitat offers this villa in Jubilee Hills, Hyderabad. It measures about 4,400 sq ft across 4 bedrooms. Residents get EV charging, yoga deck, covered parking and more. A 3-storey home. Expect good value per square foot and skyline or water views.",
+   "main_features": [
+    "4,400 sq ft (3,173 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "11 amenities including EV charging and yoga deck",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Jubilee Hills"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "The project has 11 amenities, including EV charging and yoga deck.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "premium",
+    "residential",
+    "sale",
+    "under_construction",
+    "value",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-HYD-0025"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0026",
+   "property_name": "Ember Residences D-0102, 1 BHK apartment",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "183 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 12800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 152381,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 754,
+   "area_unit": "sqft",
+   "carpet_area": 585,
+   "built_up_area": 656,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 4,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "solar panels",
+    "cinema room",
+    "landscaped garden",
+    "indoor games room",
+    "yoga deck",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 1.1 km",
+    "International airport: 37 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.7 km",
+    "Multi-speciality hospital: 3.2 km",
+    "Sports complex: 0.9 km",
+    "Heritage quarter: 4.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 33000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Jubilee Hills, Hyderabad, Ember Residences is a developing project by Monsoon Habitat; this listing is a apartment. It measures about 754 sq ft across 1 bedrooms. Connectivity: metro station: 1.1 km, international airport: 37 km. Residents get spa, solar panels, cinema room and more. On floor 1 of 4. Expect cafés and restaurants nearby and short commute to offices.",
+   "main_features": [
+    "754 sq ft (585 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 1 of 4",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 9% below the typical price per area in Jubilee Hills"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Airport is 37 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0026"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0027",
+   "property_name": "Cascade Point A-1006, 3 BHK apartment",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "428 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 17900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 213095,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1670,
+   "area_unit": "sqft",
+   "carpet_area": 1241,
+   "built_up_area": 1479,
+   "furnishing": "semi_furnished",
+   "floor": 10,
+   "total_floors": 14,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "jogging track",
+    "landscaped garden",
+    "concierge",
+    "barbecue area",
+    "community hall",
+    "co-working lounge",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 22 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.6 km",
+    "Sports complex: 0.8 km",
+    "Business district: 0.4 km",
+    "University campus: 0.3 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 43000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Cascade Point, Gachibowli, developed by Silverline Living. On floor 10 of 14. Connectivity: metro station: 1.9 km, international airport: 22 km. Residents get senior citizens' corner, jogging track, landscaped garden and more. It measures about 1,670 sq ft across 3 bedrooms. Expect good value per square foot and quiet residential streets.",
+   "main_features": [
+    "1,670 sq ft (1,241 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 10 of 14",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0027"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0028",
+   "property_name": "Maple Commons A-1606, 1 BHK flat",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "406 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 7000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 83333,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 646,
+   "area_unit": "sqft",
+   "carpet_area": 468,
+   "built_up_area": 569,
+   "furnishing": "semi_furnished",
+   "floor": 16,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "gym",
+    "landscaped garden",
+    "yoga deck",
+    "cinema room",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 25 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 7.1 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.4 km",
+    "Business district: 2.3 km",
+    "Heritage quarter: 0.6 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 21500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This flat sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Residents get multi-sport court, gym, landscaped garden and more. On floor 16 of 43. Best suited to young professionals.",
+   "main_features": [
+    "646 sq ft (468 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 16 of 43",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value flat in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Possession planned for March 2027: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0028"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0029",
+   "property_name": "Rosewood Terraces Unit 37, 2 BHK independent house",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "18 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 49600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 590476,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 3377,
+   "area_unit": "sqft",
+   "carpet_area": 2440,
+   "built_up_area": 2888,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "spa",
+    "cinema room",
+    "gym",
+    "pet park",
+    "rainwater harvesting",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 30 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 9.8 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.5 km",
+    "International school: 4.1 km",
+    "Multi-speciality hospital: 0.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "parks for children",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 128500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This independent house sits in Rosewood Terraces, Kokapet, developed by Ashgrove Crest Builders. Connectivity: metro station: 3.2 km, international airport: 30 km. Residents get spa, cinema room, gym and more. A 3-storey home. It measures about 3,377 sq ft across 2 bedrooms. Expect a community feel and skyline or water views.",
+   "main_features": [
+    "3,377 sq ft (2,440 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Priced about 17% above the locality's typical range",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "independent_house",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-HYD-0029"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0030",
+   "property_name": "Cascade Point A-0205, 1 BHK apartment",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "184 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6050000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 72024,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 665,
+   "area_unit": "sqft",
+   "carpet_area": 501,
+   "built_up_area": 571,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 14,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "children's play area",
+    "jogging track",
+    "rooftop terrace",
+    "senior citizens' corner",
+    "multi-sport court",
+    "landscaped garden",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 2.8 km",
+    "International airport: 42 km",
+    "Main arterial road: 2.1 km",
+    "Business district: 12.2 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.8 km",
+    "International school: 1.0 km",
+    "University campus: 4.8 km",
+    "Multi-speciality hospital: 1.0 km",
+    "Supermarket: 2.4 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 15000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Cascade Point by Silverline Living offers this apartment in Gachibowli, Hyderabad. Connectivity: metro station: 2.8 km, international airport: 42 km. On floor 2 of 14. Residents get yoga deck, children's play area, jogging track and more. It measures about 665 sq ft across 1 bedrooms. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "665 sq ft (501 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 2 of 14",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "investment",
+    "ready",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0030"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0031",
+   "property_name": "Serene Exchange D-1405, 1 BHK mixed-use unit",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "318 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 11900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 141667,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 615,
+   "area_unit": "sqft",
+   "carpet_area": 451,
+   "built_up_area": 526,
+   "furnishing": "furnished",
+   "floor": 14,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "rainwater harvesting",
+    "landscaped garden",
+    "swimming pool",
+    "EV charging",
+    "senior citizens' corner",
+    "24x7 security",
+    "clubhouse",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 32 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.5 km",
+    "International school: 4.7 km",
+    "Business district: 4.5 km",
+    "Shopping mall: 4.5 km",
+    "Heritage quarter: 1.0 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 32500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Serene Exchange by Monsoon Habitat offers this mixed-use unit in Jubilee Hills, Hyderabad. Connectivity: metro station: 4.3 km, international airport: 32 km. On floor 14 of 37. The building offers rainwater harvesting, landscaped garden, swimming pool. Expect good value per square foot and new infrastructure coming.",
+   "main_features": [
+    "615 sq ft (451 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 14 of 37",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Possession planned for June 2030: a wait before moving in",
+    "Not currently available: ask the team about similar units",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "hyderabad",
+    "investment",
+    "mixed_use",
+    "new_launch",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-HYD-0031"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0032",
+   "property_name": "Terra Corporate Centre B-0007, retail space",
+   "project_name": "Terra Corporate Centre",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "407 Terra Road, Kokapet, Hyderabad",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 40100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 477381,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2120,
+   "area_unit": "sqft",
+   "carpet_area": 1563,
+   "built_up_area": 1860,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 27,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "power backup",
+    "reception lobby",
+    "conference rooms",
+    "visitor parking",
+    "CCTV surveillance",
+    "fibre connectivity",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "Metro station: 0.9 km",
+    "International airport: 17 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 6.4 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.8 km",
+    "University campus: 3.2 km",
+    "Business district: 3.8 km",
+    "Sports complex: 5.0 km",
+    "Supermarket: 1.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 103500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers",
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Terra Corporate Centre by Whitecap Developments offers this retail space in Kokapet, Hyderabad. Connectivity: metro station: 0.9 km, international airport: 17 km. It measures about 2,120 sq ft. A fit for high-net-worth buyers, small and mid-size businesses.",
+   "main_features": [
+    "2,120 sq ft (1,563 carpet)",
+    "Floor 0 of 27",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.9 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.9 km away.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "premium",
+    "retail",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-IN-HYD-0032"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0033",
+   "property_name": "Maple Commons Unit 134, 3 BHK duplex",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "124 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 29200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 347619,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 2252,
+   "area_unit": "sqft",
+   "carpet_area": 1634,
+   "built_up_area": 1962,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "community hall",
+    "solar panels",
+    "power backup",
+    "swimming pool",
+    "landscaped garden",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Metro station: 4.0 km",
+    "International airport: 26 km",
+    "Main arterial road: 2.3 km",
+    "Business district: 8.7 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.5 km",
+    "Lakefront promenade: 2.0 km",
+    "University campus: 1.7 km",
+    "International school: 3.0 km",
+    "City park: 0.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 73000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This duplex sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Connectivity: metro station: 4.0 km, international airport: 26 km. A 2-storey home. Residents get gym, community hall, solar panels and more. A fit for families.",
+   "main_features": [
+    "2,252 sq ft (1,634 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Gachibowli"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0033"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0034",
+   "property_name": "Maple Commons Unit 122, 2 BHK independent house",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "274 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 44200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 526190,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 3759,
+   "area_unit": "sqft",
+   "carpet_area": 2714,
+   "built_up_area": 3200,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 1,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "24x7 security",
+    "EV charging",
+    "swimming pool",
+    "spa",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.4 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 4.1 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.5 km",
+    "Supermarket: 2.7 km",
+    "Multi-speciality hospital: 1.4 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "parks for children",
+    "schools within a short drive",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 132500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A independent house in Gachibowli, part of Ashgrove Urban's Maple Commons. It measures about 3,759 sq ft across 2 bedrooms. Connectivity: metro station: 1.4 km, international airport: 39 km. A fit for families.",
+   "main_features": [
+    "3,759 sq ft (2,714 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for June 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "independent_house",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-HYD-0034"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0035",
+   "property_name": "Serene Exchange C-0807, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "100 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 34400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 409524,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2245,
+   "area_unit": "sqft",
+   "carpet_area": 1740,
+   "built_up_area": 2016,
+   "furnishing": "semi_furnished",
+   "floor": 8,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "power backup",
+    "loading bay",
+    "EV charging",
+    "fibre connectivity",
+    "food court"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 17 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.0 km",
+    "Supermarket: 4.1 km",
+    "Shopping mall: 2.3 km",
+    "Business district: 1.1 km",
+    "City park: 4.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 92000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Jubilee Hills, part of Monsoon Habitat's Serene Exchange. The building offers visitor parking, power backup, loading bay. Connectivity: metro station: 0.4 km, international airport: 17 km. It measures about 2,245 sq ft. On floor 8 of 37. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "2,245 sq ft (1,740 carpet)",
+    "Floor 8 of 37",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 17% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0035"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0036",
+   "property_name": "Serene Exchange E-2208, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "434 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 41000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 488095,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2391,
+   "area_unit": "sqft",
+   "carpet_area": 1863,
+   "built_up_area": 2014,
+   "furnishing": "furnished",
+   "floor": 22,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-03-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "fibre connectivity",
+    "reception lobby",
+    "loading bay",
+    "conference rooms",
+    "central air-conditioning",
+    "CCTV surveillance",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 8 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 3.2 km",
+    "University campus: 4.4 km",
+    "International school: 0.8 km",
+    "Heritage quarter: 3.6 km",
+    "Shopping mall: 4.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 106000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Jubilee Hills, part of Monsoon Habitat's Serene Exchange. It measures about 2,391 sq ft. Connectivity: metro station: 3.5 km, international airport: 8 km. The building offers fibre connectivity, reception lobby, loading bay. On floor 22 of 37. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,391 sq ft (1,863 carpet)",
+    "Floor 22 of 37",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 15% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Possession planned for March 2029: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0036"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0037",
+   "property_name": "Serene Exchange F-1606, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "163 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 44200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 526190,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2913,
+   "area_unit": "sqft",
+   "carpet_area": 2169,
+   "built_up_area": 2473,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "reception lobby",
+    "power backup",
+    "loading bay",
+    "food court",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.2 km",
+    "International airport: 21 km",
+    "Main arterial road: 0.5 km",
+    "Business district: 8.0 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 4.6 km",
+    "Lakefront promenade: 2.7 km",
+    "Supermarket: 4.7 km",
+    "Heritage quarter: 3.2 km",
+    "University campus: 2.0 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 99500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Serene Exchange, Jubilee Hills, developed by Monsoon Habitat. It measures about 2,913 sq ft. Connectivity: metro station: 1.2 km, international airport: 21 km. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "2,913 sq ft (2,169 carpet)",
+    "Floor 16 of 37",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 19% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0037"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0038",
+   "property_name": "Ember Residences B-0204, 4 BHK apartment",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "286 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 37900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 451190,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 2356,
+   "area_unit": "sqft",
+   "carpet_area": 1678,
+   "built_up_area": 2019,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 4,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "24x7 security",
+    "cinema room",
+    "landscaped garden",
+    "swimming pool",
+    "concierge",
+    "spa",
+    "yoga deck"
+   ],
+   "connectivity": [
+    "Metro station: 0.5 km",
+    "International airport: 30 km",
+    "Main arterial road: 0.7 km",
+    "Business district: 12.2 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.6 km",
+    "Shopping mall: 3.3 km",
+    "Heritage quarter: 1.3 km",
+    "Lakefront promenade: 3.3 km",
+    "Business district: 2.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 117000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Ember Residences by Monsoon Habitat offers this apartment in Jubilee Hills, Hyderabad. Connectivity: metro station: 0.5 km, international airport: 30 km. On floor 2 of 4. Residents get barbecue area, 24x7 security, cinema room and more. A fit for families.",
+   "main_features": [
+    "2,356 sq ft (1,678 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Floor 2 of 4",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.5 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 19% below the typical price per area in Jubilee Hills",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.5 km away.",
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "near-transit",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0038"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0039",
+   "property_name": "Cascade Point Unit 107, 3 BHK duplex",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "126 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 23200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 276190,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 2218,
+   "area_unit": "sqft",
+   "carpet_area": 1626,
+   "built_up_area": 1993,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "concierge",
+    "barbecue area",
+    "covered parking",
+    "EV charging",
+    "co-working lounge",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 0.8 km",
+    "International airport: 9 km",
+    "Main arterial road: 2.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.7 km",
+    "University campus: 2.3 km",
+    "Multi-speciality hospital: 5.0 km",
+    "Heritage quarter: 3.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 54000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A duplex in Gachibowli, part of Silverline Living's Cascade Point. Residents get spa, concierge, barbecue area and more. It measures about 2,218 sq ft across 3 bedrooms. A fit for families.",
+   "main_features": [
+    "2,218 sq ft (1,626 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.8 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.8 km away.",
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "near-transit",
+    "ready",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0039"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0040",
+   "property_name": "Terra Corporate Centre C-0106, office space",
+   "project_name": "Terra Corporate Centre",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "103 Terra Road, Kokapet, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 8350000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 99405,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 626,
+   "area_unit": "sqft",
+   "carpet_area": 440,
+   "built_up_area": 545,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 27,
+   "parking": 3,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "high-speed lifts",
+    "EV charging",
+    "loading bay",
+    "visitor parking",
+    "power backup",
+    "central air-conditioning",
+    "CCTV surveillance",
+    "fibre connectivity",
+    "food court",
+    "reception lobby",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 2.9 km",
+    "International airport: 24 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 4.5 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 0.4 km",
+    "City park: 2.3 km",
+    "Lakefront promenade: 2.5 km",
+    "Sports complex: 3.5 km",
+    "Supermarket: 3.0 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "private amenities",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 26000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers",
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Terra Corporate Centre, Kokapet, developed by Whitecap Developments. It measures about 626 sq ft. The building offers high-speed lifts, EV charging, loading bay. A fit for high-net-worth buyers, small and mid-size businesses.",
+   "main_features": [
+    "626 sq ft (440 carpet)",
+    "Floor 1 of 27",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including high-speed lifts and EV charging"
+   ],
+   "advantages": [
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Priced about 17% above the locality's typical range",
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The project has 11 amenities, including high-speed lifts and EV charging.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "office",
+    "premium",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0040"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0041",
+   "property_name": "Rosewood Terraces C-0201, 2 BHK flat",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "133 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 12500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 148810,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 904,
+   "area_unit": "sqft",
+   "carpet_area": 676,
+   "built_up_area": 761,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "community hall",
+    "swimming pool",
+    "cinema room",
+    "clubhouse",
+    "co-working lounge",
+    "children's play area",
+    "power backup",
+    "rainwater harvesting",
+    "covered parking",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 12 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 0.3 km",
+    "University campus: 3.7 km",
+    "Business district: 4.9 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 33500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This flat sits in Rosewood Terraces, Kokapet, developed by Ashgrove Crest Builders. Residents get multi-sport court, community hall, swimming pool and more. It measures about 904 sq ft across 2 bedrooms. On floor 2 of 5. Connectivity: metro station: 1.6 km, international airport: 12 km. Expect concierge-style living and low-density design.",
+   "main_features": [
+    "904 sq ft (676 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 2 of 5",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including multi-sport court and community hall"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including multi-sport court and community hall.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0041"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0042",
+   "property_name": "Maple Commons B-0403, 3 BHK apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "38 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 19200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 228571,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1616,
+   "area_unit": "sqft",
+   "carpet_area": 1155,
+   "built_up_area": 1377,
+   "furnishing": "semi_furnished",
+   "floor": 4,
+   "total_floors": 43,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "co-working lounge",
+    "pet park",
+    "children's play area",
+    "EV charging",
+    "swimming pool",
+    "covered parking",
+    "clubhouse",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 11 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.8 km",
+    "Shopping mall: 3.2 km",
+    "Multi-speciality hospital: 2.4 km",
+    "Sports complex: 3.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "parks for children",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 51000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This apartment sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Residents get co-working lounge, pet park, children's play area and more. It measures about 1,616 sq ft across 3 bedrooms. Connectivity: metro station: 0.4 km, international airport: 11 km. A fit for families.",
+   "main_features": [
+    "1,616 sq ft (1,155 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 4 of 43",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "near-transit",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0042"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0043",
+   "property_name": "Rosewood Terraces D-0207, 4 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "430 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 35700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 425000,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2657,
+   "area_unit": "sqft",
+   "carpet_area": 1881,
+   "built_up_area": 2355,
+   "furnishing": "semi_furnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "rooftop terrace",
+    "swimming pool",
+    "power backup",
+    "clubhouse",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 29 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 2.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.4 km",
+    "Multi-speciality hospital: 4.0 km",
+    "Lakefront promenade: 1.7 km",
+    "City park: 2.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "low-density design",
+    "parks for children",
+    "private amenities",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 101000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Kokapet, part of Ashgrove Crest Builders's Rosewood Terraces. On floor 2 of 5. Residents get rainwater harvesting, rooftop terrace, swimming pool and more. Best suited to families.",
+   "main_features": [
+    "2,657 sq ft (1,881 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 2 of 5",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kokapet"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0043"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0044",
+   "property_name": "Terra Corporate Centre D-0001, retail space",
+   "project_name": "Terra Corporate Centre",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "86 Terra Road, Kokapet, Hyderabad",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 19900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 236905,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 1077,
+   "area_unit": "sqft",
+   "carpet_area": 813,
+   "built_up_area": 927,
+   "furnishing": "furnished",
+   "floor": 0,
+   "total_floors": 27,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "high-speed lifts",
+    "loading bay",
+    "central air-conditioning",
+    "reception lobby",
+    "power backup",
+    "CCTV surveillance",
+    "food court",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 1.7 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.7 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.0 km",
+    "City park: 4.3 km",
+    "Supermarket: 1.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "low-density design",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 43000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers",
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Kokapet, Hyderabad, Terra Corporate Centre is a developing project by Whitecap Developments; this listing is a retail space. It measures about 1,077 sq ft. On the ground floor of a 27-storey building. Connectivity: metro station: 1.7 km, international airport: 15 km. The building offers high-speed lifts, loading bay, central air-conditioning. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "1,077 sq ft (813 carpet)",
+    "Floor 0 of 27",
+    "Furnished"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in Kokapet"
+   ],
+   "advantages": [
+    "Fully furnished",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "premium",
+    "retail",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-IN-HYD-0044"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0045",
+   "property_name": "Rosewood Terraces F-0203, 4 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "240 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 26500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 315476,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1848,
+   "area_unit": "sqft",
+   "carpet_area": 1352,
+   "built_up_area": 1610,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "spa",
+    "clubhouse",
+    "swimming pool",
+    "rainwater harvesting",
+    "children's play area",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Metro station: 0.8 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 9.2 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.6 km",
+    "Shopping mall: 1.2 km",
+    "Heritage quarter: 1.1 km",
+    "Multi-speciality hospital: 0.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "low-density design",
+    "nightlife close by",
+    "parks for children",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 57500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Kokapet, part of Ashgrove Crest Builders's Rosewood Terraces. Residents get jogging track, spa, clubhouse and more. It measures about 1,848 sq ft across 4 bedrooms. Best suited to families.",
+   "main_features": [
+    "1,848 sq ft (1,352 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 2 of 5",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.8 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.8 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0045"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0046",
+   "property_name": "Maple Commons Unit 120, 5 BHK duplex",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "459 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 33200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 395238,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 2806,
+   "area_unit": "sqft",
+   "carpet_area": 1986,
+   "built_up_area": 2495,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "co-working lounge",
+    "rooftop terrace",
+    "EV charging",
+    "gym",
+    "children's play area",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 3.8 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.5 km",
+    "Business district: 9.9 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 0.6 km",
+    "City park: 3.5 km",
+    "Sports complex: 2.0 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 105000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this duplex in Gachibowli, Hyderabad. Residents get co-working lounge, rooftop terrace, EV charging and more. Connectivity: metro station: 3.8 km, international airport: 28 km. A 2-storey home. Best suited to families.",
+   "main_features": [
+    "2,806 sq ft (1,986 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Gachibowli"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.8 km away; a car is useful",
+    "Possession planned for September 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0046"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0047",
+   "property_name": "Rosewood Terraces A-0307, 3 BHK apartment",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "19 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 48000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 571,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1322,
+   "area_unit": "sqft",
+   "carpet_area": 950,
+   "built_up_area": 1140,
+   "furnishing": "furnished",
+   "floor": 3,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "community hall",
+    "concierge",
+    "co-working lounge",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 26 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 3.7 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.8 km",
+    "Lakefront promenade: 0.9 km",
+    "Shopping mall: 4.7 km",
+    "Supermarket: 4.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Kokapet, Hyderabad, Rosewood Terraces is a ready project by Ashgrove Crest Builders; this listing is a apartment. Residents get jogging track, community hall, concierge and more. Connectivity: metro station: 3.4 km, international airport: 26 km. On floor 3 of 5. It measures about 1,322 sq ft across 3 bedrooms. Best suited to families.",
+   "main_features": [
+    "1,322 sq ft (950 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 3 of 5",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Kokapet"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Priced about 17% above the locality's typical range",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0047"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0048",
+   "property_name": "Cascade Point A-1207, 3 BHK flat",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "127 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 16000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 190476,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1500,
+   "area_unit": "sqft",
+   "carpet_area": 1068,
+   "built_up_area": 1274,
+   "furnishing": "semi_furnished",
+   "floor": 12,
+   "total_floors": 14,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "rainwater harvesting",
+    "swimming pool",
+    "yoga deck",
+    "concierge",
+    "jogging track",
+    "landscaped garden",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 23 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 14.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 1.3 km",
+    "Multi-speciality hospital: 4.2 km",
+    "Sports complex: 1.5 km",
+    "Shopping mall: 0.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 37500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This flat sits in Cascade Point, Gachibowli, developed by Silverline Living. Residents get spa, rainwater harvesting, swimming pool and more. Connectivity: metro station: 1.6 km, international airport: 23 km. Best suited to families.",
+   "main_features": [
+    "1,500 sq ft (1,068 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 12 of 14",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "flat",
+    "hyderabad",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0048"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0049",
+   "property_name": "Ember Residences A-0205, 1 BHK apartment",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "379 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 125000,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 672,
+   "area_unit": "sqft",
+   "carpet_area": 494,
+   "built_up_area": 568,
+   "furnishing": "semi_furnished",
+   "floor": 2,
+   "total_floors": 4,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "co-working lounge",
+    "covered parking",
+    "landscaped garden",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 1.0 km",
+    "International airport: 26 km",
+    "Main arterial road: 0.6 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 1.0 km",
+    "University campus: 3.1 km",
+    "Sports complex: 4.0 km",
+    "International school: 2.1 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 28000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A apartment in Jubilee Hills, part of Monsoon Habitat's Ember Residences. Connectivity: metro station: 1.0 km, international airport: 26 km. On floor 2 of 4. It measures about 672 sq ft across 1 bedrooms. Residents get concierge, co-working lounge, covered parking and more. Best suited to young professionals.",
+   "main_features": [
+    "672 sq ft (494 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 2 of 4",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 1.0 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 18% below the typical price per area in Jubilee Hills"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 1.0 km away.",
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-HYD-0049"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0050",
+   "property_name": "Maple Commons Unit 16, 4 BHK duplex",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "163 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 46900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 558333,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 3542,
+   "area_unit": "sqft",
+   "carpet_area": 2742,
+   "built_up_area": 3067,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "clubhouse",
+    "yoga deck",
+    "landscaped garden",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 2.4 km",
+    "International airport: 30 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 12.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.2 km",
+    "Lakefront promenade: 3.8 km",
+    "University campus: 3.7 km"
+   ],
+   "lifestyle": [
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 117000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this duplex in Gachibowli, Hyderabad. It measures about 3,542 sq ft across 4 bedrooms. Residents get swimming pool, clubhouse, yoga deck and more. Expect quiet residential streets and schools within a short drive.",
+   "main_features": [
+    "3,542 sq ft (2,742 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Gachibowli"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "duplex",
+    "family",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-HYD-0050"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0051",
+   "property_name": "Cascade Point A-0702, 1 BHK flat",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "318 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 20500,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 244,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 719,
+   "area_unit": "sqft",
+   "carpet_area": 541,
+   "built_up_area": 632,
+   "furnishing": "semi_furnished",
+   "floor": 7,
+   "total_floors": 14,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "power backup",
+    "solar panels",
+    "co-working lounge",
+    "barbecue area",
+    "senior citizens' corner",
+    "children's play area",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 4.1 km",
+    "International airport: 39 km",
+    "Main arterial road: 2.2 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.5 km",
+    "Lakefront promenade: 2.2 km",
+    "Heritage quarter: 3.5 km",
+    "Supermarket: 0.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A flat in Gachibowli, part of Silverline Living's Cascade Point. Connectivity: metro station: 4.1 km, international airport: 39 km. It measures about 719 sq ft across 1 bedrooms. Best suited to young professionals.",
+   "main_features": [
+    "719 sq ft (541 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 7 of 14",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "investment",
+    "ready",
+    "rent",
+    "residential",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0051"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0052",
+   "property_name": "Terra Corporate Centre F-1205, office space",
+   "project_name": "Terra Corporate Centre",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "268 Terra Road, Kokapet, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 13100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 155952,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 941,
+   "area_unit": "sqft",
+   "carpet_area": 705,
+   "built_up_area": 803,
+   "furnishing": "unfurnished",
+   "floor": 12,
+   "total_floors": 27,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "loading bay",
+    "24x7 security",
+    "central air-conditioning",
+    "power backup",
+    "fibre connectivity",
+    "visitor parking",
+    "reception lobby",
+    "EV charging",
+    "food court",
+    "CCTV surveillance",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "Metro station: 4.3 km",
+    "International airport: 42 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 6.4 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 2.0 km",
+    "Business district: 1.2 km",
+    "Sports complex: 2.2 km",
+    "University campus: 4.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "low-density design",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 28500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers",
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Terra Corporate Centre, Kokapet, developed by Whitecap Developments. It measures about 941 sq ft. Connectivity: metro station: 4.3 km, international airport: 42 km. On floor 12 of 27. A fit for high-net-worth buyers, small and mid-size businesses.",
+   "main_features": [
+    "941 sq ft (705 carpet)",
+    "Floor 12 of 27",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including loading bay and 24x7 security"
+   ],
+   "advantages": [
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 4.3 km away; a car is useful",
+    "Priced about 17% above the locality's typical range",
+    "Possession planned for March 2028: a wait before moving in",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "The project has 11 amenities, including loading bay and 24x7 security.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "office",
+    "premium",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0052"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0053",
+   "property_name": "Serene Exchange C-0104, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "368 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 18300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 217857,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1248,
+   "area_unit": "sqft",
+   "carpet_area": 936,
+   "built_up_area": 1101,
+   "furnishing": "semi_furnished",
+   "floor": 1,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "24x7 security",
+    "CCTV surveillance",
+    "power backup",
+    "central air-conditioning",
+    "food court",
+    "visitor parking",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "Metro station: 1.1 km",
+    "International airport: 29 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 9.6 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 5.0 km",
+    "Shopping mall: 2.3 km",
+    "Business district: 0.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 42500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Serene Exchange, Jubilee Hills, developed by Monsoon Habitat. It measures about 1,248 sq ft. The building offers 24x7 security, CCTV surveillance, power backup. Connectivity: metro station: 1.1 km, international airport: 29 km. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,248 sq ft (936 carpet)",
+    "Floor 1 of 37",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 19% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2030: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0053"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0054",
+   "property_name": "Serene Exchange D-2806, 1 BHK mixed-use unit",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "72 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 12000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 142857,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 601,
+   "area_unit": "sqft",
+   "carpet_area": 453,
+   "built_up_area": 538,
+   "furnishing": "unfurnished",
+   "floor": 28,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-06-01",
+   "availability_status": "on_hold",
+   "amenities": [
+    "senior citizens' corner",
+    "yoga deck",
+    "concierge",
+    "covered parking",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 26 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.5 km",
+    "City park: 2.6 km",
+    "Heritage quarter: 2.2 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 36000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This mixed-use unit sits in Serene Exchange, Jubilee Hills, developed by Monsoon Habitat. Connectivity: metro station: 1.3 km, international airport: 26 km. It measures about 601 sq ft across 1 bedrooms. The building offers senior citizens' corner, yoga deck, concierge. On floor 28 of 37. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "601 sq ft (453 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 28 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2030: a wait before moving in",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "hyderabad",
+    "investment",
+    "mixed_use",
+    "new_launch",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-HYD-0054"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0055",
+   "property_name": "Serene Exchange E-2207, office space",
+   "project_name": "Serene Exchange",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "291 Serene Road, Jubilee Hills, Hyderabad",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 44700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 532143,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2591,
+   "area_unit": "sqft",
+   "carpet_area": 1890,
+   "built_up_area": 2270,
+   "furnishing": "furnished",
+   "floor": 22,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "24x7 security",
+    "visitor parking",
+    "food court",
+    "high-speed lifts",
+    "fibre connectivity",
+    "power backup",
+    "reception lobby"
+   ],
+   "connectivity": [
+    "Metro station: 0.7 km",
+    "International airport: 35 km",
+    "Main arterial road: 2.5 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 3.8 km",
+    "City park: 4.3 km",
+    "Multi-speciality hospital: 1.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 104500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Serene Exchange by Monsoon Habitat offers this office space in Jubilee Hills, Hyderabad. On floor 22 of 37. The building offers 24x7 security, visitor parking, food court. It measures about 2,591 sq ft. Connectivity: metro station: 0.7 km, international airport: 35 km. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,591 sq ft (1,890 carpet)",
+    "Floor 22 of 37",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.7 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 15% below the typical price per area in Jubilee Hills",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.7 km away.",
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "new_launch",
+    "office",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-HYD-0055"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0056",
+   "property_name": "Maple Commons B-4007, studio apartment",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "274 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 66667,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 424,
+   "area_unit": "sqft",
+   "carpet_area": 304,
+   "built_up_area": 372,
+   "furnishing": "semi_furnished",
+   "floor": 40,
+   "total_floors": 43,
+   "parking": 0,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "multi-sport court",
+    "24x7 security",
+    "covered parking",
+    "rooftop terrace",
+    "concierge",
+    "senior citizens' corner",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 32 km",
+    "Main arterial road: 2.2 km",
+    "Business district: 9.3 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 0.7 km",
+    "Shopping mall: 2.4 km",
+    "Sports complex: 1.5 km",
+    "Multi-speciality hospital: 1.7 km"
+   ],
+   "lifestyle": [
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 14000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Maple Commons by Ashgrove Urban offers this studio apartment in Gachibowli, Hyderabad. It measures about 424 sq ft. Residents get multi-sport court, 24x7 security, covered parking and more. On floor 40 of 43. Connectivity: metro station: 1.6 km, international airport: 32 km. Expect short commute to offices and walkable streets.",
+   "main_features": [
+    "424 sq ft (304 carpet)",
+    "Floor 40 of 43",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "hyderabad",
+    "investment",
+    "residential",
+    "sale",
+    "studio",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-HYD-0056"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0057",
+   "property_name": "Maple Commons B-1602, 3 BHK flat",
+   "project_name": "Maple Commons",
+   "developer": "Ashgrove Urban",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "374 Maple Road, Gachibowli, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 16700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 198810,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1485,
+   "area_unit": "sqft",
+   "carpet_area": 1146,
+   "built_up_area": 1288,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 43,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "pet park",
+    "spa",
+    "rooftop terrace",
+    "jogging track",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 1.0 km",
+    "International airport: 35 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.7 km",
+    "Multi-speciality hospital: 4.0 km",
+    "International school: 1.4 km"
+   ],
+   "lifestyle": [
+    "nightlife close by",
+    "quiet residential streets",
+    "schools within a short drive",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 36000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This flat sits in Maple Commons, Gachibowli, developed by Ashgrove Urban. Residents get indoor games room, pet park, spa and more. On floor 16 of 43. It measures about 1,485 sq ft across 3 bedrooms. A fit for families.",
+   "main_features": [
+    "1,485 sq ft (1,146 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 16 of 43",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 1.0 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 1.0 km away.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "flat",
+    "hyderabad",
+    "near-transit",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0057"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0058",
+   "property_name": "Ember Residences A-0202, 2 BHK flat",
+   "project_name": "Ember Residences",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Jubilee Hills",
+   "address": "392 Ember Road, Jubilee Hills, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 184524,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1022,
+   "area_unit": "sqft",
+   "carpet_area": 766,
+   "built_up_area": 886,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 4,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "gym",
+    "concierge",
+    "power backup",
+    "covered parking",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 10 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 1.5 km",
+    "University campus: 3.8 km",
+    "Shopping mall: 3.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 38500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A flat in Jubilee Hills, part of Monsoon Habitat's Ember Residences. It measures about 1,022 sq ft across 2 bedrooms. On floor 2 of 4. Connectivity: metro station: 3.2 km, international airport: 10 km. Residents get landscaped garden, gym, concierge and more. Best suited to first-time buyers.",
+   "main_features": [
+    "1,022 sq ft (766 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 2 of 4",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 19% below the typical price per area in Jubilee Hills"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Jubilee Hills.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0058"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0059",
+   "property_name": "Rosewood Terraces D-0406, 1 BHK flat",
+   "project_name": "Rosewood Terraces",
+   "developer": "Ashgrove Crest Builders",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Kokapet",
+   "address": "250 Rosewood Road, Kokapet, Hyderabad",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 114881,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 692,
+   "area_unit": "sqft",
+   "carpet_area": 512,
+   "built_up_area": 596,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 5,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "concierge",
+    "24x7 security",
+    "clubhouse",
+    "pet park",
+    "cinema room",
+    "indoor games room",
+    "rainwater harvesting",
+    "yoga deck",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 0.5 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.9 km",
+    "University campus: 3.8 km",
+    "Shopping mall: 4.5 km",
+    "Business district: 0.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 21000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Rosewood Terraces by Ashgrove Crest Builders offers this flat in Kokapet, Hyderabad. On floor 4 of 5. It measures about 692 sq ft across 1 bedrooms. Expect concierge-style living and short commute to offices.",
+   "main_features": [
+    "692 sq ft (512 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 4 of 5",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.5 km away",
+    "9 amenities including concierge and 24x7 security",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 15% above the locality's typical range",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.5 km away.",
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including concierge and 24x7 security.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "flat",
+    "hyderabad",
+    "investment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-HYD-0059"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-HYD-0060",
+   "property_name": "Cascade Point Unit 67, 3 BHK villa",
+   "project_name": "Cascade Point",
+   "developer": "Silverline Living",
+   "country": "India",
+   "city": "Hyderabad",
+   "locality": "Gachibowli",
+   "address": "152 Cascade Road, Gachibowli, Hyderabad",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 52600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 626190,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 4881,
+   "area_unit": "sqft",
+   "carpet_area": 3597,
+   "built_up_area": 4280,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "swimming pool",
+    "community hall",
+    "yoga deck",
+    "children's play area",
+    "jogging track",
+    "senior citizens' corner",
+    "power backup",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 10 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 11.0 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.4 km",
+    "Business district: 1.6 km",
+    "Sports complex: 1.7 km",
+    "Heritage quarter: 3.5 km",
+    "Supermarket: 3.8 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 140500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This villa sits in Cascade Point, Gachibowli, developed by Silverline Living. Connectivity: metro station: 3.5 km, international airport: 10 km. It measures about 4,881 sq ft across 3 bedrooms. Residents get concierge, swimming pool, community hall and more. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "4,881 sq ft (3,597 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "9 amenities including concierge and swimming pool",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Gachibowli",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Gachibowli.",
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including concierge and swimming pool.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "hyderabad",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "value",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-HYD-0060"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  }
+ ]
+}

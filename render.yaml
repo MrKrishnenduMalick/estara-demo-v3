@@ -1,0 +1,72 @@
+# ESTARA on Render's free plan: one Python web service (the API) and one static site (website
+# and dashboard). The database is Supabase (free), so DATABASE_URL is pasted in by you.
+# Values marked sync: false are asked for when you create the Blueprint.
+services:
+  - type: web
+    name: estara-api
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install --upgrade pip && pip install ./backend
+    startCommand: bash backend/start.sh
+    healthCheckPath: /api/health/live
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: ENVIRONMENT
+        value: production
+      - key: DEMO_MODE
+        value: "true"
+      - key: DATABASE_URL
+        sync: false # Supabase > Connect > Session pooler URI (with your database password)
+      - key: CORS_ORIGINS
+        sync: false # the static site's address, e.g. https://estara-web.onrender.com
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SECRETS_ENCRYPTION_KEY
+        generateValue: true # encrypts the Vapi key saved from the dashboard
+      - key: RECORDING_ENABLED
+        value: "false"
+      - key: INTERNAL_SECRET
+        generateValue: true
+      - key: VAPI_WEBHOOK_SECRET
+        generateValue: true
+      - key: SEED_ADMIN_PASSWORD
+        generateValue: true # the owner@estara-demo.com password; read it in the Render dashboard
+      - key: VAPI_API_KEY
+        sync: false # optional: or connect Vapi from the dashboard's Vapi integration page
+      - key: VAPI_PUBLIC_KEY
+        sync: false
+      - key: VAPI_ASSISTANT_ID
+        sync: false
+      - key: VAPI_CREDENTIAL_ID
+        sync: false
+      - key: MAX_CALL_SECONDS
+        value: "300"
+      - key: VOICE_CALLS_PER_DAY
+        value: "40"
+
+  - type: web
+    name: estara-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    autoDeploy: true
+    envVars:
+      - key: NEXT_PUBLIC_API_URL
+        sync: false # the API's address, e.g. https://estara-api.onrender.com
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), geolocation=(), microphone=(self)

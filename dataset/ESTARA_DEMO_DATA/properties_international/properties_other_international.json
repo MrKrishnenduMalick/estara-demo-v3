@@ -1,0 +1,5283 @@
+{
+ "schema_version": "1.0",
+ "market": "other_international",
+ "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING",
+ "count": 52,
+ "properties": [
+  {
+   "property_id": "EST-SG-SIN-0001",
+   "property_name": "Iris Galleria A-1204, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "156 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 4305000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 3212687,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 3532,
+   "area_unit": "sqft",
+   "carpet_area": 3292,
+   "built_up_area": 3532,
+   "furnishing": "semi_furnished",
+   "floor": 12,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "limited",
+   "amenities": [
+    "central air-conditioning",
+    "power backup",
+    "loading bay",
+    "CCTV surveillance",
+    "food court"
+   ],
+   "connectivity": [
+    "MRT station: 0.9 km",
+    "International airport: 29 km",
+    "Main arterial road: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.5 km",
+    "Lakefront promenade: 3.0 km",
+    "University campus: 4.1 km",
+    "City park: 4.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 12900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Iris Galleria, Tampines, developed by Driftwood Crest Builders. Connectivity: mrt station: 0.9 km, international airport: 29 km. It measures about 3,532 sq ft. On floor 12 of 17. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "3,532 sq ft",
+    "Floor 12 of 17",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.9 km away",
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Tampines",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.9 km away.",
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0002",
+   "property_name": "Linden Enclave A-0102, 4-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "437 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2495000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1861940,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1810,
+   "area_unit": "sqft",
+   "carpet_area": 1729,
+   "built_up_area": 1810,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 10,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "rooftop terrace",
+    "indoor games room",
+    "yoga deck",
+    "solar panels"
+   ],
+   "connectivity": [
+    "MRT station: 2.6 km",
+    "International airport: 10 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 9.5 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 2.5 km",
+    "Shopping mall: 1.0 km",
+    "Lakefront promenade: 1.4 km",
+    "Multi-speciality hospital: 2.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 7500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Tampines, part of Tidewell Realty Works's Linden Enclave. On floor 1 of 10. Residents get jogging track, rooftop terrace, indoor games room and more. Expect a community feel and skyline or water views.",
+   "main_features": [
+    "1,810 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 1 of 10",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Tampines"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0003",
+   "property_name": "Iris Galleria A-0308, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "358 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2890000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 2156716,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2506,
+   "area_unit": "sqft",
+   "carpet_area": 2340,
+   "built_up_area": 2506,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "food court",
+    "EV charging",
+    "CCTV surveillance",
+    "conference rooms",
+    "fibre connectivity"
+   ],
+   "connectivity": [
+    "MRT station: 0.9 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 0.7 km",
+    "Business district: 4.0 km",
+    "Sports complex: 2.6 km",
+    "City park: 3.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 8650,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Iris Galleria by Driftwood Crest Builders offers this office space in Tampines, Singapore. It measures about 2,506 sq ft. Connectivity: mrt station: 0.9 km, international airport: 16 km. The building offers visitor parking, food court, EV charging. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "2,506 sq ft",
+    "Floor 3 of 17",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.9 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Tampines",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.9 km away.",
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0004",
+   "property_name": "Linden Enclave B-0201, 3-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "207 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1925000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1436567,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1399,
+   "area_unit": "sqft",
+   "carpet_area": 1318,
+   "built_up_area": 1399,
+   "furnishing": "semi_furnished",
+   "floor": 2,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "senior citizens' corner",
+    "spa",
+    "jogging track",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "MRT station: 4.1 km",
+    "International airport: 31 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 4.4 km",
+    "Business district: 2.8 km",
+    "Multi-speciality hospital: 1.8 km",
+    "University campus: 3.0 km",
+    "City park: 4.1 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "quiet residential streets",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 5950,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Linden Enclave, Tampines, developed by Tidewell Realty Works. Residents get barbecue area, senior citizens' corner, spa and more. Connectivity: mrt station: 4.1 km, international airport: 31 km. On floor 2 of 10. Best suited to families.",
+   "main_features": [
+    "1,399 sq ft",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 2 of 10",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Tampines"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0005",
+   "property_name": "Iris Galleria A-0602, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "15 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2585000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1929104,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2089,
+   "area_unit": "sqft",
+   "carpet_area": 1932,
+   "built_up_area": 2089,
+   "furnishing": "furnished",
+   "floor": 6,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "central air-conditioning",
+    "24x7 security",
+    "food court",
+    "power backup",
+    "conference rooms",
+    "loading bay",
+    "visitor parking"
+   ],
+   "connectivity": [
+    "MRT station: 0.5 km",
+    "International airport: 31 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 10.2 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.5 km",
+    "Shopping mall: 4.8 km",
+    "International school: 0.7 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 7750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Iris Galleria by Driftwood Crest Builders offers this office space in Tampines, Singapore. On floor 6 of 17. The building offers central air-conditioning, 24x7 security, food court. Connectivity: mrt station: 0.5 km, international airport: 31 km. Expect growing neighbourhood and walkable streets.",
+   "main_features": [
+    "2,089 sq ft",
+    "Floor 6 of 17",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.5 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Tampines",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.5 km away.",
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0006",
+   "property_name": "Iris Galleria A-1405, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "15 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 3325000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 2481343,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2639,
+   "area_unit": "sqft",
+   "carpet_area": 2430,
+   "built_up_area": 2639,
+   "furnishing": "unfurnished",
+   "floor": 14,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "CCTV surveillance",
+    "24x7 security",
+    "conference rooms",
+    "central air-conditioning",
+    "fibre connectivity",
+    "visitor parking",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "MRT station: 4.1 km",
+    "International airport: 42 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 4.7 km",
+    "Shopping mall: 1.5 km",
+    "Heritage quarter: 4.3 km",
+    "Multi-speciality hospital: 1.4 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 9700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Iris Galleria by Driftwood Crest Builders offers this office space in Tampines, Singapore. It measures about 2,639 sq ft. The building offers CCTV surveillance, 24x7 security, conference rooms. On floor 14 of 17. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "2,639 sq ft",
+    "Floor 14 of 17",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Possession planned for June 2027: a wait before moving in",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0007",
+   "property_name": "Linden Enclave C-0906, 4-bedroom luxury apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "195 Linden Road, Tampines, Singapore",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2585000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1929104,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1394,
+   "area_unit": "sqft",
+   "carpet_area": 1317,
+   "built_up_area": 1394,
+   "furnishing": "semi_furnished",
+   "floor": 9,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "indoor games room",
+    "cinema room",
+    "barbecue area",
+    "rainwater harvesting",
+    "pet park"
+   ],
+   "connectivity": [
+    "MRT station: 3.1 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.7 km",
+    "Sports complex: 3.2 km",
+    "Multi-speciality hospital: 3.1 km",
+    "International school: 1.6 km",
+    "Supermarket: 1.2 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "parks for children",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 6450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this luxury apartment in Tampines, Singapore. It measures about 1,394 sq ft across 4 bedrooms. On floor 9 of 10. Best suited to families.",
+   "main_features": [
+    "1,394 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 9 of 10",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-SG-SIN-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0008",
+   "property_name": "Linden Enclave B-0305, 1-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "452 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 825000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 615672,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 587,
+   "area_unit": "sqft",
+   "carpet_area": 539,
+   "built_up_area": 587,
+   "furnishing": "semi_furnished",
+   "floor": 3,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "community hall",
+    "rooftop terrace",
+    "yoga deck",
+    "24x7 security",
+    "solar panels"
+   ],
+   "connectivity": [
+    "MRT station: 0.8 km",
+    "International airport: 21 km",
+    "Main arterial road: 1.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.6 km",
+    "International school: 2.5 km",
+    "Heritage quarter: 2.5 km",
+    "Business district: 4.6 km",
+    "Shopping mall: 4.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by",
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 2400,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this apartment in Tampines, Singapore. Connectivity: mrt station: 0.8 km, international airport: 21 km. It measures about 587 sq ft across 1 bedrooms. Expect cafés and restaurants nearby and skyline or water views.",
+   "main_features": [
+    "587 sq ft",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 3 of 10",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.8 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.8 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0009",
+   "property_name": "Linden Enclave D-0104, 2-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "402 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1465000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1093284,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1012,
+   "area_unit": "sqft",
+   "carpet_area": 940,
+   "built_up_area": 1012,
+   "furnishing": "unfurnished",
+   "floor": 1,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "barbecue area",
+    "rainwater harvesting",
+    "indoor games room",
+    "children's play area",
+    "spa",
+    "solar panels",
+    "concierge",
+    "power backup",
+    "cinema room",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "MRT station: 1.8 km",
+    "International airport: 17 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 3.3 km",
+    "International school: 1.1 km",
+    "University campus: 4.5 km",
+    "Sports complex: 1.0 km"
+   ],
+   "lifestyle": [
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 4500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Linden Enclave, Tampines, developed by Tidewell Realty Works. Residents get pet park, barbecue area, rainwater harvesting and more. On floor 1 of 10. A fit for high-net-worth buyers.",
+   "main_features": [
+    "1,012 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 1 of 10",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including pet park and barbecue area"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including pet park and barbecue area.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0010",
+   "property_name": "Iris Galleria A-0007, retail space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "4 Iris Road, Tampines, Singapore",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1540000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1149254,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 950,
+   "area_unit": "sqft",
+   "carpet_area": 892,
+   "built_up_area": 950,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "high-speed lifts",
+    "conference rooms",
+    "central air-conditioning",
+    "reception lobby",
+    "EV charging",
+    "food court"
+   ],
+   "connectivity": [
+    "MRT station: 1.4 km",
+    "International airport: 40 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.3 km",
+    "Multi-speciality hospital: 0.6 km",
+    "Sports complex: 3.4 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 4750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Iris Galleria, Tampines, developed by Driftwood Crest Builders. Connectivity: mrt station: 1.4 km, international airport: 40 km. It measures about 950 sq ft. The building offers high-speed lifts, conference rooms, central air-conditioning. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "950 sq ft",
+    "Floor 0 of 17",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Tampines",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2028: a wait before moving in",
+    "Airport is 40 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "retail",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-SG-SIN-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0011",
+   "property_name": "Linden Enclave B-1002, 4-bedroom penthouse",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "249 Linden Road, Tampines, Singapore",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 7915000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 5906716,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 3668,
+   "area_unit": "sqft",
+   "carpet_area": 3322,
+   "built_up_area": 3668,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "clubhouse",
+    "power backup",
+    "barbecue area",
+    "rainwater harvesting",
+    "multi-sport court",
+    "EV charging",
+    "pet park"
+   ],
+   "connectivity": [
+    "MRT station: 2.7 km",
+    "International airport: 22 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.7 km",
+    "International school: 3.3 km",
+    "Heritage quarter: 4.2 km",
+    "Lakefront promenade: 4.7 km",
+    "City park: 3.5 km"
+   ],
+   "lifestyle": [
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 21750,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This penthouse sits in Linden Enclave, Tampines, developed by Tidewell Realty Works. Residents get clubhouse, power backup, barbecue area and more. It measures about 3,668 sq ft across 4 bedrooms. Connectivity: mrt station: 2.7 km, international airport: 22 km. On floor 10 of 10. Expect private amenities and skyline or water views.",
+   "main_features": [
+    "3,668 sq ft",
+    "4 bedrooms, 5 bathrooms",
+    "Floor 10 of 10",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-SG-SIN-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0012",
+   "property_name": "Linden Enclave C-0802, studio apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "394 Linden Road, Tampines, Singapore",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 650000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 485075,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 425,
+   "area_unit": "sqft",
+   "carpet_area": 395,
+   "built_up_area": 425,
+   "furnishing": "unfurnished",
+   "floor": 8,
+   "total_floors": 10,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "solar panels",
+    "pet park",
+    "co-working lounge",
+    "landscaped garden",
+    "barbecue area",
+    "children's play area",
+    "multi-sport court",
+    "power backup",
+    "yoga deck",
+    "cinema room",
+    "covered parking",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "MRT station: 2.5 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.5 km",
+    "Lakefront promenade: 2.1 km",
+    "University campus: 4.6 km",
+    "Shopping mall: 1.8 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "low-density design",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 1700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this studio apartment in Tampines, Singapore. Residents get solar panels, pet park, co-working lounge and more. Connectivity: mrt station: 2.5 km, international airport: 20 km. On floor 8 of 10. It measures about 425 sq ft. Best suited to young professionals.",
+   "main_features": [
+    "425 sq ft",
+    "Floor 8 of 10",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "12 amenities including solar panels and pet park",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including solar panels and pet park.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-SG-SIN-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0013",
+   "property_name": "Iris Galleria A-1005, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "325 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2805000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 2093284,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2232,
+   "area_unit": "sqft",
+   "carpet_area": 2025,
+   "built_up_area": 2232,
+   "furnishing": "furnished",
+   "floor": 10,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "sold_out",
+   "amenities": [
+    "fibre connectivity",
+    "EV charging",
+    "reception lobby",
+    "conference rooms",
+    "loading bay",
+    "power backup"
+   ],
+   "connectivity": [
+    "MRT station: 2.7 km",
+    "International airport: 40 km",
+    "Main arterial road: 0.5 km",
+    "Business district: 11.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.7 km",
+    "Lakefront promenade: 2.0 km",
+    "International school: 2.5 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 8400,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Tampines, Singapore, Iris Galleria is a developing project by Driftwood Crest Builders; this listing is a office space. On floor 10 of 17. It measures about 2,232 sq ft. The building offers fibre connectivity, EV charging, reception lobby. Connectivity: mrt station: 2.7 km, international airport: 40 km. Expect cafés and restaurants nearby and walkable streets.",
+   "main_features": [
+    "2,232 sq ft",
+    "Floor 10 of 17",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Tampines",
+    "Fully furnished",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Not currently available: ask the team about similar units",
+    "Airport is 40 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0014",
+   "property_name": "Linden Enclave A-0101, studio apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "133 Linden Road, Tampines, Singapore",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 535000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 399254,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 366,
+   "area_unit": "sqft",
+   "carpet_area": 340,
+   "built_up_area": 366,
+   "furnishing": "semi_furnished",
+   "floor": 1,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "spa",
+    "concierge",
+    "jogging track",
+    "covered parking",
+    "EV charging",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "MRT station: 3.1 km",
+    "International airport: 31 km",
+    "Main arterial road: 0.2 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.6 km",
+    "Business district: 1.8 km",
+    "Lakefront promenade: 1.8 km",
+    "University campus: 4.5 km",
+    "Sports complex: 3.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "private amenities",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 1600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this studio apartment in Tampines, Singapore. It measures about 366 sq ft. Connectivity: mrt station: 3.1 km, international airport: 31 km. Residents get rainwater harvesting, spa, concierge and more. On floor 1 of 10. Expect cafés and restaurants nearby and skyline or water views.",
+   "main_features": [
+    "366 sq ft",
+    "Floor 1 of 10",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Tampines"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-SG-SIN-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0015",
+   "property_name": "Iris Galleria B-0207, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "306 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1400000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1044776,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1165,
+   "area_unit": "sqft",
+   "carpet_area": 1056,
+   "built_up_area": 1165,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "conference rooms",
+    "fibre connectivity",
+    "CCTV surveillance",
+    "reception lobby",
+    "central air-conditioning",
+    "EV charging",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "MRT station: 2.5 km",
+    "International airport: 8 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.5 km",
+    "Supermarket: 4.2 km",
+    "Lakefront promenade: 3.5 km",
+    "University campus: 3.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 4200,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Iris Galleria, Tampines, developed by Driftwood Crest Builders. It measures about 1,165 sq ft. The building offers power backup, conference rooms, fibre connectivity. Connectivity: mrt station: 2.5 km, international airport: 8 km. Expect cafés and restaurants nearby and walkable streets.",
+   "main_features": [
+    "1,165 sq ft",
+    "Floor 2 of 17",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value office space in Tampines"
+   ],
+   "advantages": [
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0016",
+   "property_name": "Linden Enclave D-0205, 2-bedroom luxury apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "337 Linden Road, Tampines, Singapore",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1460000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1089552,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 826,
+   "area_unit": "sqft",
+   "carpet_area": 765,
+   "built_up_area": 826,
+   "furnishing": "semi_furnished",
+   "floor": 2,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "EV charging",
+    "co-working lounge",
+    "solar panels",
+    "pet park",
+    "rainwater harvesting",
+    "community hall"
+   ],
+   "connectivity": [
+    "MRT station: 3.9 km",
+    "International airport: 12 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 8.0 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.4 km",
+    "Heritage quarter: 1.5 km",
+    "University campus: 3.7 km",
+    "Sports complex: 4.7 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 3900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "In Tampines, Singapore, Linden Enclave is a ready project by Tidewell Realty Works; this listing is a luxury apartment. It measures about 826 sq ft across 2 bedrooms. Connectivity: mrt station: 3.9 km, international airport: 12 km. Residents get EV charging, co-working lounge, solar panels and more. Expect concierge-style living and low-density design.",
+   "main_features": [
+    "826 sq ft",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 2 of 10",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value luxury apartment in Tampines"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.9 km away; a car is useful",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-SG-SIN-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0017",
+   "property_name": "Linden Enclave A-0404, 4-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "127 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2485000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1854478,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1667,
+   "area_unit": "sqft",
+   "carpet_area": 1594,
+   "built_up_area": 1667,
+   "furnishing": "semi_furnished",
+   "floor": 4,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "pet park",
+    "indoor games room",
+    "multi-sport court",
+    "cinema room",
+    "rooftop terrace",
+    "EV charging"
+   ],
+   "connectivity": [
+    "MRT station: 3.0 km",
+    "International airport: 38 km",
+    "Main arterial road: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 3.0 km",
+    "Lakefront promenade: 2.4 km",
+    "Sports complex: 0.4 km",
+    "Multi-speciality hospital: 4.0 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 7050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this apartment in Tampines, Singapore. Connectivity: mrt station: 3.0 km, international airport: 38 km. Residents get pet park, indoor games room, multi-sport court and more. Expect concierge-style living and schools within a short drive.",
+   "main_features": [
+    "1,667 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 4 of 10",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Tampines"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0018",
+   "property_name": "Iris Galleria A-0705, office space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "26 Iris Road, Tampines, Singapore",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1410000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1052239,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 1178,
+   "area_unit": "sqft",
+   "carpet_area": 1063,
+   "built_up_area": 1178,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "power backup",
+    "fibre connectivity",
+    "loading bay",
+    "reception lobby"
+   ],
+   "connectivity": [
+    "MRT station: 4.2 km",
+    "International airport: 23 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.6 km",
+    "Multi-speciality hospital: 1.9 km",
+    "Lakefront promenade: 4.2 km",
+    "Shopping mall: 4.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 4000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in Tampines, part of Driftwood Crest Builders's Iris Galleria. On floor 7 of 17. The building offers 24x7 security, power backup, fibre connectivity. Connectivity: mrt station: 4.2 km, international airport: 23 km. It measures about 1,178 sq ft. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "1,178 sq ft",
+    "Floor 7 of 17",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 9% below the typical price per area in Tampines",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Possession planned for March 2027: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-SG-SIN-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0019",
+   "property_name": "Linden Enclave A-0803, 1-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "109 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 760000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 567164,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 525,
+   "area_unit": "sqft",
+   "carpet_area": 492,
+   "built_up_area": 525,
+   "furnishing": "furnished",
+   "floor": 8,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "co-working lounge",
+    "indoor games room",
+    "concierge",
+    "multi-sport court",
+    "children's play area"
+   ],
+   "connectivity": [
+    "MRT station: 1.1 km",
+    "International airport: 24 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 2.0 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.0 km",
+    "Lakefront promenade: 2.0 km",
+    "Sports complex: 4.7 km",
+    "Multi-speciality hospital: 4.0 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "private amenities",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 2300,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "In Tampines, Singapore, Linden Enclave is a ready project by Tidewell Realty Works; this listing is a apartment. Connectivity: mrt station: 1.1 km, international airport: 24 km. On floor 8 of 10. It measures about 525 sq ft across 1 bedrooms. Expect cafés and restaurants nearby and skyline or water views.",
+   "main_features": [
+    "525 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 8 of 10",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0020",
+   "property_name": "Linden Enclave Unit 38, 2-bedroom townhouse",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "91 Linden Road, Tampines, Singapore",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2300000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1716418,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 1578,
+   "area_unit": "sqft",
+   "carpet_area": 1476,
+   "built_up_area": 1578,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "spa",
+    "solar panels",
+    "rooftop terrace",
+    "co-working lounge",
+    "swimming pool",
+    "children's play area",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "MRT station: 0.9 km",
+    "International airport: 27 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 4.8 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.1 km",
+    "Business district: 0.6 km",
+    "University campus: 3.3 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 6150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Linden Enclave by Tidewell Realty Works offers this townhouse in Tampines, Singapore. Residents get gym, spa, solar panels and more. Connectivity: mrt station: 0.9 km, international airport: 27 km. Best suited to families.",
+   "main_features": [
+    "1,578 sq ft",
+    "2 bedrooms, 3 bathrooms",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.9 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.9 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore",
+    "townhouse"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-SG-SIN-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0021",
+   "property_name": "Linden Enclave A-0206, 2-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "469 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 980000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 731343,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 674,
+   "area_unit": "sqft",
+   "carpet_area": 639,
+   "built_up_area": 674,
+   "furnishing": "furnished",
+   "floor": 2,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "gym",
+    "community hall",
+    "co-working lounge",
+    "24x7 security",
+    "EV charging",
+    "solar panels"
+   ],
+   "connectivity": [
+    "MRT station: 0.6 km",
+    "International airport: 18 km",
+    "Main arterial road: 2.1 km",
+    "Business district: 6.7 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.4 km",
+    "Lakefront promenade: 3.9 km",
+    "Supermarket: 2.2 km",
+    "Multi-speciality hospital: 2.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 2450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Linden Enclave, Tampines, developed by Tidewell Realty Works. On floor 2 of 10. Connectivity: mrt station: 0.6 km, international airport: 18 km. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "674 sq ft",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 2 of 10",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.6 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.6 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0022",
+   "property_name": "Linden Enclave D-0806, 4-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "297 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1920000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 1432836,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 1402,
+   "area_unit": "sqft",
+   "carpet_area": 1307,
+   "built_up_area": 1402,
+   "furnishing": "unfurnished",
+   "floor": 8,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "indoor games room",
+    "community hall",
+    "concierge",
+    "children's play area",
+    "gym",
+    "senior citizens' corner",
+    "EV charging",
+    "landscaped garden",
+    "co-working lounge",
+    "power backup"
+   ],
+   "connectivity": [
+    "MRT station: 2.2 km",
+    "International airport: 24 km",
+    "Main arterial road: 0.7 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.2 km",
+    "Shopping mall: 4.0 km",
+    "Multi-speciality hospital: 1.6 km",
+    "University campus: 0.5 km",
+    "Lakefront promenade: 0.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "parks for children",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 5900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Tampines, part of Tidewell Realty Works's Linden Enclave. On floor 8 of 10. Connectivity: mrt station: 2.2 km, international airport: 24 km. Residents get cinema room, indoor games room, community hall and more. It measures about 1,402 sq ft across 4 bedrooms. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,402 sq ft",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 8 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "11 amenities including cinema room and indoor games room",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including cinema room and indoor games room.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0023",
+   "property_name": "Linden Enclave D-0803, 1-bedroom apartment",
+   "project_name": "Linden Enclave",
+   "developer": "Tidewell Realty Works",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "75 Linden Road, Tampines, Singapore",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 885000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 660448,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 570,
+   "area_unit": "sqft",
+   "carpet_area": 532,
+   "built_up_area": 570,
+   "furnishing": "furnished",
+   "floor": 8,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "pet park",
+    "clubhouse",
+    "swimming pool",
+    "rainwater harvesting",
+    "solar panels",
+    "co-working lounge",
+    "covered parking"
+   ],
+   "connectivity": [
+    "MRT station: 1.1 km",
+    "International airport: 37 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 1.1 km",
+    "Lakefront promenade: 3.1 km",
+    "Business district: 3.6 km",
+    "Shopping mall: 3.7 km",
+    "Heritage quarter: 4.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "low-density design",
+    "private amenities",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 2500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Linden Enclave, Tampines, developed by Tidewell Realty Works. Connectivity: mrt station: 1.1 km, international airport: 37 km. It measures about 570 sq ft across 1 bedrooms. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "570 sq ft",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 8 of 10",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units",
+    "Airport is 37 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "singapore"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-SG-SIN-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-SG-SIN-0024",
+   "property_name": "Iris Galleria A-0003, retail space",
+   "project_name": "Iris Galleria",
+   "developer": "Driftwood Crest Builders",
+   "country": "Singapore",
+   "city": "Singapore",
+   "locality": "Tampines",
+   "address": "119 Iris Road, Tampines, Singapore",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 3665000,
+   "currency": "SGD",
+   "price_period": "total",
+   "price_usd_approx": 2735075,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 2216,
+   "area_unit": "sqft",
+   "carpet_area": 2018,
+   "built_up_area": 2216,
+   "furnishing": "semi_furnished",
+   "floor": 0,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "24x7 security",
+    "EV charging",
+    "reception lobby",
+    "fibre connectivity",
+    "visitor parking"
+   ],
+   "connectivity": [
+    "MRT station: 0.5 km",
+    "International airport: 18 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.3 km",
+    "University campus: 0.3 km",
+    "Heritage quarter: 5.0 km",
+    "Multi-speciality hospital: 4.4 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 10400,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Tampines, Singapore, Iris Galleria is a developing project by Driftwood Crest Builders; this listing is a retail space. It measures about 2,216 sq ft. On the ground floor of a 17-storey building. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,216 sq ft",
+    "Floor 0 of 17",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "MRT station 0.5 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 11% below the typical price per area in Tampines",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "The mrt station is only 0.5 km away.",
+    "Per square foot, it is priced below similar homes in Tampines.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "near-transit",
+    "retail",
+    "sale",
+    "singapore",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-SG-SIN-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0001",
+   "property_name": "Harbour Trade Hub C-0008, retail space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "57 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 4020000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 2644737,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 150,
+   "area_unit": "sqm",
+   "carpet_area": 136,
+   "built_up_area": 150,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "conference rooms",
+    "24x7 security",
+    "central air-conditioning",
+    "fibre connectivity",
+    "food court",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Train station: 1.9 km",
+    "International airport: 15 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 13.4 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.5 km",
+    "City park: 4.5 km",
+    "Lakefront promenade: 1.1 km",
+    "Multi-speciality hospital: 2.0 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 12050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Harbour Trade Hub, Sydney CBD, developed by Tidewell Realty Works. It measures about 150 sq m. The building offers conference rooms, 24x7 security, central air-conditioning. Connectivity: train station: 1.9 km, international airport: 15 km. On the ground floor of a 10-storey building. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "150 sq m",
+    "Floor 0 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in Sydney CBD"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "sydney"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-AU-SYD-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0002",
+   "property_name": "Northgate Gardens Unit 3, 2-bedroom townhouse",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "367 Northgate Road, Parramatta, Sydney",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1740000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 1144737,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 171,
+   "area_unit": "sqm",
+   "carpet_area": 162,
+   "built_up_area": 171,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "pet park",
+    "rooftop terrace",
+    "covered parking",
+    "gym",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Train station: 4.4 km",
+    "International airport: 9 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 7.5 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.2 km",
+    "Multi-speciality hospital: 3.8 km",
+    "Business district: 4.1 km",
+    "Shopping mall: 4.8 km",
+    "International school: 2.2 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.4,
+    "estimated_monthly_rent": 6400,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This townhouse sits in Northgate Gardens, Parramatta, developed by Tidewell Realty Works. A 3-storey home. Residents get rainwater harvesting, pet park, rooftop terrace and more. It measures about 171 sq m across 2 bedrooms. Best suited to families.",
+   "main_features": [
+    "171 sq m",
+    "2 bedrooms, 2 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.4 km away; a car is useful",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "ready",
+    "residential",
+    "sale",
+    "sydney",
+    "townhouse",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-AU-SYD-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0003",
+   "property_name": "Northgate Gardens B-1706, studio apartment",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "419 Northgate Road, Parramatta, Sydney",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 313000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 205921,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 27,
+   "area_unit": "sqm",
+   "carpet_area": 25,
+   "built_up_area": 27,
+   "furnishing": "unfurnished",
+   "floor": 17,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "rooftop terrace",
+    "jogging track",
+    "multi-sport court",
+    "cinema room",
+    "power backup"
+   ],
+   "connectivity": [
+    "Train station: 3.7 km",
+    "International airport: 38 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 10.2 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.2 km",
+    "Sports complex: 4.4 km",
+    "International school: 3.7 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 1050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This studio apartment sits in Northgate Gardens, Parramatta, developed by Tidewell Realty Works. It measures about 27 sq m. On floor 17 of 24. Expect growing neighbourhood and walkable streets.",
+   "main_features": [
+    "27 sq m",
+    "Floor 17 of 24",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 38 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "ready",
+    "residential",
+    "sale",
+    "studio",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-AU-SYD-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0004",
+   "property_name": "Harbour Trade Hub E-0007, retail space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "119 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 1760000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 1157895,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 69,
+   "area_unit": "sqm",
+   "carpet_area": 64,
+   "built_up_area": 69,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "fibre connectivity",
+    "24x7 security",
+    "high-speed lifts",
+    "reception lobby",
+    "food court",
+    "CCTV surveillance",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Train station: 3.5 km",
+    "International airport: 18 km",
+    "Main arterial road: 0.4 km",
+    "Business district: 11.7 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 1.5 km",
+    "Multi-speciality hospital: 1.3 km",
+    "City park: 1.7 km",
+    "Supermarket: 1.2 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.2,
+    "estimated_monthly_rent": 6150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Harbour Trade Hub, Sydney CBD, developed by Tidewell Realty Works. It measures about 69 sq m. Connectivity: train station: 3.5 km, international airport: 18 km. Expect growing neighbourhood and walkable streets.",
+   "main_features": [
+    "69 sq m",
+    "Floor 0 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-AU-SYD-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0005",
+   "property_name": "Northgate Gardens B-2007, 4-bedroom apartment",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "248 Northgate Road, Parramatta, Sydney",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2175000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 1430921,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 186,
+   "area_unit": "sqm",
+   "carpet_area": 177,
+   "built_up_area": 186,
+   "furnishing": "semi_furnished",
+   "floor": 20,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "power backup",
+    "EV charging",
+    "concierge",
+    "community hall",
+    "children's play area",
+    "pet park",
+    "yoga deck"
+   ],
+   "connectivity": [
+    "Train station: 2.5 km",
+    "International airport: 35 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 3.1 km",
+    "International school: 1.6 km",
+    "Sports complex: 3.1 km",
+    "City park: 2.2 km",
+    "Heritage quarter: 2.2 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "good value per square foot",
+    "new infrastructure coming",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 6350,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Parramatta, Sydney, Northgate Gardens is a ready project by Tidewell Realty Works; this listing is a apartment. On floor 20 of 24. Connectivity: train station: 2.5 km, international airport: 35 km. Residents get multi-sport court, power backup, EV charging and more. It measures about 186 sq m across 4 bedrooms. A fit for families.",
+   "main_features": [
+    "186 sq m",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 20 of 24",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "ready",
+    "residential",
+    "sale",
+    "sydney"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-AU-SYD-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0006",
+   "property_name": "Northgate Gardens C-0408, 1-bedroom apartment",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "189 Northgate Road, Parramatta, Sydney",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 427000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 280921,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 41,
+   "area_unit": "sqm",
+   "carpet_area": 38,
+   "built_up_area": 41,
+   "furnishing": "semi_furnished",
+   "floor": 4,
+   "total_floors": 24,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "jogging track",
+    "gym",
+    "indoor games room",
+    "clubhouse",
+    "EV charging",
+    "swimming pool",
+    "pet park"
+   ],
+   "connectivity": [
+    "Train station: 3.4 km",
+    "International airport: 11 km",
+    "Main arterial road: 1.3 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 2.6 km",
+    "Shopping mall: 2.1 km",
+    "Business district: 5.0 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 1450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A apartment in Parramatta, part of Tidewell Realty Works's Northgate Gardens. Residents get jogging track, gym, indoor games room and more. Connectivity: train station: 3.4 km, international airport: 11 km. It measures about 41 sq m across 1 bedrooms. Expect good value per square foot and growing neighbourhood.",
+   "main_features": [
+    "41 sq m",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 4 of 24",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "ready",
+    "residential",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-AU-SYD-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0007",
+   "property_name": "Harbour Trade Hub E-0207, 2-bedroom mixed-use unit",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "96 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "rent",
+   "price": 7800,
+   "currency": "AUD",
+   "price_period": "month",
+   "price_usd_approx": 5132,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 114,
+   "area_unit": "sqm",
+   "carpet_area": 103,
+   "built_up_area": 114,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "power backup",
+    "EV charging",
+    "rainwater harvesting",
+    "pet park",
+    "swimming pool",
+    "cinema room",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Train station: 3.3 km",
+    "International airport: 17 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 1.7 km",
+    "City park: 2.1 km",
+    "Shopping mall: 1.9 km",
+    "University campus: 1.1 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "In Sydney CBD, Sydney, Harbour Trade Hub is a ready project by Tidewell Realty Works; this listing is a mixed-use unit. The building offers power backup, EV charging, rainwater harvesting. It measures about 114 sq m across 2 bedrooms. On floor 2 of 10. Best suited to first-time buyers.",
+   "main_features": [
+    "114 sq m",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 2 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "mixed_use",
+    "ready",
+    "rent",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-AU-SYD-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0008",
+   "property_name": "Harbour Trade Hub A-0805, office space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "230 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 4375000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 2878289,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 243,
+   "area_unit": "sqm",
+   "carpet_area": 221,
+   "built_up_area": 243,
+   "furnishing": "semi_furnished",
+   "floor": 8,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "24x7 security",
+    "visitor parking",
+    "high-speed lifts",
+    "food court",
+    "central air-conditioning",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Train station: 3.1 km",
+    "International airport: 22 km",
+    "Main arterial road: 2.0 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 3.7 km",
+    "University campus: 4.7 km",
+    "Sports complex: 1.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.9,
+    "estimated_monthly_rent": 14200,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Sydney CBD, Sydney, Harbour Trade Hub is a ready project by Tidewell Realty Works; this listing is a office space. It measures about 243 sq m. Connectivity: train station: 3.1 km, international airport: 22 km. The building offers 24x7 security, visitor parking, high-speed lifts. Expect cafés and restaurants nearby and nightlife close by.",
+   "main_features": [
+    "243 sq m",
+    "Floor 8 of 10",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-AU-SYD-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0009",
+   "property_name": "Harbour Trade Hub E-0707, office space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "215 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 4080000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 2684211,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 220,
+   "area_unit": "sqm",
+   "carpet_area": 200,
+   "built_up_area": 220,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "conference rooms",
+    "loading bay",
+    "visitor parking",
+    "EV charging",
+    "CCTV surveillance",
+    "food court",
+    "fibre connectivity",
+    "central air-conditioning"
+   ],
+   "connectivity": [
+    "Train station: 1.2 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.9 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.1 km",
+    "Business district: 0.9 km",
+    "City park: 4.8 km",
+    "Lakefront promenade: 4.3 km",
+    "International school: 2.0 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.0,
+    "estimated_monthly_rent": 13600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Harbour Trade Hub by Tidewell Realty Works offers this office space in Sydney CBD, Sydney. On floor 7 of 10. Connectivity: train station: 1.2 km, international airport: 32 km. It measures about 220 sq m. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "220 sq m",
+    "Floor 7 of 10",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-AU-SYD-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0010",
+   "property_name": "Northgate Gardens E-0405, studio apartment",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "156 Northgate Road, Parramatta, Sydney",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 347000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 228289,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 32,
+   "area_unit": "sqm",
+   "carpet_area": 29,
+   "built_up_area": 32,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 24,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "24x7 security",
+    "landscaped garden",
+    "community hall",
+    "cinema room",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Train station: 2.4 km",
+    "International airport: 31 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 4.7 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.9 km",
+    "International school: 5.0 km",
+    "Business district: 1.9 km",
+    "Multi-speciality hospital: 4.9 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 1100,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This studio apartment sits in Northgate Gardens, Parramatta, developed by Tidewell Realty Works. On floor 4 of 24. It measures about 32 sq m. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "32 sq m",
+    "Floor 4 of 24",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 31 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "ready",
+    "residential",
+    "sale",
+    "studio",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-AU-SYD-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0011",
+   "property_name": "Harbour Trade Hub E-0903, office space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "194 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 5145000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 3384868,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 290,
+   "area_unit": "sqm",
+   "carpet_area": 265,
+   "built_up_area": 290,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 10,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "central air-conditioning",
+    "food court",
+    "reception lobby",
+    "high-speed lifts",
+    "conference rooms"
+   ],
+   "connectivity": [
+    "Train station: 1.2 km",
+    "International airport: 34 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 2.7 km",
+    "Business district: 1.4 km",
+    "Multi-speciality hospital: 1.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 18450,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In Sydney CBD, Sydney, Harbour Trade Hub is a ready project by Tidewell Realty Works; this listing is a office space. Connectivity: train station: 1.2 km, international airport: 34 km. On floor 9 of 10. The building offers visitor parking, central air-conditioning, food court. It measures about 290 sq m. Expect cafés and restaurants nearby and nightlife close by.",
+   "main_features": [
+    "290 sq m",
+    "Floor 9 of 10",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Airport is 34 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-AU-SYD-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0012",
+   "property_name": "Harbour Trade Hub B-0001, retail space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "367 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 2515000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 1654605,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 103,
+   "area_unit": "sqm",
+   "carpet_area": 94,
+   "built_up_area": 103,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "food court",
+    "central air-conditioning",
+    "EV charging",
+    "reception lobby",
+    "CCTV surveillance",
+    "visitor parking"
+   ],
+   "connectivity": [
+    "Train station: 3.7 km",
+    "International airport: 37 km",
+    "Main arterial road: 0.3 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.7 km",
+    "Supermarket: 3.3 km",
+    "Lakefront promenade: 2.6 km",
+    "Business district: 3.6 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 6900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Harbour Trade Hub by Tidewell Realty Works offers this retail space in Sydney CBD, Sydney. On the ground floor of a 10-storey building. The building offers food court, central air-conditioning, EV charging. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "103 sq m",
+    "Floor 0 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Airport is 37 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-AU-SYD-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0013",
+   "property_name": "Northgate Gardens B-2405, 3-bedroom penthouse",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "363 Northgate Road, Parramatta, Sydney",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 13150,
+   "currency": "AUD",
+   "price_period": "month",
+   "price_usd_approx": 8651,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 270,
+   "area_unit": "sqm",
+   "carpet_area": 255,
+   "built_up_area": 270,
+   "furnishing": "semi_furnished",
+   "floor": 24,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "co-working lounge",
+    "clubhouse",
+    "cinema room",
+    "rainwater harvesting",
+    "spa",
+    "concierge",
+    "solar panels",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Train station: 4.0 km",
+    "International airport: 14 km",
+    "Main arterial road: 0.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.2 km",
+    "Supermarket: 4.1 km",
+    "Lakefront promenade: 2.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "low-density design",
+    "new infrastructure coming",
+    "parks for children",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A penthouse in Parramatta, part of Tidewell Realty Works's Northgate Gardens. Residents get co-working lounge, clubhouse, cinema room and more. On floor 24 of 24. Best suited to families.",
+   "main_features": [
+    "270 sq m",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 24 of 24",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "rent",
+    "residential",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-AU-SYD-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0014",
+   "property_name": "Harbour Trade Hub A-0005, retail space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "132 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 930000,
+   "currency": "AUD",
+   "price_period": "total",
+   "price_usd_approx": 611842,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 36,
+   "area_unit": "sqm",
+   "carpet_area": 33,
+   "built_up_area": 36,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 10,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "24x7 security",
+    "loading bay",
+    "reception lobby",
+    "high-speed lifts",
+    "fibre connectivity",
+    "food court",
+    "CCTV surveillance",
+    "power backup"
+   ],
+   "connectivity": [
+    "Train station: 1.3 km",
+    "International airport: 14 km",
+    "Main arterial road: 1.7 km",
+    "Business district: 10.9 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 1.6 km",
+    "International school: 2.7 km",
+    "City park: 2.3 km",
+    "University campus: 0.4 km",
+    "Supermarket: 1.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 3350,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Harbour Trade Hub, Sydney CBD, developed by Tidewell Realty Works. On the ground floor of a 10-storey building. Connectivity: train station: 1.3 km, international airport: 14 km. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "36 sq m",
+    "Floor 0 of 10",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-AU-SYD-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0015",
+   "property_name": "Northgate Gardens E-1302, 5-bedroom luxury apartment",
+   "project_name": "Northgate Gardens",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Parramatta",
+   "address": "187 Northgate Road, Parramatta, Sydney",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 13850,
+   "currency": "AUD",
+   "price_period": "month",
+   "price_usd_approx": 9112,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 271,
+   "area_unit": "sqm",
+   "carpet_area": 248,
+   "built_up_area": 271,
+   "furnishing": "furnished",
+   "floor": 13,
+   "total_floors": 24,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "rooftop terrace",
+    "multi-sport court",
+    "co-working lounge",
+    "yoga deck",
+    "swimming pool",
+    "landscaped garden",
+    "concierge",
+    "cinema room",
+    "covered parking",
+    "indoor games room",
+    "gym"
+   ],
+   "connectivity": [
+    "Train station: 4.1 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.9 km",
+    "Supermarket: 4.3 km",
+    "Shopping mall: 2.1 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "good value per square foot",
+    "growing neighbourhood",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Parramatta, Sydney, Northgate Gardens is a ready project by Tidewell Realty Works; this listing is a luxury apartment. Connectivity: train station: 4.1 km, international airport: 36 km. It measures about 271 sq m across 5 bedrooms. Expect a community feel and quiet residential streets.",
+   "main_features": [
+    "271 sq m",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 13 of 24",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "12 amenities including spa and rooftop terrace"
+   ],
+   "advantages": [
+    "About 13% below the typical price per area in Parramatta",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parramatta.",
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including spa and rooftop terrace.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "rent",
+    "residential",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-AU-SYD-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-AU-SYD-0016",
+   "property_name": "Harbour Trade Hub E-0004, retail space",
+   "project_name": "Harbour Trade Hub",
+   "developer": "Tidewell Realty Works",
+   "country": "Australia",
+   "city": "Sydney",
+   "locality": "Sydney CBD",
+   "address": "113 Harbour Road, Sydney CBD, Sydney",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "rent",
+   "price": 15900,
+   "currency": "AUD",
+   "price_period": "month",
+   "price_usd_approx": 10461,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 183,
+   "area_unit": "sqm",
+   "carpet_area": 173,
+   "built_up_area": 183,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 10,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "fibre connectivity",
+    "CCTV surveillance",
+    "food court",
+    "24x7 security",
+    "central air-conditioning",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Train station: 1.4 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.5 km",
+    "Multi-speciality hospital: 2.4 km",
+    "Shopping mall: 1.7 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Harbour Trade Hub by Tidewell Realty Works offers this retail space in Sydney CBD, Sydney. Connectivity: train station: 1.4 km, international airport: 32 km. It measures about 183 sq m. On the ground floor of a 10-storey building. The building offers fibre connectivity, CCTV surveillance, food court. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "183 sq m",
+    "Floor 0 of 10",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Sydney CBD",
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Sydney CBD.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "commercial",
+    "investment",
+    "ready",
+    "rent",
+    "retail",
+    "sydney",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-AU-SYD-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0001",
+   "property_name": "Quartz Gardens A-1603, studio apartment",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "68 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 245000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 263441,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 39,
+   "area_unit": "sqm",
+   "carpet_area": 36,
+   "built_up_area": 39,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 17,
+   "parking": 0,
+   "construction_status": "new_launch",
+   "possession_date": "2030-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "gym",
+    "spa",
+    "solar panels",
+    "landscaped garden",
+    "barbecue area",
+    "senior citizens' corner",
+    "swimming pool",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.3 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 11.1 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.2 km",
+    "Supermarket: 1.3 km",
+    "Lakefront promenade: 2.2 km",
+    "Business district: 2.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.3,
+    "estimated_monthly_rent": 1100,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Parque das Nacoes, Lisbon, Quartz Gardens is a developing project by Northlight Habitat; this listing is a studio apartment. It measures about 39 sq m. Connectivity: metro station: 1.3 km, international airport: 39 km. Expect growing neighbourhood and short commute to offices.",
+   "main_features": [
+    "39 sq m",
+    "Floor 16 of 17",
+    "Unfurnished"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Parque das Nacoes",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2030: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parque das Nacoes.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "lisbon",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-PT-LIS-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0002",
+   "property_name": "Iris Gardens A-0404, studio apartment",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "425 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 270000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 290323,
+   "bedrooms": 0,
+   "bathrooms": 2,
+   "area": 39,
+   "area_unit": "sqm",
+   "carpet_area": 37,
+   "built_up_area": 39,
+   "furnishing": "furnished",
+   "floor": 4,
+   "total_floors": 6,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "community hall",
+    "pet park",
+    "barbecue area",
+    "senior citizens' corner",
+    "gym",
+    "covered parking",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 18 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.4 km",
+    "City park: 2.7 km",
+    "Multi-speciality hospital: 0.7 km",
+    "Supermarket: 3.6 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.6,
+    "estimated_monthly_rent": 1050,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A studio apartment in Parque das Nacoes, part of Bluewren Estates's Iris Gardens. On floor 4 of 6. Residents get indoor games room, community hall, pet park and more. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "39 sq m",
+    "Floor 4 of 6",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Parque das Nacoes"
+   ],
+   "advantages": [
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "lisbon",
+    "residential",
+    "sale",
+    "studio",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-PT-LIS-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0003",
+   "property_name": "Iris Gardens A-0504, 2-bedroom apartment",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "23 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 460000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 494624,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 68,
+   "area_unit": "sqm",
+   "carpet_area": 65,
+   "built_up_area": 68,
+   "furnishing": "semi_furnished",
+   "floor": 5,
+   "total_floors": 6,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "barbecue area",
+    "indoor games room",
+    "swimming pool",
+    "senior citizens' corner",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 4.2 km",
+    "International airport: 33 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 2.9 km",
+    "Lakefront promenade: 1.6 km",
+    "Shopping mall: 1.1 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.0,
+    "estimated_monthly_rent": 1900,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "A apartment in Parque das Nacoes, part of Bluewren Estates's Iris Gardens. It measures about 68 sq m across 2 bedrooms. Connectivity: metro station: 4.2 km, international airport: 33 km. Best suited to first-time buyers.",
+   "main_features": [
+    "68 sq m",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 5 of 6",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Possession planned for December 2027: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 33 km away"
+   ],
+   "sales_talking_points": [
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "apartment",
+    "lisbon",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0004",
+   "property_name": "Quartz Gardens A-0208, studio apartment",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "213 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 195000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 209677,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 30,
+   "area_unit": "sqm",
+   "carpet_area": 27,
+   "built_up_area": 30,
+   "furnishing": "unfurnished",
+   "floor": 2,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "barbecue area",
+    "pet park",
+    "indoor games room",
+    "EV charging",
+    "power backup",
+    "co-working lounge"
+   ],
+   "connectivity": [
+    "Metro station: 4.2 km",
+    "International airport: 14 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 7.9 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.8 km",
+    "Supermarket: 3.7 km",
+    "International school: 3.8 km",
+    "University campus: 1.2 km",
+    "Shopping mall: 3.5 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.3,
+    "estimated_monthly_rent": 700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "A studio apartment in Parque das Nacoes, part of Northlight Habitat's Quartz Gardens. Connectivity: metro station: 4.2 km, international airport: 14 km. Residents get cinema room, barbecue area, pet park and more. On floor 2 of 17. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "30 sq m",
+    "Floor 2 of 17",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value studio apartment in Parque das Nacoes"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 4.2 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "investment",
+    "lisbon",
+    "new_launch",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-PT-LIS-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0005",
+   "property_name": "Iris Gardens A-0106, 1-bedroom apartment",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "287 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 330000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 354839,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 54,
+   "area_unit": "sqm",
+   "carpet_area": 49,
+   "built_up_area": 54,
+   "furnishing": "semi_furnished",
+   "floor": 1,
+   "total_floors": 6,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "pet park",
+    "spa",
+    "community hall",
+    "jogging track",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 3.8 km",
+    "International airport: 17 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 3.6 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 0.6 km",
+    "International school: 0.9 km",
+    "Lakefront promenade: 3.1 km",
+    "Business district: 1.0 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.5,
+    "estimated_monthly_rent": 1500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Parque das Nacoes, Lisbon, Iris Gardens is a developing project by Bluewren Estates; this listing is a apartment. It measures about 54 sq m across 1 bedrooms. On floor 1 of 6. Best suited to young professionals.",
+   "main_features": [
+    "54 sq m",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 1 of 6",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Parque das Nacoes"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Public transport is 3.8 km away; a car is useful",
+    "Possession planned for September 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "lisbon",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0006",
+   "property_name": "Iris Gardens Unit 53, 3-bedroom townhouse",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "151 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1085000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 1166667,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 175,
+   "area_unit": "sqm",
+   "carpet_area": 161,
+   "built_up_area": 175,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "senior citizens' corner",
+    "24x7 security",
+    "power backup",
+    "gym"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 7.0 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 2.8 km",
+    "City park: 3.0 km",
+    "Lakefront promenade: 0.8 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 3700,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "This townhouse sits in Iris Gardens, Parque das Nacoes, developed by Bluewren Estates. Connectivity: metro station: 2.1 km, international airport: 27 km. A 2-storey home. It measures about 175 sq m across 3 bedrooms. Residents get cinema room, senior citizens' corner, 24x7 security and more. A fit for families.",
+   "main_features": [
+    "175 sq m",
+    "3 bedrooms, 3 bathrooms",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value townhouse in Parque das Nacoes"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for September 2027: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "lisbon",
+    "residential",
+    "sale",
+    "townhouse",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-PT-LIS-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0007",
+   "property_name": "Iris Gardens A-0506, 3-bedroom apartment",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "158 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 605000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 650538,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 94,
+   "area_unit": "sqm",
+   "carpet_area": 85,
+   "built_up_area": 94,
+   "furnishing": "unfurnished",
+   "floor": 5,
+   "total_floors": 6,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "cinema room",
+    "senior citizens' corner",
+    "pet park",
+    "multi-sport court",
+    "community hall"
+   ],
+   "connectivity": [
+    "Metro station: 1.0 km",
+    "International airport: 36 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 7.5 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 4.9 km",
+    "Lakefront promenade: 3.1 km",
+    "City park: 0.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "quiet residential streets",
+    "schools within a short drive",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.0,
+    "estimated_monthly_rent": 2500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Parque das Nacoes, Lisbon, Iris Gardens is a developing project by Bluewren Estates; this listing is a apartment. Connectivity: metro station: 1.0 km, international airport: 36 km. Residents get rainwater harvesting, cinema room, senior citizens' corner and more. On floor 5 of 6. It measures about 94 sq m across 3 bedrooms. Best suited to families.",
+   "main_features": [
+    "94 sq m",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 5 of 6",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 1.0 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 1.0 km away.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "lisbon",
+    "near-transit",
+    "residential",
+    "sale",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0008",
+   "property_name": "Quartz Gardens A-0407, 1-bedroom apartment",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "64 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 235000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 252688,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 40,
+   "area_unit": "sqm",
+   "carpet_area": 37,
+   "built_up_area": 40,
+   "furnishing": "semi_furnished",
+   "floor": 4,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2029-06-01",
+   "availability_status": "limited",
+   "amenities": [
+    "solar panels",
+    "yoga deck",
+    "swimming pool",
+    "EV charging",
+    "power backup",
+    "co-working lounge",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 16 km",
+    "Main arterial road: 1.3 km",
+    "Business district: 4.9 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 3.6 km",
+    "Business district: 1.1 km",
+    "City park: 2.4 km",
+    "Shopping mall: 3.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.9,
+    "estimated_monthly_rent": 950,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Parque das Nacoes, Lisbon, Quartz Gardens is a developing project by Northlight Habitat; this listing is a apartment. It measures about 40 sq m across 1 bedrooms. Residents get solar panels, yoga deck, swimming pool and more. Connectivity: metro station: 3.7 km, international airport: 16 km. On floor 4 of 17. Best suited to young professionals.",
+   "main_features": [
+    "40 sq m",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 4 of 17",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Parque das Nacoes",
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Possession planned for June 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parque das Nacoes.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "lisbon",
+    "new_launch",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0009",
+   "property_name": "Quartz Gardens A-1206, 1-bedroom apartment",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "326 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 335000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 360215,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 55,
+   "area_unit": "sqm",
+   "carpet_area": 53,
+   "built_up_area": 55,
+   "furnishing": "furnished",
+   "floor": 12,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2030-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "children's play area",
+    "24x7 security",
+    "barbecue area",
+    "solar panels"
+   ],
+   "connectivity": [
+    "Metro station: 4.5 km",
+    "International airport: 9 km",
+    "Main arterial road: 0.6 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 4.6 km",
+    "Shopping mall: 0.8 km",
+    "International school: 3.0 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 4.1,
+    "estimated_monthly_rent": 1150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "This apartment sits in Quartz Gardens, Parque das Nacoes, developed by Northlight Habitat. Residents get indoor games room, children's play area, 24x7 security and more. On floor 12 of 17. It measures about 55 sq m across 1 bedrooms. Best suited to young professionals.",
+   "main_features": [
+    "55 sq m",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 12 of 17",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in Parque das Nacoes",
+    "New launch: early-stage pricing and choice of units",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 4.5 km away; a car is useful",
+    "Possession planned for September 2030: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "Per square metre, it is priced below similar homes in Parque das Nacoes.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "investment",
+    "lisbon",
+    "new_launch",
+    "residential",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0010",
+   "property_name": "Quartz Gardens A-0408, 3-bedroom apartment",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "310 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 655000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 704301,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 108,
+   "area_unit": "sqm",
+   "carpet_area": 101,
+   "built_up_area": 108,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 17,
+   "parking": 2,
+   "construction_status": "new_launch",
+   "possession_date": "2029-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "children's play area",
+    "community hall",
+    "co-working lounge",
+    "indoor games room",
+    "spa"
+   ],
+   "connectivity": [
+    "Metro station: 3.0 km",
+    "International airport: 42 km",
+    "Main arterial road: 2.0 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 3.1 km",
+    "Heritage quarter: 1.9 km",
+    "City park: 4.8 km",
+    "Sports complex: 1.0 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "good value per square foot",
+    "new infrastructure coming",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.5,
+    "estimated_monthly_rent": 3000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A apartment in Parque das Nacoes, part of Northlight Habitat's Quartz Gardens. Residents get swimming pool, children's play area, community hall and more. On floor 4 of 17. Expect a community feel and parks for children.",
+   "main_features": [
+    "108 sq m",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 4 of 17",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Parque das Nacoes"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2029: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "family",
+    "lisbon",
+    "new_launch",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-PT-LIS-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0011",
+   "property_name": "Iris Gardens Unit 25, 3-bedroom townhouse",
+   "project_name": "Iris Gardens",
+   "developer": "Bluewren Estates",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "255 Iris Road, Parque das Nacoes, Lisbon",
+   "property_type": "townhouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 1065000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 1145161,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 168,
+   "area_unit": "sqm",
+   "carpet_area": 153,
+   "built_up_area": 168,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "solar panels",
+    "senior citizens' corner",
+    "multi-sport court",
+    "concierge"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 19 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 0.6 km",
+    "Business district: 3.5 km",
+    "University campus: 1.0 km",
+    "Supermarket: 4.2 km",
+    "Heritage quarter: 2.5 km"
+   ],
+   "lifestyle": [
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.2,
+    "estimated_monthly_rent": 4600,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "Iris Gardens by Bluewren Estates offers this townhouse in Parque das Nacoes, Lisbon. A 2-storey home. It measures about 168 sq m across 3 bedrooms. Residents get yoga deck, solar panels, senior citizens' corner and more. Expect quiet residential streets and schools within a short drive.",
+   "main_features": [
+    "168 sq m",
+    "3 bedrooms, 3 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value townhouse in Parque das Nacoes"
+   ],
+   "advantages": [],
+   "disadvantages": [
+    "Possession planned for June 2027: a wait before moving in",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "lisbon",
+    "residential",
+    "sale",
+    "townhouse",
+    "under_construction"
+   ],
+   "image_references": [
+    "illustration:elevation/townhouse/EST-PT-LIS-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-PT-LIS-0012",
+   "property_name": "Quartz Gardens A-1704, 5-bedroom penthouse",
+   "project_name": "Quartz Gardens",
+   "developer": "Northlight Habitat",
+   "country": "Portugal",
+   "city": "Lisbon",
+   "locality": "Parque das Nacoes",
+   "address": "13 Quartz Road, Parque das Nacoes, Lisbon",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 2975000,
+   "currency": "EUR",
+   "price_period": "total",
+   "price_usd_approx": 3198925,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 323,
+   "area_unit": "sqm",
+   "carpet_area": 292,
+   "built_up_area": 323,
+   "furnishing": "unfurnished",
+   "floor": 17,
+   "total_floors": 17,
+   "parking": 1,
+   "construction_status": "new_launch",
+   "possession_date": "2030-12-01",
+   "availability_status": "limited",
+   "amenities": [
+    "jogging track",
+    "power backup",
+    "rainwater harvesting",
+    "swimming pool",
+    "pet park",
+    "covered parking",
+    "senior citizens' corner",
+    "24x7 security",
+    "solar panels",
+    "yoga deck"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 30 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 6.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.8 km",
+    "Business district: 1.3 km",
+    "Sports complex: 4.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "low-density design",
+    "quiet residential streets",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 5.3,
+    "estimated_monthly_rent": 13150,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Quartz Gardens by Northlight Habitat offers this penthouse in Parque das Nacoes, Lisbon. Connectivity: metro station: 1.5 km, international airport: 30 km. It measures about 323 sq m across 5 bedrooms. Best suited to families.",
+   "main_features": [
+    "323 sq m",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 17 of 17",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including jogging track and power backup",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "New launch: early-stage pricing and choice of units"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2030: a wait before moving in",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The project has 10 amenities, including jogging track and power backup.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "family",
+    "lisbon",
+    "new_launch",
+    "penthouse",
+    "premium",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-PT-LIS-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  }
+ ]
+}

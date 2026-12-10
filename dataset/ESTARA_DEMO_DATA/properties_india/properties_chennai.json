@@ -1,0 +1,5628 @@
+{
+ "schema_version": "1.0",
+ "market": "chennai",
+ "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING",
+ "count": 55,
+ "properties": [
+  {
+   "property_id": "EST-IN-CHE-0001",
+   "property_name": "Aster Park Unit 81, 5 BHK villa",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "126 Aster Road, Velachery, Chennai",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 41500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 494048,
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "area": 2835,
+   "area_unit": "sqft",
+   "carpet_area": 2174,
+   "built_up_area": 2426,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "covered parking",
+    "power backup",
+    "community hall",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 3.0 km",
+    "International airport: 22 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 2.2 km",
+    "Supermarket: 3.8 km",
+    "University campus: 4.2 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "low-density design",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 107000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Velachery, Chennai, Aster Park is a ready project by Foxglove Living; this listing is a villa. Connectivity: metro station: 3.0 km, international airport: 22 km. Residents get landscaped garden, covered parking, power backup and more. It measures about 2,835 sq ft across 5 bedrooms. A 2-storey home. Best suited to families.",
+   "main_features": [
+    "2,835 sq ft (2,174 carpet)",
+    "5 bedrooms, 6 bathrooms",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-CHE-0001"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0002",
+   "property_name": "Riverbend Terraces Unit 147, 4 BHK independent house",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "201 Riverbend Road, Velachery, Chennai",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 29500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 351190,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2207,
+   "area_unit": "sqft",
+   "carpet_area": 1639,
+   "built_up_area": 1966,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "children's play area",
+    "pet park",
+    "multi-sport court",
+    "EV charging",
+    "rooftop terrace",
+    "community hall",
+    "cinema room",
+    "24x7 security",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 1.1 km",
+    "International airport: 35 km",
+    "Main arterial road: 1.5 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.9 km",
+    "Business district: 3.8 km",
+    "Shopping mall: 3.0 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "private amenities",
+    "schools within a short drive",
+    "short commute to offices",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 69000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A independent house in Velachery, part of Sandstone Developments's Riverbend Terraces. Connectivity: metro station: 1.1 km, international airport: 35 km. It measures about 2,207 sq ft across 4 bedrooms. Expect a community feel and walkable streets.",
+   "main_features": [
+    "2,207 sq ft (1,639 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including spa and children's play area",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including spa and children's play area.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "independent_house",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-CHE-0002"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0003",
+   "property_name": "Aster Park Unit 75, 5 BHK independent house",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "240 Aster Road, Velachery, Chennai",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 19500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 232143,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 1634,
+   "area_unit": "sqft",
+   "carpet_area": 1196,
+   "built_up_area": 1423,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 1,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "indoor games room",
+    "rainwater harvesting",
+    "multi-sport court",
+    "children's play area",
+    "co-working lounge",
+    "cinema room",
+    "community hall",
+    "concierge",
+    "24x7 security",
+    "spa",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 2.0 km",
+    "International airport: 26 km",
+    "Main arterial road: 0.8 km",
+    "Business district: 11.3 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 1.3 km",
+    "Heritage quarter: 1.3 km",
+    "Lakefront promenade: 4.4 km",
+    "Shopping mall: 5.0 km",
+    "Sports complex: 1.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "parks for children",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 45500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Aster Park by Foxglove Living offers this independent house in Velachery, Chennai. It measures about 1,634 sq ft across 5 bedrooms. Residents get indoor games room, rainwater harvesting, multi-sport court and more. A 1-storey home. Best suited to families.",
+   "main_features": [
+    "1,634 sq ft (1,196 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including indoor games room and rainwater harvesting",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including indoor games room and rainwater harvesting.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "independent_house",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-CHE-0003"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0004",
+   "property_name": "Opal Terraces B-2801, 3 BHK penthouse",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "14 Opal Road, Porur, Chennai",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 202000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 2405,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 5502,
+   "area_unit": "sqft",
+   "carpet_area": 4188,
+   "built_up_area": 4756,
+   "furnishing": "semi_furnished",
+   "floor": 28,
+   "total_floors": 28,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "concierge",
+    "jogging track",
+    "cinema room",
+    "yoga deck",
+    "community hall",
+    "power backup",
+    "barbecue area",
+    "rooftop terrace",
+    "solar panels",
+    "gym",
+    "landscaped garden",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 28 km",
+    "Main arterial road: 1.2 km",
+    "Business district: 7.7 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 4.4 km",
+    "Heritage quarter: 0.7 km",
+    "City park: 4.2 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "parks for children",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Opal Terraces by Monsoon Habitat offers this penthouse in Porur, Chennai. On floor 28 of 28. It measures about 5,502 sq ft across 3 bedrooms. Residents get concierge, jogging track, cinema room and more. Best suited to families.",
+   "main_features": [
+    "5,502 sq ft (4,188 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 28 of 28",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "12 amenities including concierge and jogging track",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including concierge and jogging track.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-IN-CHE-0004"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0005",
+   "property_name": "Opal Terraces A-1508, 3 BHK apartment",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "311 Opal Road, Porur, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 188095,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1593,
+   "area_unit": "sqft",
+   "carpet_area": 1179,
+   "built_up_area": 1350,
+   "furnishing": "furnished",
+   "floor": 15,
+   "total_floors": 28,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "clubhouse",
+    "indoor games room",
+    "barbecue area",
+    "rainwater harvesting",
+    "community hall",
+    "co-working lounge",
+    "pet park"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 27 km",
+    "Main arterial road: 2.3 km",
+    "Business district: 3.8 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.4 km",
+    "Heritage quarter: 1.4 km",
+    "Multi-speciality hospital: 4.4 km",
+    "Supermarket: 4.2 km",
+    "Business district: 4.9 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 39500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A apartment in Porur, part of Monsoon Habitat's Opal Terraces. Residents get spa, clubhouse, indoor games room and more. Connectivity: metro station: 1.5 km, international airport: 27 km. It measures about 1,593 sq ft across 3 bedrooms. Expect concierge-style living and schools within a short drive.",
+   "main_features": [
+    "1,593 sq ft (1,179 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 15 of 28",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Porur"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0005"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0006",
+   "property_name": "Aster Park C-3108, 5 BHK penthouse",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "292 Aster Road, Velachery, Chennai",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 104400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 1242857,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 5233,
+   "area_unit": "sqft",
+   "carpet_area": 3844,
+   "built_up_area": 4538,
+   "furnishing": "semi_furnished",
+   "floor": 31,
+   "total_floors": 31,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "cinema room",
+    "senior citizens' corner",
+    "indoor games room",
+    "jogging track",
+    "multi-sport court",
+    "EV charging",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 4.0 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 1.2 km",
+    "International school: 2.5 km",
+    "City park: 1.0 km",
+    "Heritage quarter: 1.3 km",
+    "Multi-speciality hospital: 4.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "parks for children",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 226000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Aster Park by Foxglove Living offers this penthouse in Velachery, Chennai. It measures about 5,233 sq ft across 5 bedrooms. Connectivity: metro station: 4.0 km, international airport: 27 km. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "5,233 sq ft (3,844 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 31 of 31",
+    "Semi-furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.0 km away; a car is useful",
+    "Priced about 14% above the locality's typical range",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-IN-CHE-0006"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0007",
+   "property_name": "Opal Terraces B-0705, 3 BHK luxury apartment",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "67 Opal Road, Porur, Chennai",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 20300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 241667,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1736,
+   "area_unit": "sqft",
+   "carpet_area": 1239,
+   "built_up_area": 1542,
+   "furnishing": "unfurnished",
+   "floor": 7,
+   "total_floors": 28,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "rainwater harvesting",
+    "spa",
+    "multi-sport court",
+    "solar panels",
+    "clubhouse",
+    "co-working lounge",
+    "24x7 security",
+    "barbecue area"
+   ],
+   "connectivity": [
+    "Metro station: 1.1 km",
+    "International airport: 11 km",
+    "Main arterial road: 2.5 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 3.4 km",
+    "Heritage quarter: 2.8 km",
+    "Sports complex: 1.8 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "parks for children",
+    "quiet residential streets",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 45500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Porur, Chennai, Opal Terraces is a ready project by Monsoon Habitat; this listing is a luxury apartment. On floor 7 of 28. It measures about 1,736 sq ft across 3 bedrooms. Connectivity: metro station: 1.1 km, international airport: 11 km. Best suited to families.",
+   "main_features": [
+    "1,736 sq ft (1,239 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 7 of 28",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "9 amenities including power backup and rainwater harvesting"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including power backup and rainwater harvesting.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-CHE-0007"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0008",
+   "property_name": "Riverbend Terraces Unit 31, 5 BHK villa",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "409 Riverbend Road, Velachery, Chennai",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 101500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 1208333,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 7061,
+   "area_unit": "sqft",
+   "carpet_area": 5145,
+   "built_up_area": 6015,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "indoor games room",
+    "jogging track",
+    "rooftop terrace",
+    "community hall",
+    "barbecue area",
+    "gym"
+   ],
+   "connectivity": [
+    "Metro station: 0.5 km",
+    "International airport: 23 km",
+    "Main arterial road: 2.1 km",
+    "Business district: 10.5 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.7 km",
+    "University campus: 3.7 km",
+    "City park: 1.4 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "nightlife close by",
+    "parks for children",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.8,
+    "estimated_monthly_rent": 321500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this villa in Velachery, Chennai. A 3-storey home. Residents get indoor games room, jogging track, rooftop terrace and more. Connectivity: metro station: 0.5 km, international airport: 23 km. It measures about 7,061 sq ft across 5 bedrooms. Best suited to families.",
+   "main_features": [
+    "7,061 sq ft (5,145 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.5 km away",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 12% above the locality's typical range",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.5 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-CHE-0008"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0009",
+   "property_name": "Aster Park Unit 145, 4 BHK independent house",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "264 Aster Road, Velachery, Chennai",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 20800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 247619,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 1765,
+   "area_unit": "sqft",
+   "carpet_area": 1275,
+   "built_up_area": 1556,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "pet park",
+    "landscaped garden",
+    "rainwater harvesting",
+    "children's play area",
+    "concierge",
+    "multi-sport court",
+    "spa",
+    "cinema room",
+    "solar panels",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 0.7 km",
+    "International airport: 11 km",
+    "Main arterial road: 1.6 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 4.2 km",
+    "University campus: 2.2 km",
+    "Lakefront promenade: 4.4 km",
+    "Sports complex: 4.9 km",
+    "Heritage quarter: 0.5 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 57000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A independent house in Velachery, part of Foxglove Living's Aster Park. Residents get pet park, landscaped garden, rainwater harvesting and more. Connectivity: metro station: 0.7 km, international airport: 11 km. It measures about 1,765 sq ft across 4 bedrooms. A 3-storey home. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "1,765 sq ft (1,275 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.7 km away",
+    "10 amenities including pet park and landscaped garden",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.7 km away.",
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including pet park and landscaped garden.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "independent_house",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-CHE-0009"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0010",
+   "property_name": "Aster Park B-1607, 1 BHK flat",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "89 Aster Road, Velachery, Chennai",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 79167,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 522,
+   "area_unit": "sqft",
+   "carpet_area": 395,
+   "built_up_area": 467,
+   "furnishing": "unfurnished",
+   "floor": 16,
+   "total_floors": 31,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "rooftop terrace",
+    "covered parking",
+    "spa",
+    "gym",
+    "indoor games room",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 21 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.3 km",
+    "Lakefront promenade: 3.3 km",
+    "Multi-speciality hospital: 0.8 km",
+    "International school: 4.4 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "low-density design",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 14500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "A flat in Velachery, part of Foxglove Living's Aster Park. On floor 16 of 31. Residents get rooftop terrace, covered parking, spa and more. Connectivity: metro station: 0.4 km, international airport: 21 km. It measures about 522 sq ft across 1 bedrooms. Best suited to young professionals.",
+   "main_features": [
+    "522 sq ft (395 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 16 of 31",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "flat",
+    "investment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-CHE-0010"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0011",
+   "property_name": "Opal Terraces C-2005, 2 BHK flat",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "247 Opal Road, Porur, Chennai",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 9950000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 118452,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 965,
+   "area_unit": "sqft",
+   "carpet_area": 744,
+   "built_up_area": 860,
+   "furnishing": "furnished",
+   "floor": 20,
+   "total_floors": 28,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "pet park",
+    "clubhouse",
+    "community hall",
+    "EV charging",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 24 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 7.5 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 0.6 km",
+    "Heritage quarter: 2.9 km",
+    "Shopping mall: 3.6 km"
+   ],
+   "lifestyle": [
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 23000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "Opal Terraces by Monsoon Habitat offers this flat in Porur, Chennai. On floor 20 of 28. It measures about 965 sq ft across 2 bedrooms. Connectivity: metro station: 3.7 km, international airport: 24 km. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "965 sq ft (744 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 20 of 28",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful",
+    "Priced about 12% above the locality's typical range",
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "chennai",
+    "flat",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-CHE-0011"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0012",
+   "property_name": "Willow Business Park A-1203, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "283 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 12000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 142857,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1595,
+   "area_unit": "sqft",
+   "carpet_area": 1211,
+   "built_up_area": 1409,
+   "furnishing": "semi_furnished",
+   "floor": 12,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "reception lobby",
+    "food court",
+    "central air-conditioning",
+    "24x7 security",
+    "high-speed lifts"
+   ],
+   "connectivity": [
+    "Metro station: 0.5 km",
+    "International airport: 24 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 4.9 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 1.2 km",
+    "Multi-speciality hospital: 1.8 km",
+    "Heritage quarter: 1.7 km",
+    "City park: 4.6 km",
+    "International school: 2.5 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 34000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Willow Business Park by Bluewren Habitat offers this office space in OMR, Chennai. It measures about 1,595 sq ft. Connectivity: metro station: 0.5 km, international airport: 24 km. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,595 sq ft (1,211 carpet)",
+    "Floor 12 of 37",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.5 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.5 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0012"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0013",
+   "property_name": "Terra Greens Unit 101, plot",
+   "project_name": "Terra Greens",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Anna Nagar",
+   "address": "129 Terra Road, Anna Nagar, Chennai",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 43700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 520238,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 5053,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "street lighting",
+    "electricity connection",
+    "landscaped park",
+    "internal roads",
+    "clubhouse (planned)",
+    "water connection",
+    "gated entry"
+   ],
+   "connectivity": [
+    "Metro station: 2.0 km",
+    "International airport: 24 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.8 km",
+    "Sports complex: 2.8 km",
+    "Shopping mall: 0.6 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "In Anna Nagar, Chennai, Terra Greens is a ready project by Whitecap Developments; this listing is a plot. It measures about 5,053 sq ft. The building offers street lighting, electricity connection, landscaped park. Expect growing neighbourhood and new infrastructure coming.",
+   "main_features": [
+    "5,053 sq ft"
+   ],
+   "unique_selling_points": [
+    "Good-value plot in Anna Nagar"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "land",
+    "plot",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-CHE-0013"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0014",
+   "property_name": "Bellwood Gardens A-1908, 1 BHK apartment",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "124 Bellwood Road, Adyar, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 121429,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 581,
+   "area_unit": "sqft",
+   "carpet_area": 452,
+   "built_up_area": 512,
+   "furnishing": "semi_furnished",
+   "floor": 19,
+   "total_floors": 25,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-06-01",
+   "availability_status": "available",
+   "amenities": [
+    "power backup",
+    "covered parking",
+    "24x7 security",
+    "children's play area",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 1.7 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 11.8 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 0.4 km",
+    "Business district: 3.4 km",
+    "Multi-speciality hospital: 4.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 28000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Adyar, Chennai, Bellwood Gardens is a developing project by Monsoon Habitat; this listing is a apartment. Residents get power backup, covered parking, 24x7 security and more. It measures about 581 sq ft across 1 bedrooms. On floor 19 of 25. Expect good value per square foot and new infrastructure coming.",
+   "main_features": [
+    "581 sq ft (452 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 19 of 25",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Adyar"
+   ],
+   "disadvantages": [
+    "Possession planned for June 2027: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0014"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0015",
+   "property_name": "Terra Greens Unit 145, plot",
+   "project_name": "Terra Greens",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Anna Nagar",
+   "address": "266 Terra Road, Anna Nagar, Chennai",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 13700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 163095,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1777,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "electricity connection",
+    "gated entry",
+    "water connection",
+    "landscaped park",
+    "clubhouse (planned)",
+    "street lighting",
+    "internal roads"
+   ],
+   "connectivity": [
+    "Metro station: 2.6 km",
+    "International airport: 35 km",
+    "Main arterial road: 0.7 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 3.3 km",
+    "Heritage quarter: 2.3 km",
+    "City park: 4.2 km",
+    "Supermarket: 2.6 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "This plot sits in Terra Greens, Anna Nagar, developed by Whitecap Developments. It measures about 1,777 sq ft. The building offers electricity connection, gated entry, water connection. A clear, level plot. Connectivity: metro station: 2.6 km, international airport: 35 km. Expect good value per square foot and growing neighbourhood.",
+   "main_features": [
+    "1,777 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 15% below the typical price per area in Anna Nagar",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Anna Nagar.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "land",
+    "plot",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-CHE-0015"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0016",
+   "property_name": "Opal Terraces Unit 113, 5 BHK villa",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "166 Opal Road, Porur, Chennai",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 43100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 513095,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 4315,
+   "area_unit": "sqft",
+   "carpet_area": 3075,
+   "built_up_area": 3824,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "multi-sport court",
+    "barbecue area",
+    "gym",
+    "co-working lounge",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 42 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.5 km",
+    "Business district: 2.0 km",
+    "Multi-speciality hospital: 2.7 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 111500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A villa in Porur, part of Monsoon Habitat's Opal Terraces. A 3-storey home. Connectivity: metro station: 1.9 km, international airport: 42 km. It measures about 4,315 sq ft across 5 bedrooms. Best suited to families.",
+   "main_features": [
+    "4,315 sq ft (3,075 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-CHE-0016"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0017",
+   "property_name": "Willow Business Park A-3602, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "270 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 19000000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 226190,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2560,
+   "area_unit": "sqft",
+   "carpet_area": 1908,
+   "built_up_area": 2246,
+   "furnishing": "semi_furnished",
+   "floor": 36,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "reception lobby",
+    "power backup",
+    "central air-conditioning",
+    "conference rooms",
+    "food court"
+   ],
+   "connectivity": [
+    "Metro station: 4.1 km",
+    "International airport: 14 km",
+    "Main arterial road: 1.7 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 0.9 km",
+    "Shopping mall: 4.4 km",
+    "Multi-speciality hospital: 2.9 km",
+    "Supermarket: 4.3 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "growing neighbourhood",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 52000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "A office space in OMR, part of Bluewren Habitat's Willow Business Park. It measures about 2,560 sq ft. The building offers reception lobby, power backup, central air-conditioning. On floor 36 of 37. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,560 sq ft (1,908 carpet)",
+    "Floor 36 of 37",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in OMR",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Public transport is 4.1 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0017"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0018",
+   "property_name": "Aster Park D-1402, 1 BHK apartment",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "360 Aster Road, Velachery, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 6350000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 75595,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 560,
+   "area_unit": "sqft",
+   "carpet_area": 418,
+   "built_up_area": 485,
+   "furnishing": "unfurnished",
+   "floor": 14,
+   "total_floors": 31,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "EV charging",
+    "yoga deck",
+    "gym",
+    "concierge",
+    "rooftop terrace",
+    "swimming pool"
+   ],
+   "connectivity": [
+    "Metro station: 0.7 km",
+    "International airport: 29 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 8.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.9 km",
+    "Lakefront promenade: 4.2 km",
+    "Sports complex: 2.4 km",
+    "University campus: 4.9 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "nightlife close by",
+    "short commute to offices",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 14500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "In Velachery, Chennai, Aster Park is a ready project by Foxglove Living; this listing is a apartment. Connectivity: metro station: 0.7 km, international airport: 29 km. Residents get rainwater harvesting, EV charging, yoga deck and more. Best suited to young professionals.",
+   "main_features": [
+    "560 sq ft (418 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 14 of 31",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.7 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.7 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "investment",
+    "near-transit",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0018"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0019",
+   "property_name": "Riverbend Terraces E-0604, 1 BHK mixed-use unit",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "105 Riverbend Road, Velachery, Chennai",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "rent",
+   "price": 27000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 321,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 751,
+   "area_unit": "sqft",
+   "carpet_area": 556,
+   "built_up_area": 639,
+   "furnishing": "furnished",
+   "floor": 6,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "yoga deck",
+    "jogging track",
+    "community hall",
+    "cinema room",
+    "senior citizens' corner"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 22 km",
+    "Main arterial road: 1.3 km",
+    "Business district: 13.2 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 4.3 km",
+    "University campus: 0.4 km",
+    "Shopping mall: 1.2 km",
+    "Heritage quarter: 1.9 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this mixed-use unit in Velachery, Chennai. Connectivity: metro station: 3.5 km, international airport: 22 km. On floor 6 of 11. Best suited to young professionals.",
+   "main_features": [
+    "751 sq ft (556 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 6 of 11",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value mixed-use unit in Velachery"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "mixed_use",
+    "premium",
+    "ready",
+    "rent"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-CHE-0019"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0020",
+   "property_name": "Opal Terraces Unit 60, 6 BHK villa",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "443 Opal Road, Porur, Chennai",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 61800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 735714,
+   "bedrooms": 6,
+   "bathrooms": 7,
+   "area": 6140,
+   "area_unit": "sqft",
+   "carpet_area": 4699,
+   "built_up_area": 5340,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped garden",
+    "spa",
+    "covered parking",
+    "clubhouse",
+    "cinema room",
+    "24x7 security",
+    "senior citizens' corner",
+    "solar panels",
+    "indoor games room",
+    "rainwater harvesting",
+    "swimming pool"
+   ],
+   "connectivity": [
+    "Metro station: 3.2 km",
+    "International airport: 10 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 12.7 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 2.9 km",
+    "Shopping mall: 3.2 km",
+    "Heritage quarter: 0.8 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "parks for children",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 149500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A villa in Porur, part of Monsoon Habitat's Opal Terraces. It measures about 6,140 sq ft across 6 bedrooms. Connectivity: metro station: 3.2 km, international airport: 10 km. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "6,140 sq ft (4,699 carpet)",
+    "6 bedrooms, 7 bathrooms",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including landscaped garden and spa",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.2 km away; a car is useful",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including landscaped garden and spa.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-CHE-0020"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0021",
+   "property_name": "Willow Business Park B-0002, retail space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "50 Willow Road, OMR, Chennai",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 9650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 114881,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 919,
+   "area_unit": "sqft",
+   "carpet_area": 695,
+   "built_up_area": 803,
+   "furnishing": "semi_furnished",
+   "floor": 0,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "EV charging",
+    "food court",
+    "high-speed lifts",
+    "power backup",
+    "reception lobby"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 19 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.5 km",
+    "Sports complex: 1.1 km",
+    "Multi-speciality hospital: 0.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 24000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "Willow Business Park by Bluewren Habitat offers this retail space in OMR, Chennai. It measures about 919 sq ft. Connectivity: metro station: 3.4 km, international airport: 19 km. The building offers visitor parking, EV charging, food court. On the ground floor of a 37-storey building. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "919 sq ft (695 carpet)",
+    "Floor 0 of 37",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in OMR"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "ready",
+    "retail",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-IN-CHE-0021"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0022",
+   "property_name": "Riverbend Terraces Unit 103, 4 BHK duplex",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "12 Riverbend Road, Velachery, Chennai",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 45500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 541667,
+   "bedrooms": 4,
+   "bathrooms": 5,
+   "area": 3249,
+   "area_unit": "sqft",
+   "carpet_area": 2402,
+   "built_up_area": 2833,
+   "furnishing": "furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "power backup",
+    "multi-sport court",
+    "barbecue area",
+    "cinema room",
+    "co-working lounge",
+    "senior citizens' corner",
+    "EV charging",
+    "swimming pool",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 23 km",
+    "Main arterial road: 0.9 km",
+    "Business district: 9.2 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.7 km",
+    "International school: 4.8 km",
+    "Supermarket: 1.8 km",
+    "Heritage quarter: 2.6 km",
+    "Multi-speciality hospital: 3.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "parks for children",
+    "quiet residential streets",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 113500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A duplex in Velachery, part of Sandstone Developments's Riverbend Terraces. Connectivity: metro station: 1.6 km, international airport: 23 km. It measures about 3,249 sq ft across 4 bedrooms. Residents get spa, power backup, multi-sport court and more. A 2-storey home. Best suited to families.",
+   "main_features": [
+    "3,249 sq ft (2,402 carpet)",
+    "4 bedrooms, 5 bathrooms",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including spa and power backup"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Priced about 14% above the locality's typical range"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including spa and power backup.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "duplex",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-CHE-0022"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0023",
+   "property_name": "Willow Business Park A-2306, 2 BHK mixed-use unit",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "242 Willow Road, OMR, Chennai",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 7300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 86905,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 897,
+   "area_unit": "sqft",
+   "carpet_area": 651,
+   "built_up_area": 796,
+   "furnishing": "unfurnished",
+   "floor": 23,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "indoor games room",
+    "landscaped garden",
+    "concierge",
+    "power backup",
+    "barbecue area",
+    "senior citizens' corner",
+    "EV charging"
+   ],
+   "connectivity": [
+    "Metro station: 3.6 km",
+    "International airport: 25 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 9.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.0 km",
+    "International school: 4.6 km",
+    "Supermarket: 3.8 km",
+    "Multi-speciality hospital: 4.1 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 18500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "first-time buyers",
+    "couples"
+   ],
+   "description": "This mixed-use unit sits in Willow Business Park, OMR, developed by Bluewren Habitat. The building offers indoor games room, landscaped garden, concierge. Connectivity: metro station: 3.6 km, international airport: 25 km. On floor 23 of 37. It measures about 897 sq ft across 2 bedrooms. Best suited to first-time buyers.",
+   "main_features": [
+    "897 sq ft (651 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 23 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 8% below the typical price per area in OMR",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits first-time buyers."
+   ],
+   "tags": [
+    "chennai",
+    "mixed_use",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-CHE-0023"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0024",
+   "property_name": "Opal Terraces D-2702, 2 BHK flat",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "439 Opal Road, Porur, Chennai",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 129762,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 1096,
+   "area_unit": "sqft",
+   "carpet_area": 768,
+   "built_up_area": 983,
+   "furnishing": "furnished",
+   "floor": 27,
+   "total_floors": 28,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "sold_out",
+   "amenities": [
+    "EV charging",
+    "concierge",
+    "clubhouse",
+    "rainwater harvesting",
+    "cinema room",
+    "24x7 security",
+    "jogging track",
+    "pet park",
+    "spa",
+    "landscaped garden",
+    "rooftop terrace",
+    "multi-sport court"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 40 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 3.2 km",
+    "Multi-speciality hospital: 4.5 km",
+    "Supermarket: 4.5 km",
+    "International school: 0.4 km",
+    "Sports complex: 2.6 km"
+   ],
+   "lifestyle": [
+    "private amenities",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 29000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "A flat in Porur, part of Monsoon Habitat's Opal Terraces. On floor 27 of 28. Connectivity: metro station: 3.5 km, international airport: 40 km. Residents get EV charging, concierge, clubhouse and more. A fit for high-net-worth buyers.",
+   "main_features": [
+    "1,096 sq ft (768 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 27 of 28",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "12 amenities including EV charging and concierge",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Not currently available: ask the team about similar units",
+    "Airport is 40 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including EV charging and concierge.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "chennai",
+    "flat",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-CHE-0024"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0025",
+   "property_name": "Riverbend Terraces B-1102, 5 BHK penthouse",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "387 Riverbend Road, Velachery, Chennai",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 72800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 866667,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 3876,
+   "area_unit": "sqft",
+   "carpet_area": 2821,
+   "built_up_area": 3292,
+   "furnishing": "furnished",
+   "floor": 11,
+   "total_floors": 11,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "on_hold",
+   "amenities": [
+    "children's play area",
+    "clubhouse",
+    "barbecue area",
+    "24x7 security",
+    "community hall",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Metro station: 0.4 km",
+    "International airport: 11 km",
+    "Main arterial road: 0.5 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 0.4 km",
+    "Heritage quarter: 3.7 km",
+    "Sports complex: 1.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "cafés and restaurants nearby",
+    "concierge-style living",
+    "parks for children",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 206500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this penthouse in Velachery, Chennai. Connectivity: metro station: 0.4 km, international airport: 11 km. It measures about 3,876 sq ft across 5 bedrooms. Residents get children's play area, clubhouse, barbecue area and more. On floor 11 of 11. Best suited to families.",
+   "main_features": [
+    "3,876 sq ft (2,821 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 11 of 11",
+    "Furnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.4 km away",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby",
+    "Not currently available: ask the team about similar units"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.4 km away.",
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "near-transit",
+    "penthouse",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-IN-CHE-0025"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0026",
+   "property_name": "Willow Business Park B-1407, 1 BHK mixed-use unit",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "427 Willow Road, OMR, Chennai",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 4600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 54762,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 573,
+   "area_unit": "sqft",
+   "carpet_area": 434,
+   "built_up_area": 505,
+   "furnishing": "unfurnished",
+   "floor": 14,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "solar panels",
+    "concierge",
+    "gym",
+    "landscaped garden",
+    "24x7 security"
+   ],
+   "connectivity": [
+    "Metro station: 1.5 km",
+    "International airport: 29 km",
+    "Main arterial road: 0.5 km",
+    "Business district: 13.1 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 0.8 km",
+    "City park: 2.9 km",
+    "International school: 0.6 km",
+    "University campus: 3.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 11500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Willow Business Park by Bluewren Habitat offers this mixed-use unit in OMR, Chennai. The building offers solar panels, concierge, gym. Connectivity: metro station: 1.5 km, international airport: 29 km. On floor 14 of 37. Best suited to young professionals.",
+   "main_features": [
+    "573 sq ft (434 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 14 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value mixed-use unit in OMR"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "mixed_use",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-CHE-0026"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0027",
+   "property_name": "Willow Business Park B-0906, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "185 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 13700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 163095,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 2125,
+   "area_unit": "sqft",
+   "carpet_area": 1544,
+   "built_up_area": 1826,
+   "furnishing": "unfurnished",
+   "floor": 9,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "fibre connectivity",
+    "EV charging",
+    "power backup",
+    "loading bay",
+    "food court"
+   ],
+   "connectivity": [
+    "Metro station: 2.9 km",
+    "International airport: 28 km",
+    "Main arterial road: 0.5 km",
+    "Business district: 9.2 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 5.0 km",
+    "Heritage quarter: 0.8 km",
+    "Business district: 4.3 km",
+    "University campus: 2.4 km",
+    "International school: 1.5 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 35500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Willow Business Park, OMR, developed by Bluewren Habitat. The building offers fibre connectivity, EV charging, power backup. Connectivity: metro station: 2.9 km, international airport: 28 km. It measures about 2,125 sq ft. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "2,125 sq ft (1,544 carpet)",
+    "Floor 9 of 37",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in OMR",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0027"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0028",
+   "property_name": "Bellwood Gardens A-1601, 1 BHK flat",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "310 Bellwood Road, Adyar, Chennai",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 14100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 167857,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 739,
+   "area_unit": "sqft",
+   "carpet_area": 561,
+   "built_up_area": 625,
+   "furnishing": "furnished",
+   "floor": 16,
+   "total_floors": 25,
+   "parking": 2,
+   "construction_status": "under_construction",
+   "possession_date": "2029-03-01",
+   "availability_status": "limited",
+   "amenities": [
+    "cinema room",
+    "spa",
+    "gym",
+    "multi-sport court",
+    "senior citizens' corner",
+    "indoor games room",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 11 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Lakefront promenade: 3.1 km",
+    "Heritage quarter: 0.8 km",
+    "University campus: 3.8 km",
+    "Shopping mall: 0.4 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 42000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Adyar, Chennai, Bellwood Gardens is a developing project by Monsoon Habitat; this listing is a flat. Connectivity: metro station: 2.1 km, international airport: 11 km. It measures about 739 sq ft across 1 bedrooms. Residents get cinema room, spa, gym and more. On floor 16 of 25. A fit for young professionals, investors seeking rental income.",
+   "main_features": [
+    "739 sq ft (561 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 16 of 25",
+    "Furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in Adyar",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2029: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "Only a few units of this type are listed as available.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "flat",
+    "investment",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-CHE-0028"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0029",
+   "property_name": "Bellwood Gardens B-1008, 3 BHK flat",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "167 Bellwood Road, Adyar, Chennai",
+   "property_type": "flat",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 32400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 385714,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1902,
+   "area_unit": "sqft",
+   "carpet_area": 1344,
+   "built_up_area": 1700,
+   "furnishing": "semi_furnished",
+   "floor": 10,
+   "total_floors": 25,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "cinema room",
+    "yoga deck",
+    "community hall",
+    "indoor games room",
+    "co-working lounge",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 2.2 km",
+    "International airport: 42 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 3.9 km",
+    "Shopping mall: 1.6 km",
+    "International school: 1.0 km",
+    "Lakefront promenade: 4.7 km",
+    "University campus: 4.6 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "good value per square foot",
+    "growing neighbourhood",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 78500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "In Adyar, Chennai, Bellwood Gardens is a developing project by Monsoon Habitat; this listing is a flat. Connectivity: metro station: 2.2 km, international airport: 42 km. On floor 10 of 25. It measures about 1,902 sq ft across 3 bedrooms. Expect a community feel and parks for children.",
+   "main_features": [
+    "1,902 sq ft (1,344 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 10 of 25",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 15% below the typical price per area in Adyar"
+   ],
+   "disadvantages": [
+    "Possession planned for September 2028: a wait before moving in",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 42 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "flat",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/flat/EST-IN-CHE-0029"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0030",
+   "property_name": "Riverbend Terraces B-0302, 3 BHK apartment",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "369 Riverbend Road, Velachery, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 15900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 189286,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1328,
+   "area_unit": "sqft",
+   "carpet_area": 1013,
+   "built_up_area": 1118,
+   "furnishing": "unfurnished",
+   "floor": 3,
+   "total_floors": 11,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "multi-sport court",
+    "co-working lounge",
+    "rainwater harvesting",
+    "barbecue area",
+    "pet park",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 20 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 11.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 4.9 km",
+    "City park: 2.7 km",
+    "Lakefront promenade: 4.4 km",
+    "University campus: 1.4 km",
+    "International school: 2.5 km"
+   ],
+   "lifestyle": [
+    "parks for children",
+    "private amenities",
+    "schools within a short drive",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": 36000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this apartment in Velachery, Chennai. Connectivity: metro station: 2.5 km, international airport: 20 km. It measures about 1,328 sq ft across 3 bedrooms. Residents get multi-sport court, co-working lounge, rainwater harvesting and more. On floor 3 of 11. Expect parks for children and skyline or water views.",
+   "main_features": [
+    "1,328 sq ft (1,013 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 3 of 11",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Velachery"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 13% above the locality's typical range",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0030"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0031",
+   "property_name": "Opal Terraces D-1007, 3 BHK luxury apartment",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "458 Opal Road, Porur, Chennai",
+   "property_type": "luxury_apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 18200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 216667,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1523,
+   "area_unit": "sqft",
+   "carpet_area": 1107,
+   "built_up_area": 1330,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 28,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "concierge",
+    "senior citizens' corner",
+    "barbecue area",
+    "solar panels",
+    "EV charging",
+    "cinema room",
+    "indoor games room",
+    "landscaped garden",
+    "gym",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 1.6 km",
+    "International airport: 30 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 6.8 km"
+   ],
+   "nearby_landmarks": [
+    "Business district: 3.8 km",
+    "Shopping mall: 1.6 km",
+    "University campus: 3.7 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 44000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A luxury apartment in Porur, part of Monsoon Habitat's Opal Terraces. On floor 10 of 28. Residents get swimming pool, concierge, senior citizens' corner and more. It measures about 1,523 sq ft across 3 bedrooms. Connectivity: metro station: 1.6 km, international airport: 30 km. Best suited to families.",
+   "main_features": [
+    "1,523 sq ft (1,107 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 10 of 28",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including swimming pool and concierge"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 12% above the locality's typical range",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including swimming pool and concierge.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "luxury_apartment",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/luxury_apartment/EST-IN-CHE-0031"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0032",
+   "property_name": "Opal Terraces D-1705, 4 BHK apartment",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "459 Opal Road, Porur, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 74500,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 887,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 2877,
+   "area_unit": "sqft",
+   "carpet_area": 2222,
+   "built_up_area": 2504,
+   "furnishing": "unfurnished",
+   "floor": 17,
+   "total_floors": 28,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "swimming pool",
+    "power backup",
+    "spa",
+    "24x7 security",
+    "rooftop terrace",
+    "multi-sport court",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 1.9 km",
+    "International airport: 35 km",
+    "Main arterial road: 0.3 km",
+    "Business district: 5.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 2.9 km",
+    "Multi-speciality hospital: 1.2 km",
+    "City park: 4.6 km",
+    "Business district: 4.6 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "parks for children",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Opal Terraces, Porur, developed by Monsoon Habitat. On floor 17 of 28. It measures about 2,877 sq ft across 4 bedrooms. Residents get swimming pool, power backup, spa and more. Connectivity: metro station: 1.9 km, international airport: 35 km. A fit for families, high-net-worth buyers.",
+   "main_features": [
+    "2,877 sq ft (2,222 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Floor 17 of 28",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Porur"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Airport is 35 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0032"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0033",
+   "property_name": "Riverbend Terraces C-1106, 5 BHK penthouse",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "2 Riverbend Road, Velachery, Chennai",
+   "property_type": "penthouse",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 80400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 957143,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 4782,
+   "area_unit": "sqft",
+   "carpet_area": 3461,
+   "built_up_area": 4156,
+   "furnishing": "unfurnished",
+   "floor": 11,
+   "total_floors": 11,
+   "parking": 3,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "solar panels",
+    "24x7 security",
+    "co-working lounge",
+    "pet park",
+    "jogging track",
+    "indoor games room",
+    "senior citizens' corner",
+    "gym",
+    "community hall",
+    "cinema room"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.5 km",
+    "Business district: 13.9 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 3.8 km",
+    "Supermarket: 1.7 km",
+    "Heritage quarter: 0.7 km",
+    "International school: 1.7 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "low-density design",
+    "private amenities",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.6,
+    "estimated_monthly_rent": 174000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Velachery, Chennai, Riverbend Terraces is a ready project by Sandstone Developments; this listing is a penthouse. Residents get solar panels, 24x7 security, co-working lounge and more. It measures about 4,782 sq ft across 5 bedrooms. Best suited to families.",
+   "main_features": [
+    "4,782 sq ft (3,461 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Floor 11 of 11",
+    "Unfurnished",
+    "3 parking spaces"
+   ],
+   "unique_selling_points": [
+    "10 amenities including solar panels and 24x7 security",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including solar panels and 24x7 security.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "penthouse",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/penthouse/EST-IN-CHE-0033"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0034",
+   "property_name": "Willow Business Park A-2405, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "354 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 26600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 316667,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 3559,
+   "area_unit": "sqft",
+   "carpet_area": 2658,
+   "built_up_area": 3064,
+   "furnishing": "unfurnished",
+   "floor": 24,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "loading bay",
+    "CCTV surveillance",
+    "conference rooms",
+    "central air-conditioning",
+    "power backup",
+    "high-speed lifts",
+    "fibre connectivity",
+    "visitor parking"
+   ],
+   "connectivity": [
+    "Metro station: 1.0 km",
+    "International airport: 29 km",
+    "Main arterial road: 2.4 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 1.4 km",
+    "City park: 1.3 km",
+    "Multi-speciality hospital: 1.1 km",
+    "Lakefront promenade: 0.7 km",
+    "University campus: 2.5 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 75500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In OMR, Chennai, Willow Business Park is a ready project by Bluewren Habitat; this listing is a office space. Connectivity: metro station: 1.0 km, international airport: 29 km. On floor 24 of 37. Expect good value per square foot and walkable streets.",
+   "main_features": [
+    "3,559 sq ft (2,658 carpet)",
+    "Floor 24 of 37",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Metro station 1.0 km away"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 1.0 km away.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "near-transit",
+    "office",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0034"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0035",
+   "property_name": "Riverbend Terraces Unit 51, 4 BHK duplex",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "123 Riverbend Road, Velachery, Chennai",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 88000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 1048,
+   "bedrooms": 4,
+   "bathrooms": 4,
+   "area": 3033,
+   "area_unit": "sqft",
+   "carpet_area": 2240,
+   "built_up_area": 2579,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "barbecue area",
+    "multi-sport court",
+    "co-working lounge",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 2.1 km",
+    "International airport: 27 km",
+    "Main arterial road: 1.6 km",
+    "Business district: 6.5 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.2 km",
+    "University campus: 0.7 km",
+    "Multi-speciality hospital: 2.7 km",
+    "City park: 0.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "parks for children",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this duplex in Velachery, Chennai. It measures about 3,033 sq ft across 4 bedrooms. A 2-storey home. Residents get jogging track, barbecue area, multi-sport court and more. Connectivity: metro station: 2.1 km, international airport: 27 km. Expect a community feel and skyline or water views.",
+   "main_features": [
+    "3,033 sq ft (2,240 carpet)",
+    "4 bedrooms, 4 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Velachery"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Fewer amenities than newer projects nearby"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "duplex",
+    "family",
+    "premium",
+    "ready",
+    "rent",
+    "residential"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-CHE-0035"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0036",
+   "property_name": "Terra Greens Unit 103, plot",
+   "project_name": "Terra Greens",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Anna Nagar",
+   "address": "347 Terra Road, Anna Nagar, Chennai",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 14100000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 167857,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1726,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped park",
+    "internal roads",
+    "electricity connection",
+    "clubhouse (planned)",
+    "water connection",
+    "gated entry",
+    "street lighting"
+   ],
+   "connectivity": [
+    "Metro station: 2.8 km",
+    "International airport: 28 km",
+    "Main arterial road: 2.2 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 3.0 km",
+    "Business district: 1.9 km",
+    "Multi-speciality hospital: 4.6 km",
+    "University campus: 2.1 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "In Anna Nagar, Chennai, Terra Greens is a ready project by Whitecap Developments; this listing is a plot. Connectivity: metro station: 2.8 km, international airport: 28 km. A clear, level plot. The building offers landscaped park, internal roads, electricity connection. It measures about 1,726 sq ft. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "1,726 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Anna Nagar",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Anna Nagar.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "land",
+    "plot",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-CHE-0036"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0037",
+   "property_name": "Opal Terraces B-2108, 2 BHK apartment",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "8 Opal Road, Porur, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 8300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 98810,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "area": 850,
+   "area_unit": "sqft",
+   "carpet_area": 606,
+   "built_up_area": 754,
+   "furnishing": "unfurnished",
+   "floor": 21,
+   "total_floors": 28,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "cinema room",
+    "gym",
+    "jogging track",
+    "power backup",
+    "rainwater harvesting",
+    "multi-sport court",
+    "concierge",
+    "spa",
+    "senior citizens' corner",
+    "covered parking"
+   ],
+   "connectivity": [
+    "Metro station: 2.3 km",
+    "International airport: 17 km",
+    "Main arterial road: 1.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 3.1 km",
+    "Lakefront promenade: 1.2 km",
+    "Heritage quarter: 4.5 km",
+    "Multi-speciality hospital: 2.2 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "skyline or water views"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.8,
+    "estimated_monthly_rent": 19500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Opal Terraces, Porur, developed by Monsoon Habitat. Residents get cinema room, gym, jogging track and more. It measures about 850 sq ft across 2 bedrooms. Best suited to high-net-worth buyers.",
+   "main_features": [
+    "850 sq ft (606 carpet)",
+    "2 bedrooms, 2 bathrooms",
+    "Floor 21 of 28",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "10 amenities including cinema room and gym",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Priced about 12% above the locality's typical range",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 10 amenities, including cinema room and gym.",
+    "Only a few units of this type are listed as available.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0037"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0038",
+   "property_name": "Aster Park C-0908, 3 BHK apartment",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "394 Aster Road, Velachery, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 22600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 269048,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1882,
+   "area_unit": "sqft",
+   "carpet_area": 1342,
+   "built_up_area": 1594,
+   "furnishing": "semi_furnished",
+   "floor": 9,
+   "total_floors": 31,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "covered parking",
+    "cinema room",
+    "concierge",
+    "yoga deck",
+    "co-working lounge",
+    "spa",
+    "24x7 security",
+    "power backup",
+    "rainwater harvesting"
+   ],
+   "connectivity": [
+    "Metro station: 3.6 km",
+    "International airport: 13 km",
+    "Main arterial road: 1.9 km",
+    "Business district: 3.8 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 4.6 km",
+    "Supermarket: 4.7 km",
+    "University campus: 1.9 km",
+    "Business district: 4.7 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 70000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Aster Park, Velachery, developed by Foxglove Living. Connectivity: metro station: 3.6 km, international airport: 13 km. It measures about 1,882 sq ft across 3 bedrooms. On floor 9 of 31. Residents get covered parking, cinema room, concierge and more. Best suited to families.",
+   "main_features": [
+    "1,882 sq ft (1,342 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 9 of 31",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "9 amenities including covered parking and cinema room"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.6 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 9 amenities, including covered parking and cinema room.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0038"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0039",
+   "property_name": "Aster Park Unit 42, 6 BHK villa",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "475 Aster Road, Velachery, Chennai",
+   "property_type": "villa",
+   "property_category": "residential",
+   "listing_type": "rent",
+   "price": 218000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 2595,
+   "bedrooms": 6,
+   "bathrooms": 6,
+   "area": 5883,
+   "area_unit": "sqft",
+   "carpet_area": 4237,
+   "built_up_area": 5282,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "gym",
+    "jogging track",
+    "barbecue area",
+    "covered parking",
+    "cinema room",
+    "children's play area",
+    "senior citizens' corner",
+    "solar panels",
+    "EV charging",
+    "pet park",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 29 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 4.8 km"
+   ],
+   "nearby_landmarks": [
+    "City park: 1.4 km",
+    "Business district: 0.5 km",
+    "Shopping mall: 2.5 km"
+   ],
+   "lifestyle": [
+    "a community feel",
+    "concierge-style living",
+    "low-density design",
+    "parks for children"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Velachery, Chennai, Aster Park is a ready project by Foxglove Living; this listing is a villa. Connectivity: metro station: 3.4 km, international airport: 29 km. Residents get gym, jogging track, barbecue area and more. It measures about 5,883 sq ft across 6 bedrooms. Best suited to families.",
+   "main_features": [
+    "5,883 sq ft (4,237 carpet)",
+    "6 bedrooms, 6 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "11 amenities including gym and jogging track",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 11 amenities, including gym and jogging track.",
+    "Only a few units of this type are listed as available.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "rent",
+    "residential",
+    "villa"
+   ],
+   "image_references": [
+    "illustration:elevation/villa/EST-IN-CHE-0039"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0040",
+   "property_name": "Willow Business Park A-0003, retail space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "447 Willow Road, OMR, Chennai",
+   "property_type": "retail",
+   "property_category": "commercial",
+   "listing_type": "rent",
+   "price": 38000,
+   "currency": "INR",
+   "price_period": "month",
+   "price_usd_approx": 452,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1673,
+   "area_unit": "sqft",
+   "carpet_area": 1290,
+   "built_up_area": 1479,
+   "furnishing": "unfurnished",
+   "floor": 0,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "fibre connectivity",
+    "24x7 security",
+    "loading bay",
+    "high-speed lifts",
+    "EV charging",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 3.3 km",
+    "International airport: 13 km",
+    "Main arterial road: 1.1 km",
+    "Business district: 8.5 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 1.1 km",
+    "Sports complex: 1.4 km",
+    "Lakefront promenade: 0.7 km",
+    "Business district: 2.0 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.7,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This retail space sits in Willow Business Park, OMR, developed by Bluewren Habitat. The building offers fibre connectivity, 24x7 security, loading bay. On the ground floor of a 37-storey building. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,673 sq ft (1,290 carpet)",
+    "Floor 0 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value retail space in OMR"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Commercial frontage with visitor parking"
+   ],
+   "disadvantages": [
+    "Public transport is 3.3 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "ready",
+    "rent",
+    "retail"
+   ],
+   "image_references": [
+    "illustration:elevation/retail/EST-IN-CHE-0040"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0041",
+   "property_name": "Bellwood Gardens Unit 87, 5 BHK independent house",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "8 Bellwood Road, Adyar, Chennai",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 41600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 495238,
+   "bedrooms": 5,
+   "bathrooms": 6,
+   "area": 2304,
+   "area_unit": "sqft",
+   "carpet_area": 1678,
+   "built_up_area": 2063,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 1,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-09-01",
+   "availability_status": "available",
+   "amenities": [
+    "covered parking",
+    "landscaped garden",
+    "rainwater harvesting",
+    "barbecue area",
+    "senior citizens' corner",
+    "pet park",
+    "clubhouse"
+   ],
+   "connectivity": [
+    "Metro station: 3.1 km",
+    "International airport: 32 km",
+    "Main arterial road: 1.2 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 1.9 km",
+    "Shopping mall: 0.7 km",
+    "Heritage quarter: 3.5 km",
+    "City park: 3.8 km",
+    "Sports complex: 1.3 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.5,
+    "estimated_monthly_rent": 86500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A independent house in Adyar, part of Monsoon Habitat's Bellwood Gardens. A 1-storey home. Connectivity: metro station: 3.1 km, international airport: 32 km. Residents get covered parking, landscaped garden, rainwater harvesting and more. Best suited to families.",
+   "main_features": [
+    "2,304 sq ft (1,678 carpet)",
+    "5 bedrooms, 6 bathrooms",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "About 10% below the typical price per area in Adyar"
+   ],
+   "disadvantages": [
+    "Public transport is 3.1 km away; a car is useful",
+    "Possession planned for September 2027: a wait before moving in",
+    "Unfurnished: budget for interiors",
+    "Airport is 32 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "independent_house",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-CHE-0041"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0042",
+   "property_name": "Willow Business Park B-3005, 1 BHK mixed-use unit",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "428 Willow Road, OMR, Chennai",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 4700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 55952,
+   "bedrooms": 1,
+   "bathrooms": 2,
+   "area": 542,
+   "area_unit": "sqft",
+   "carpet_area": 413,
+   "built_up_area": 478,
+   "furnishing": "unfurnished",
+   "floor": 30,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "yoga deck",
+    "rainwater harvesting",
+    "solar panels",
+    "pet park",
+    "cinema room",
+    "senior citizens' corner",
+    "covered parking",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 4.5 km",
+    "International airport: 36 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 13.1 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.1 km",
+    "Sports complex: 2.3 km",
+    "Lakefront promenade: 1.6 km",
+    "International school: 1.3 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.1,
+    "estimated_monthly_rent": 12000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In OMR, Chennai, Willow Business Park is a ready project by Bluewren Habitat; this listing is a mixed-use unit. Connectivity: metro station: 4.5 km, international airport: 36 km. On floor 30 of 37. The building offers yoga deck, rainwater harvesting, solar panels. It measures about 542 sq ft across 1 bedrooms. Expect good value per square foot and new infrastructure coming.",
+   "main_features": [
+    "542 sq ft (413 carpet)",
+    "1 bedrooms, 2 bathrooms",
+    "Floor 30 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 4.5 km away; a car is useful",
+    "Airport is 36 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "mixed_use",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-CHE-0042"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0043",
+   "property_name": "Willow Business Park A-1207, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "401 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 21500000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 255952,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 3284,
+   "area_unit": "sqft",
+   "carpet_area": 2389,
+   "built_up_area": 2799,
+   "furnishing": "unfurnished",
+   "floor": 12,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "24x7 security",
+    "visitor parking",
+    "loading bay",
+    "food court",
+    "fibre connectivity"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 27 km",
+    "Main arterial road: 0.4 km"
+   ],
+   "nearby_landmarks": [
+    "Sports complex: 4.5 km",
+    "University campus: 4.4 km",
+    "Shopping mall: 2.7 km",
+    "International school: 2.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": 57500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In OMR, Chennai, Willow Business Park is a ready project by Bluewren Habitat; this listing is a office space. On floor 12 of 37. The building offers 24x7 security, visitor parking, loading bay. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "3,284 sq ft (2,389 carpet)",
+    "Floor 12 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 15% below the typical price per area in OMR",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0043"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0044",
+   "property_name": "Willow Business Park B-2601, 1 BHK mixed-use unit",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "311 Willow Road, OMR, Chennai",
+   "property_type": "mixed_use",
+   "property_category": "mixed_use",
+   "listing_type": "sale",
+   "price": 5650000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 67262,
+   "bedrooms": 1,
+   "bathrooms": 1,
+   "area": 690,
+   "area_unit": "sqft",
+   "carpet_area": 522,
+   "built_up_area": 587,
+   "furnishing": "semi_furnished",
+   "floor": 26,
+   "total_floors": 37,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "rainwater harvesting",
+    "community hall",
+    "solar panels",
+    "children's play area",
+    "co-working lounge",
+    "jogging track"
+   ],
+   "connectivity": [
+    "Metro station: 3.7 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.4 km",
+    "Business district: 6.1 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 1.0 km",
+    "Heritage quarter: 4.5 km",
+    "Lakefront promenade: 2.8 km",
+    "International school: 0.4 km",
+    "Supermarket: 0.7 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 15500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "Willow Business Park by Bluewren Habitat offers this mixed-use unit in OMR, Chennai. It measures about 690 sq ft across 1 bedrooms. Connectivity: metro station: 3.7 km, international airport: 8 km. Expect good value per square foot and growing neighbourhood.",
+   "main_features": [
+    "690 sq ft (522 carpet)",
+    "1 bedrooms, 1 bathrooms",
+    "Floor 26 of 37",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 11% below the typical price per area in OMR",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.7 km away; a car is useful"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "mixed_use",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/mixed_use/EST-IN-CHE-0044"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0045",
+   "property_name": "Terra Greens Unit 61, plot",
+   "project_name": "Terra Greens",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Anna Nagar",
+   "address": "300 Terra Road, Anna Nagar, Chennai",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 15300000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 182143,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 1962,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "limited",
+   "amenities": [
+    "water connection",
+    "internal roads",
+    "gated entry",
+    "clubhouse (planned)",
+    "electricity connection",
+    "landscaped park"
+   ],
+   "connectivity": [
+    "Metro station: 2.5 km",
+    "International airport: 8 km",
+    "Main arterial road: 1.1 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.0 km",
+    "University campus: 1.1 km",
+    "Supermarket: 1.8 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "In Anna Nagar, Chennai, Terra Greens is a ready project by Whitecap Developments; this listing is a plot. The building offers water connection, internal roads, gated entry. It measures about 1,962 sq ft. Connectivity: metro station: 2.5 km, international airport: 8 km. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "1,962 sq ft"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Anna Nagar",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Anna Nagar.",
+    "It is ready, so there is no construction wait.",
+    "Only a few units of this type are listed as available.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "land",
+    "plot",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-CHE-0045"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0046",
+   "property_name": "Riverbend Terraces E-0404, 3 BHK apartment",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "130 Riverbend Road, Velachery, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 18200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 216667,
+   "bedrooms": 3,
+   "bathrooms": 4,
+   "area": 1668,
+   "area_unit": "sqft",
+   "carpet_area": 1260,
+   "built_up_area": 1439,
+   "furnishing": "unfurnished",
+   "floor": 4,
+   "total_floors": 11,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "spa",
+    "landscaped garden",
+    "solar panels",
+    "power backup",
+    "gym",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 3.4 km",
+    "International airport: 39 km",
+    "Main arterial road: 1.0 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 2.2 km",
+    "Multi-speciality hospital: 1.6 km",
+    "University campus: 2.1 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "private amenities",
+    "quiet residential streets",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 45500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "This apartment sits in Riverbend Terraces, Velachery, developed by Sandstone Developments. Connectivity: metro station: 3.4 km, international airport: 39 km. On floor 4 of 11. Residents get spa, landscaped garden, solar panels and more. It measures about 1,668 sq ft across 3 bedrooms. Best suited to families.",
+   "main_features": [
+    "1,668 sq ft (1,260 carpet)",
+    "3 bedrooms, 4 bathrooms",
+    "Floor 4 of 11",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Good-value apartment in Velachery"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.4 km away; a car is useful",
+    "Unfurnished: budget for interiors",
+    "Fewer amenities than newer projects nearby",
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0046"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0047",
+   "property_name": "Opal Terraces Unit 133, 3 BHK duplex",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "397 Opal Road, Porur, Chennai",
+   "property_type": "duplex",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 27800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 330952,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 2976,
+   "area_unit": "sqft",
+   "carpet_area": 2143,
+   "built_up_area": 2595,
+   "furnishing": "unfurnished",
+   "floor": null,
+   "total_floors": 2,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "children's play area",
+    "swimming pool",
+    "barbecue area",
+    "cinema room",
+    "indoor games room",
+    "power backup"
+   ],
+   "connectivity": [
+    "Metro station: 1.4 km",
+    "International airport: 37 km",
+    "Main arterial road: 2.0 km",
+    "Business district: 12.5 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 3.8 km",
+    "City park: 3.2 km",
+    "Shopping mall: 4.3 km",
+    "Lakefront promenade: 3.4 km",
+    "Sports complex: 4.0 km"
+   ],
+   "lifestyle": [
+    "low-density design",
+    "nightlife close by",
+    "parks for children",
+    "quiet residential streets",
+    "skyline or water views",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.6,
+    "estimated_monthly_rent": 83500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "In Porur, Chennai, Opal Terraces is a ready project by Monsoon Habitat; this listing is a duplex. Connectivity: metro station: 1.4 km, international airport: 37 km. Residents get senior citizens' corner, children's play area, swimming pool and more. It measures about 2,976 sq ft across 3 bedrooms. Best suited to families.",
+   "main_features": [
+    "2,976 sq ft (2,143 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Good-value duplex in Porur"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors",
+    "Airport is 37 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "duplex",
+    "family",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/duplex/EST-IN-CHE-0047"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0048",
+   "property_name": "Opal Terraces Unit 94, 5 BHK independent house",
+   "project_name": "Opal Terraces",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Porur",
+   "address": "338 Opal Road, Porur, Chennai",
+   "property_type": "independent_house",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 32700000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 389286,
+   "bedrooms": 5,
+   "bathrooms": 5,
+   "area": 3388,
+   "area_unit": "sqft",
+   "carpet_area": 2436,
+   "built_up_area": 2979,
+   "furnishing": "semi_furnished",
+   "floor": null,
+   "total_floors": 3,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "solar panels",
+    "multi-sport court",
+    "EV charging",
+    "landscaped garden",
+    "power backup",
+    "24x7 security",
+    "indoor games room"
+   ],
+   "connectivity": [
+    "Metro station: 3.5 km",
+    "International airport: 22 km",
+    "Main arterial road: 2.3 km"
+   ],
+   "nearby_landmarks": [
+    "Supermarket: 4.1 km",
+    "Heritage quarter: 1.2 km",
+    "City park: 2.8 km",
+    "International school: 4.6 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "parks for children",
+    "private amenities",
+    "schools within a short drive"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 92500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families",
+    "high-net-worth buyers"
+   ],
+   "description": "A independent house in Porur, part of Monsoon Habitat's Opal Terraces. A 3-storey home. Residents get solar panels, multi-sport court, EV charging and more. It measures about 3,388 sq ft across 5 bedrooms. Connectivity: metro station: 3.5 km, international airport: 22 km. Expect concierge-style living and schools within a short drive.",
+   "main_features": [
+    "3,388 sq ft (2,436 carpet)",
+    "5 bedrooms, 5 bathrooms",
+    "Semi-furnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "Private outdoor space"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Public transport is 3.5 km away; a car is useful",
+    "Priced about 12% above the locality's typical range"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits families."
+   ],
+   "tags": [
+    "chennai",
+    "family",
+    "independent_house",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/independent_house/EST-IN-CHE-0048"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0049",
+   "property_name": "Terra Greens Unit 50, plot",
+   "project_name": "Terra Greens",
+   "developer": "Whitecap Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Anna Nagar",
+   "address": "119 Terra Road, Anna Nagar, Chennai",
+   "property_type": "plot",
+   "property_category": "land",
+   "listing_type": "sale",
+   "price": 23400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 278571,
+   "bedrooms": null,
+   "bathrooms": null,
+   "area": 3033,
+   "area_unit": "sqft",
+   "carpet_area": null,
+   "built_up_area": null,
+   "furnishing": null,
+   "floor": null,
+   "total_floors": null,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "landscaped park",
+    "clubhouse (planned)",
+    "street lighting",
+    "water connection",
+    "internal roads",
+    "gated entry",
+    "electricity connection"
+   ],
+   "connectivity": [
+    "Metro station: 0.5 km",
+    "International airport: 13 km",
+    "Main arterial road: 2.3 km",
+    "Business district: 2.6 km"
+   ],
+   "nearby_landmarks": [
+    "International school: 1.2 km",
+    "Lakefront promenade: 0.9 km",
+    "Business district: 1.2 km",
+    "Sports complex: 4.9 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "new infrastructure coming",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.2,
+    "estimated_monthly_rent": null,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "buyers who want to build their own home",
+    "long-term investors"
+   ],
+   "description": "This plot sits in Terra Greens, Anna Nagar, developed by Whitecap Developments. A clear, level plot. The building offers landscaped park, clubhouse (planned), street lighting. It measures about 3,033 sq ft. Connectivity: metro station: 0.5 km, international airport: 13 km. A fit for buyers who want to build their own home, long-term investors.",
+   "main_features": [
+    "3,033 sq ft"
+   ],
+   "unique_selling_points": [
+    "Metro station 0.5 km away",
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "Walkable to public transport",
+    "About 15% below the typical price per area in Anna Nagar",
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "The metro station is only 0.5 km away.",
+    "Per square foot, it is priced below similar homes in Anna Nagar.",
+    "It is ready, so there is no construction wait.",
+    "It suits buyers who want to build their own home."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "land",
+    "near-transit",
+    "plot",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/plot/EST-IN-CHE-0049"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0050",
+   "property_name": "Willow Business Park A-3601, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "317 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 14400000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 171429,
+   "bedrooms": null,
+   "bathrooms": 2,
+   "area": 1819,
+   "area_unit": "sqft",
+   "carpet_area": 1288,
+   "built_up_area": 1543,
+   "furnishing": "unfurnished",
+   "floor": 36,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "food court",
+    "24x7 security",
+    "high-speed lifts",
+    "loading bay",
+    "visitor parking",
+    "power backup",
+    "reception lobby"
+   ],
+   "connectivity": [
+    "Metro station: 2.9 km",
+    "International airport: 18 km",
+    "Main arterial road: 0.6 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 3.7 km",
+    "Supermarket: 4.9 km",
+    "City park: 1.7 km",
+    "International school: 1.5 km",
+    "Heritage quarter: 3.8 km"
+   ],
+   "lifestyle": [
+    "good value per square foot",
+    "growing neighbourhood",
+    "short commute to offices",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.4,
+    "estimated_monthly_rent": 41000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "In OMR, Chennai, Willow Business Park is a ready project by Bluewren Habitat; this listing is a office space. On floor 36 of 37. It measures about 1,819 sq ft. A fit for small and mid-size businesses, investors seeking commercial yield.",
+   "main_features": [
+    "1,819 sq ft (1,288 carpet)",
+    "Floor 36 of 37",
+    "Unfurnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0050"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0051",
+   "property_name": "Bellwood Gardens A-1306, studio apartment",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "220 Bellwood Road, Adyar, Chennai",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 7800000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 92857,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 420,
+   "area_unit": "sqft",
+   "carpet_area": 324,
+   "built_up_area": 367,
+   "furnishing": "semi_furnished",
+   "floor": 13,
+   "total_floors": 25,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2027-03-01",
+   "availability_status": "available",
+   "amenities": [
+    "jogging track",
+    "landscaped garden",
+    "EV charging",
+    "covered parking",
+    "barbecue area",
+    "rainwater harvesting",
+    "multi-sport court",
+    "children's play area"
+   ],
+   "connectivity": [
+    "Metro station: 3.0 km",
+    "International airport: 41 km",
+    "Main arterial road: 1.8 km",
+    "Business district: 7.0 km"
+   ],
+   "nearby_landmarks": [
+    "Heritage quarter: 0.9 km",
+    "Business district: 3.0 km",
+    "Supermarket: 2.7 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "good value per square foot",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.7,
+    "estimated_monthly_rent": 24000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income"
+   ],
+   "description": "In Adyar, Chennai, Bellwood Gardens is a developing project by Monsoon Habitat; this listing is a studio apartment. On floor 13 of 25. Residents get jogging track, landscaped garden, EV charging and more. It measures about 420 sq ft. Expect cafés and restaurants nearby and walkable streets.",
+   "main_features": [
+    "420 sq ft (324 carpet)",
+    "Floor 13 of 25",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 16% below the typical price per area in Adyar"
+   ],
+   "disadvantages": [
+    "Possession planned for March 2027: a wait before moving in",
+    "Airport is 41 km away"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "residential",
+    "sale",
+    "studio",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-CHE-0051"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0052",
+   "property_name": "Willow Business Park A-1508, office space",
+   "project_name": "Willow Business Park",
+   "developer": "Bluewren Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "OMR",
+   "address": "384 Willow Road, OMR, Chennai",
+   "property_type": "office",
+   "property_category": "commercial",
+   "listing_type": "sale",
+   "price": 23200000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 276190,
+   "bedrooms": null,
+   "bathrooms": 1,
+   "area": 3293,
+   "area_unit": "sqft",
+   "carpet_area": 2499,
+   "built_up_area": 2924,
+   "furnishing": "semi_furnished",
+   "floor": 15,
+   "total_floors": 37,
+   "parking": 1,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "visitor parking",
+    "CCTV surveillance",
+    "reception lobby",
+    "central air-conditioning",
+    "loading bay"
+   ],
+   "connectivity": [
+    "Metro station: 2.4 km",
+    "International airport: 11 km",
+    "Main arterial road: 2.4 km",
+    "Business district: 7.2 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 2.8 km",
+    "Lakefront promenade: 2.9 km",
+    "Heritage quarter: 1.1 km",
+    "Supermarket: 4.6 km",
+    "Multi-speciality hospital: 2.2 km"
+   ],
+   "lifestyle": [
+    "cafés and restaurants nearby",
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "walkable streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.5,
+    "estimated_monthly_rent": 67500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "small and mid-size businesses",
+    "investors seeking commercial yield"
+   ],
+   "description": "This office space sits in Willow Business Park, OMR, developed by Bluewren Habitat. The building offers visitor parking, CCTV surveillance, reception lobby. On floor 15 of 37. It measures about 3,293 sq ft. Connectivity: metro station: 2.4 km, international airport: 11 km. Best suited to small and mid-size businesses.",
+   "main_features": [
+    "3,293 sq ft (2,499 carpet)",
+    "Floor 15 of 37",
+    "Semi-furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area"
+   ],
+   "advantages": [
+    "About 12% below the typical price per area in OMR",
+    "Ready to move in: no construction wait",
+    "Flexible floor plate for teams of different sizes"
+   ],
+   "disadvantages": [
+    "Popular project: units of this type may sell quickly"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in OMR.",
+    "It is ready, so there is no construction wait.",
+    "It suits small and mid-size businesses."
+   ],
+   "tags": [
+    "chennai",
+    "commercial",
+    "investment",
+    "office",
+    "ready",
+    "sale",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/office/EST-IN-CHE-0052"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0053",
+   "property_name": "Riverbend Terraces A-1007, 2 BHK apartment",
+   "project_name": "Riverbend Terraces",
+   "developer": "Sandstone Developments",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "293 Riverbend Road, Velachery, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 10600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 126190,
+   "bedrooms": 2,
+   "bathrooms": 3,
+   "area": 933,
+   "area_unit": "sqft",
+   "carpet_area": 666,
+   "built_up_area": 823,
+   "furnishing": "unfurnished",
+   "floor": 10,
+   "total_floors": 11,
+   "parking": 2,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "community hall",
+    "children's play area",
+    "EV charging",
+    "multi-sport court",
+    "solar panels",
+    "jogging track",
+    "barbecue area",
+    "swimming pool",
+    "indoor games room",
+    "rainwater harvesting",
+    "gym",
+    "concierge"
+   ],
+   "connectivity": [
+    "Metro station: 2.0 km",
+    "International airport: 20 km",
+    "Main arterial road: 0.6 km",
+    "Business district: 2.1 km"
+   ],
+   "nearby_landmarks": [
+    "Multi-speciality hospital: 2.0 km",
+    "International school: 3.8 km",
+    "Lakefront promenade: 2.8 km",
+    "Business district: 2.4 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "private amenities"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.0,
+    "estimated_monthly_rent": 26500,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "high-net-worth buyers"
+   ],
+   "description": "Riverbend Terraces by Sandstone Developments offers this apartment in Velachery, Chennai. Connectivity: metro station: 2.0 km, international airport: 20 km. On floor 10 of 11. Residents get community hall, children's play area, EV charging and more. It measures about 933 sq ft across 2 bedrooms. Expect concierge-style living and private amenities.",
+   "main_features": [
+    "933 sq ft (666 carpet)",
+    "2 bedrooms, 3 bathrooms",
+    "Floor 10 of 11",
+    "Unfurnished",
+    "2 parking spaces"
+   ],
+   "unique_selling_points": [
+    "12 amenities including community hall and children's play area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Unfurnished: budget for interiors"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including community hall and children's play area.",
+    "It suits high-net-worth buyers."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "premium",
+    "ready",
+    "residential",
+    "sale"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0053"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0054",
+   "property_name": "Bellwood Gardens A-2206, 3 BHK apartment",
+   "project_name": "Bellwood Gardens",
+   "developer": "Monsoon Habitat",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Adyar",
+   "address": "474 Bellwood Road, Adyar, Chennai",
+   "property_type": "apartment",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 27600000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 328571,
+   "bedrooms": 3,
+   "bathrooms": 3,
+   "area": 1467,
+   "area_unit": "sqft",
+   "carpet_area": 1117,
+   "built_up_area": 1311,
+   "furnishing": "furnished",
+   "floor": 22,
+   "total_floors": 25,
+   "parking": 1,
+   "construction_status": "under_construction",
+   "possession_date": "2028-12-01",
+   "availability_status": "available",
+   "amenities": [
+    "senior citizens' corner",
+    "power backup",
+    "clubhouse",
+    "community hall",
+    "rainwater harvesting",
+    "spa",
+    "rooftop terrace",
+    "landscaped garden"
+   ],
+   "connectivity": [
+    "Metro station: 2.6 km",
+    "International airport: 15 km",
+    "Main arterial road: 0.9 km"
+   ],
+   "nearby_landmarks": [
+    "Shopping mall: 0.5 km",
+    "Lakefront promenade: 0.8 km",
+    "Multi-speciality hospital: 0.4 km",
+    "Sports complex: 0.5 km"
+   ],
+   "lifestyle": [
+    "growing neighbourhood",
+    "new infrastructure coming",
+    "parks for children",
+    "quiet residential streets"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 3.3,
+    "estimated_monthly_rent": 76000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "families"
+   ],
+   "description": "A apartment in Adyar, part of Monsoon Habitat's Bellwood Gardens. Residents get senior citizens' corner, power backup, clubhouse and more. Connectivity: metro station: 2.6 km, international airport: 15 km. On floor 22 of 25. Expect growing neighbourhood and quiet residential streets.",
+   "main_features": [
+    "1,467 sq ft (1,117 carpet)",
+    "3 bedrooms, 3 bathrooms",
+    "Floor 22 of 25",
+    "Furnished",
+    "1 parking space"
+   ],
+   "unique_selling_points": [
+    "Priced below the locality's typical range per area",
+    "High floor with open views"
+   ],
+   "advantages": [
+    "About 14% below the typical price per area in Adyar",
+    "Fully furnished"
+   ],
+   "disadvantages": [
+    "Possession planned for December 2028: a wait before moving in"
+   ],
+   "sales_talking_points": [
+    "Per square foot, it is priced below similar homes in Adyar.",
+    "It suits families."
+   ],
+   "tags": [
+    "apartment",
+    "chennai",
+    "family",
+    "residential",
+    "sale",
+    "under_construction",
+    "value"
+   ],
+   "image_references": [
+    "illustration:elevation/apartment/EST-IN-CHE-0054"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  },
+  {
+   "property_id": "EST-IN-CHE-0055",
+   "property_name": "Aster Park D-0405, studio apartment",
+   "project_name": "Aster Park",
+   "developer": "Foxglove Living",
+   "country": "India",
+   "city": "Chennai",
+   "locality": "Velachery",
+   "address": "190 Aster Road, Velachery, Chennai",
+   "property_type": "studio",
+   "property_category": "residential",
+   "listing_type": "sale",
+   "price": 5900000,
+   "currency": "INR",
+   "price_period": "total",
+   "price_usd_approx": 70238,
+   "bedrooms": 0,
+   "bathrooms": 1,
+   "area": 454,
+   "area_unit": "sqft",
+   "carpet_area": 326,
+   "built_up_area": 389,
+   "furnishing": "semi_furnished",
+   "floor": 4,
+   "total_floors": 31,
+   "parking": 0,
+   "construction_status": "ready",
+   "possession_date": null,
+   "availability_status": "available",
+   "amenities": [
+    "indoor games room",
+    "24x7 security",
+    "landscaped garden",
+    "multi-sport court",
+    "clubhouse",
+    "gym",
+    "jogging track",
+    "concierge",
+    "pet park",
+    "rainwater harvesting",
+    "EV charging",
+    "rooftop terrace"
+   ],
+   "connectivity": [
+    "Metro station: 1.7 km",
+    "International airport: 39 km",
+    "Main arterial road: 0.2 km",
+    "Business district: 8.9 km"
+   ],
+   "nearby_landmarks": [
+    "University campus: 2.4 km",
+    "City park: 1.5 km",
+    "Business district: 3.8 km",
+    "Heritage quarter: 3.6 km"
+   ],
+   "lifestyle": [
+    "concierge-style living",
+    "low-density design",
+    "nightlife close by",
+    "short commute to offices"
+   ],
+   "investment": {
+    "estimated_gross_rental_yield_pct": 2.9,
+    "estimated_monthly_rent": 14000,
+    "note": "Estimate from demo market rules; not a forecast or guarantee."
+   },
+   "buyer_profile": [
+    "young professionals",
+    "investors seeking rental income",
+    "high-net-worth buyers"
+   ],
+   "description": "This studio apartment sits in Aster Park, Velachery, developed by Foxglove Living. On floor 4 of 31. It measures about 454 sq ft. Connectivity: metro station: 1.7 km, international airport: 39 km. Residents get indoor games room, 24x7 security, landscaped garden and more. Best suited to young professionals.",
+   "main_features": [
+    "454 sq ft (326 carpet)",
+    "Floor 4 of 31",
+    "Semi-furnished"
+   ],
+   "unique_selling_points": [
+    "12 amenities including indoor games room and 24x7 security"
+   ],
+   "advantages": [
+    "Ready to move in: no construction wait"
+   ],
+   "disadvantages": [
+    "Airport is 39 km away"
+   ],
+   "sales_talking_points": [
+    "It is ready, so there is no construction wait.",
+    "The project has 12 amenities, including indoor games room and 24x7 security.",
+    "It suits young professionals."
+   ],
+   "tags": [
+    "chennai",
+    "investment",
+    "premium",
+    "ready",
+    "residential",
+    "sale",
+    "studio"
+   ],
+   "image_references": [
+    "illustration:elevation/studio/EST-IN-CHE-0055"
+   ],
+   "data_source_type": "fictional_demo",
+   "demo_status": "FICTIONAL DEMO PROPERTY — NOT A REAL LISTING"
+  }
+ ]
+}

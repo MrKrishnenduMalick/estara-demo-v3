@@ -1,0 +1,1229 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "search_properties",
+      "description": "Search available properties in the database. Use whenever the caller gives or changes what they want (location, type, bedrooms, budget). Returns up to 5 matches with ready-to-say facts. Never describe a property that is not in the results.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City, e.g. Kolkata, Dubai, London"
+          },
+          "locality": {
+            "type": "string",
+            "description": "Neighbourhood or area, e.g. New Town, Dubai Marina"
+          },
+          "country": {
+            "type": "string"
+          },
+          "property_type": {
+            "type": "string",
+            "enum": [
+              "apartment",
+              "duplex",
+              "flat",
+              "independent_house",
+              "investment_unit",
+              "luxury_apartment",
+              "mixed_use",
+              "office",
+              "penthouse",
+              "plot",
+              "retail",
+              "studio",
+              "townhouse",
+              "villa"
+            ]
+          },
+          "listing_type": {
+            "type": "string",
+            "enum": [
+              "sale",
+              "rent"
+            ]
+          },
+          "bedrooms": {
+            "type": "integer"
+          },
+          "budget": {
+            "type": "string",
+            "description": "As the caller said it, e.g. '80 lakh', '2 million dirhams'"
+          },
+          "budget_type": {
+            "type": "string",
+            "enum": [
+              "fixed",
+              "flexible",
+              "maximum",
+              "preferred",
+              "undecided"
+            ]
+          },
+          "area_min": {
+            "type": "number"
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "purpose": {
+            "type": "string",
+            "enum": [
+              "business_use",
+              "family_home",
+              "investment",
+              "rental_income",
+              "second_home",
+              "self_use"
+            ]
+          },
+          "ready_to_move": {
+            "type": "boolean"
+          }
+        },
+        "required": []
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me look through our listings."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "recommend_properties",
+      "description": "Recommend up to 3 properties for this caller, each labelled (best within budget, best value, best for family, best investment, best location) with why it fits, its limitation and how it differs from the others. Use after you know location and budget or type.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City, e.g. Kolkata, Dubai, London"
+          },
+          "locality": {
+            "type": "string",
+            "description": "Neighbourhood or area, e.g. New Town, Dubai Marina"
+          },
+          "country": {
+            "type": "string"
+          },
+          "property_type": {
+            "type": "string",
+            "enum": [
+              "apartment",
+              "duplex",
+              "flat",
+              "independent_house",
+              "investment_unit",
+              "luxury_apartment",
+              "mixed_use",
+              "office",
+              "penthouse",
+              "plot",
+              "retail",
+              "studio",
+              "townhouse",
+              "villa"
+            ]
+          },
+          "listing_type": {
+            "type": "string",
+            "enum": [
+              "sale",
+              "rent"
+            ]
+          },
+          "bedrooms": {
+            "type": "integer"
+          },
+          "budget": {
+            "type": "string",
+            "description": "As the caller said it, e.g. '80 lakh', '2 million dirhams'"
+          },
+          "budget_type": {
+            "type": "string",
+            "enum": [
+              "fixed",
+              "flexible",
+              "maximum",
+              "preferred",
+              "undecided"
+            ]
+          },
+          "area_min": {
+            "type": "number"
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "purpose": {
+            "type": "string",
+            "enum": [
+              "business_use",
+              "family_home",
+              "investment",
+              "rental_income",
+              "second_home",
+              "self_use"
+            ]
+          },
+          "ready_to_move": {
+            "type": "boolean"
+          },
+          "exclude_property_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": []
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me find the best matches for you."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "compare_properties",
+      "description": "Compare 2 or 3 properties on price, space, price per area, location, transit, amenities, readiness and budget fit. Returns which one wins on each point.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Property ids (e.g. EST-IN-KOL-0012) or names"
+          }
+        },
+        "required": [
+          "property_ids"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me put those side by side."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_property_details",
+      "description": "Full facts for one property: price, size, status and possession, availability, amenities, connectivity, advantages and limitations. Use before answering detailed questions about a property.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": "string",
+            "description": "Property id or name from earlier results"
+          }
+        },
+        "required": [
+          "property_id"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me pull up the details."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_buyer_profile",
+      "description": "What we already know about this caller: their needs, budget, recommended properties and visits. Use at the start of the call and before asking questions, so you never ask twice.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "update_buyer_profile",
+      "description": "Save what the caller tells you about themselves and their needs, as soon as they say it: name, phone, budget and how flexible it is, timeline, purpose, financing, decision makers, family size, preferences.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "city": {
+            "type": "string"
+          },
+          "locality": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "property_type": {
+            "type": "string",
+            "enum": [
+              "apartment",
+              "duplex",
+              "flat",
+              "independent_house",
+              "investment_unit",
+              "luxury_apartment",
+              "mixed_use",
+              "office",
+              "penthouse",
+              "plot",
+              "retail",
+              "studio",
+              "townhouse",
+              "villa"
+            ]
+          },
+          "listing_type": {
+            "type": "string",
+            "enum": [
+              "sale",
+              "rent"
+            ]
+          },
+          "bedrooms": {
+            "type": "integer"
+          },
+          "budget": {
+            "type": "string",
+            "description": "As said, e.g. '1.2 crore', 'AED 2 million'"
+          },
+          "budget_type": {
+            "type": "string",
+            "enum": [
+              "fixed",
+              "flexible",
+              "maximum",
+              "preferred",
+              "undecided"
+            ],
+            "description": "maximum = never above; flexible = can stretch"
+          },
+          "stretch_percent": {
+            "type": "integer"
+          },
+          "purpose": {
+            "type": "string",
+            "enum": [
+              "business_use",
+              "family_home",
+              "investment",
+              "rental_income",
+              "second_home",
+              "self_use"
+            ]
+          },
+          "timeline": {
+            "type": "string",
+            "description": "When they want to buy, e.g. 'in 3 months'"
+          },
+          "financing": {
+            "type": "string",
+            "enum": [
+              "loan_approved",
+              "loan_needed",
+              "own_funds",
+              "undecided"
+            ]
+          },
+          "decision_makers": {
+            "type": "string"
+          },
+          "decision_makers_involved": {
+            "type": "boolean"
+          },
+          "family_size": {
+            "type": "integer"
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "site_visit_interest": {
+            "type": "boolean"
+          }
+        },
+        "required": []
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "record_insight",
+      "description": "Record an objection, a buying signal, interest in a property, or a property the buyer rejected (kind rejected, with the property_id and the reason: it won't be suggested again), the moment you hear it. Objection categories: price, location, size, amenities, family, not_ready, exploring, trust, information, payment_plan, comparison, visit, investment_returns. Signal categories: visit_interest, availability, payment, possession, decision, urgency, specific_unit.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "buying_signal",
+              "interest",
+              "objection",
+              "rejected"
+            ]
+          },
+          "category": {
+            "type": "string"
+          },
+          "detail": {
+            "type": "string"
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "kind",
+          "detail"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "qualify_buyer",
+      "description": "Score this caller HOT, WARM or COLD with the reasons, using fixed rules. Also tells you the most useful thing still unknown, to ask next.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_visit_slots",
+      "description": "Available site-visit times for a property (next two weeks). Offer two or three times and use the slot_id of the one the caller picks.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          },
+          "preferred_day": {
+            "type": "string",
+            "description": "e.g. Saturday, weekend, morning"
+          }
+        },
+        "required": [
+          "property_id"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me check the visit times."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "book_site_visit",
+      "description": "Book a site visit request for the slot the caller chose. Needs their name and a phone number. The team confirms it; say it is requested, not confirmed.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          },
+          "slot_id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "notes": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "property_id",
+          "slot_id"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Booking that for you now."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "change_site_visit",
+      "description": "Reschedule, cancel or read back this caller's own site visit.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "details",
+              "reschedule",
+              "cancel"
+            ]
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          },
+          "slot_id": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "action"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me update that visit."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "request_callback",
+      "description": "Arrange for a salesperson to call the caller back at a time they prefer. Needs a phone number (ask for it on web calls).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "preferred_time": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "preferred_time"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "I'll note that for the team."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "create_follow_up",
+      "description": "Create a follow-up task when the caller wants details or a shortlist sent, or to be contacted later. Nothing is sent automatically: the team sends it.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "follow_up",
+              "send_details",
+              "send_shortlist"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "property_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "when": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "transfer_to_human",
+      "description": "Hand the buyer to a person when it is genuinely needed: they ask for a person, a complex negotiation, legal or contractual questions, a serious complaint, a sensitive situation, information that must be verified before they decide, or a staff-only request. Records the reason and the call context for the team. Says whether a live transfer is possible; otherwise books a callback.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "asked_for_person",
+              "negotiation",
+              "legal",
+              "complaint",
+              "sensitive",
+              "unverified_information",
+              "staff_only",
+              "technical",
+              "other"
+            ]
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "reason"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_faq_answer",
+      "description": "Approved answers to common questions (booking process, documents, home loans, visit rules, the company). Not for prices, offers or availability.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "question"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "sales_intelligence",
+      "description": "Resolve a buyer's objection or sales situation against ESTARA's interconnected scenario library (550 contextual scenarios). Use for objections, hesitation, negotiation, buyer questions, interruptions, changing requirements and next-step strategy. Pass the current tree state so an interrupted path can be paused and resumed. This returns strategy, not property facts; retrieve facts through the appropriate property tool.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "utterance": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "price_value",
+              "trust_verification",
+              "location_connectivity",
+              "property_features",
+              "availability_possession",
+              "family_lifestyle",
+              "investment",
+              "financing_process",
+              "comparison_decision",
+              "readiness_followup",
+              "conversation_recovery"
+            ]
+          },
+          "buyer_context": {
+            "type": "string",
+            "enum": [
+              "first_time_buyer",
+              "family_home",
+              "young_professional",
+              "investor",
+              "relocating_buyer"
+            ]
+          },
+          "active_tree": {
+            "type": "string"
+          },
+          "active_node": {
+            "type": "string"
+          },
+          "paused_stack": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "tree": {
+                  "type": "string"
+                },
+                "node": {
+                  "type": "string"
+                },
+                "context": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "tree",
+                "node"
+              ]
+            }
+          },
+          "context": {
+            "type": "object"
+          },
+          "tree_complete": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "utterance"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "property_location_intelligence",
+      "description": "Retrieve a property's location profile: coordinates and their verification/source status, locality, stored connectivity and landmarks. Demo GPS pins are synthetic approximate city anchors, not real addresses or verified navigation. Use for location questions; never invent road distances or travel times.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "property_id"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "property_deep_analysis",
+      "description": "Analyse one inventory property against the current buyer profile. Returns evidence-based fit, strengths, limitations, missing facts and a recommendation. Never certify a property or promise investment performance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "property_id"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "identify_buyer",
+      "description": "Recognise a returning buyer on a web call or from a different number. Pass the phone number they give and their name. Earlier details are shared only if both match an existing record (identity 'verified'); otherwise treat them as a new buyer and reveal nothing.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "phone": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "phone",
+          "name"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "save_buyer_requirement",
+      "description": "Save one requirement with how much it matters. priority: mandatory (a must-have or deal-breaker; matching never compromises it), strong, flexible or exploratory. source: explicit if the buyer said it, inferred if you concluded it (confirm it later). Keys: near_hospital, near_school, near_metro, near_business_district, near_airport, near_supermarket, near_park (value: distance such as 'within 3 km'), possession_by (e.g. 'December 2027'), ready_to_move, bedrooms, location, property_type, budget, amenity, workplace, transport, family, purpose, other. Set withdraw true when the buyer drops a requirement.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "enum": [
+              "amenity",
+              "bedrooms",
+              "budget",
+              "family",
+              "location",
+              "near_airport",
+              "near_business_district",
+              "near_hospital",
+              "near_metro",
+              "near_park",
+              "near_school",
+              "near_supermarket",
+              "other",
+              "possession_by",
+              "property_type",
+              "purpose",
+              "ready_to_move",
+              "timeline",
+              "transport",
+              "workplace"
+            ]
+          },
+          "value": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "string",
+            "enum": [
+              "mandatory",
+              "strong",
+              "flexible",
+              "exploratory"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "explicit",
+              "inferred"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "withdraw": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "key"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_verified_knowledge",
+      "description": "Answer a company, project, process, legal, payment-process, document or policy question from verified company documents only. Returns cited passages, or not_found. Prices, availability, offers and possession come from the property tools instead.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string",
+            "description": "The buyer's question, with pronouns replaced by what they refer to"
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "question"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": "Let me check that for you."
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "record_site_visit_interest",
+      "description": "Record where a site visit stands before a time is booked: offered (you suggested it), accepted (the buyer wants to visit) or declined. Booking a time is book_site_visit.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "response": {
+            "type": "string",
+            "enum": [
+              "offered",
+              "accepted",
+              "declined"
+            ]
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "response"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "consult_buyer",
+      "description": "Call this with the buyer's latest message, word for word, on every turn about their property search (needs, questions about a property, objections, comparisons, visits, handoff). The backend understands it (English, Hindi, Hinglish, Bengali), remembers what they said, decides the next step from the records, and returns `say` (verified facts only) and `next_question` (ask only that one). Speak `say` naturally in the caller's language without adding facts. Use the other tools for actions it names (book_site_visit with a slot_id from `slots`).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "message": {
+            "type": "string",
+            "description": "The buyer's latest message, verbatim"
+          },
+          "property_id": {
+            "type": "string",
+            "description": "The property_id from a search or recommendation result, e.g. EST-IN-KOL-0012"
+          }
+        },
+        "required": [
+          "message"
+        ]
+      }
+    },
+    "server": {
+      "url": "<PUBLIC_BASE_URL>/api/vapi/tools",
+      "timeoutSeconds": 20,
+      "credentialId": "<VAPI_CREDENTIAL_ID>"
+    },
+    "messages": [
+      {
+        "type": "request-start",
+        "content": ""
+      },
+      {
+        "type": "request-failed",
+        "content": "Sorry, I couldn't get that just now. The team will confirm it for you."
+      }
+    ]
+  }
+]

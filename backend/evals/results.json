@@ -1,0 +1,77 @@
+{
+ "conversations": 23,
+ "turns": 74,
+ "factual_accuracy_answers": {
+  "ok": 73,
+  "total": 73
+ },
+ "validator_accuracy": {
+  "ok": 29,
+  "total": 29
+ },
+ "decision_accuracy_checks": {
+  "ok": 131,
+  "total": 131
+ },
+ "turns_fully_passed": {
+  "ok": 74,
+  "total": 74
+ },
+ "tool_execution": {
+  "ok": 74,
+  "total": 74
+ },
+ "tool_failure_handling": {
+  "ok": 11,
+  "total": 11
+ },
+ "repeated_questions": [],
+ "by_category": {
+  "budget": {
+   "turns": 7,
+   "passed": 7
+  },
+  "comparison": {
+   "turns": 2,
+   "passed": 2
+  },
+  "handoff": {
+   "turns": 3,
+   "passed": 3
+  },
+  "incorrect_previous_answer": {
+   "turns": 3,
+   "passed": 3
+  },
+  "language": {
+   "turns": 13,
+   "passed": 13
+  },
+  "long_conversation": {
+   "turns": 21,
+   "passed": 21
+  },
+  "mandatory": {
+   "turns": 5,
+   "passed": 5
+  },
+  "objection": {
+   "turns": 6,
+   "passed": 6
+  },
+  "returning_buyer": {
+   "turns": 5,
+   "passed": 5
+  },
+  "site_visit": {
+   "turns": 5,
+   "passed": 5
+  },
+  "unsupported_facts": {
+   "turns": 4,
+   "passed": 4
+  }
+ },
+ "failures": [],
+ "generated": "2026-12-09 19:57 UTC"
+}
